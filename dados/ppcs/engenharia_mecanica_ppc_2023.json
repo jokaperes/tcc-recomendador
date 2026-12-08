@@ -1,0 +1,1395 @@
+{
+  "curso": "Engenharia Mecânica - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FAEN",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2023",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos ingressantes a partir de 2023.1, com regras de transição/dispensa para ingressantes anteriores."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4662,
+    "horas_relogio": 3885
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 3672,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 198,
+    "atividades_complementares": 54,
+    "estagio_supervisionado": 198,
+    "tcc": 72,
+    "extensao": 468,
+    "total": 4662
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 10,
+      "maximo": 16
+    },
+    "optativas": {
+      "ch_exigida": 198
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 9,
+      "tcc2_semestre_ideal": 10,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Cálculo Diferencial e Integral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Oficinas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Representação Gráfica para Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Álgebra Linear e Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral II",
+      "codigo": "06110003704",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "Página \"Área de Matemática\" da LOD 2026/2 (foto LOD_EC_2026-2_Pagina3.jpeg, coluna Código - Curso)."
+    },
+    {
+      "nome": "Desenho Técnico de Máquinas e Mecanismos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estática dos Corpos Rígidos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Física II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": "06110004760",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "Página \"Área de Matemática\" da LOD 2026/2 (foto LOD_EC_2026-2_Pagina3.jpeg, coluna Código - Curso)."
+    },
+    {
+      "nome": "Programação Aplicada à Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ciência dos Materiais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Dinâmica dos Corpos Rígidos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Engenharia de Sistemas Termodinâmicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos Numéricos para Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Programação Aplicada à Engenharia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecnologia da Usinagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Oficinas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Circuitos Elétricos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Engenharia de Sistemas Termodinâmicos II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Engenharia de Sistemas Termodinâmicos I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensaios Mecânicos de Materiais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecanismos e Dinâmica de Máquinas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Dinâmica dos Corpos Rígidos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecânica dos Fluidos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metrologia e Sistemas de Medição",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Resistência dos Materiais I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Estática dos Corpos Rígidos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletrotécnica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Circuitos Elétricos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletrônica Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecânica dos Fluidos II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos Matemáticos para Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processamento de Materiais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Ciência dos Materiais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Resistência dos Materiais II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Estática dos Corpos Rígidos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Transferência de Calor I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Combustão e Combustíveis",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Engenharia de Sistemas Termodinâmicos II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elementos de Máquinas I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Resistência dos Materiais II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Instrumentação para Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Tratamento Térmico e Metalografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Ciência dos Materiais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Máquinas de Fluidos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Mecânica dos Fluidos I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecnologia de Soldas e Práticas de Soldagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Transferência de Calor II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Transferência de Calor I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Vibrações Mecânicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Dinâmica dos Corpos Rígidos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Automação Eletrohidráulica e Eletropneumática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Conformação Mecânica dos Metais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Resistência dos Materiais II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elementos Finitos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elementos de Máquinas II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Elementos de Máquinas I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecânica dos Fluidos Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 1",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Refrigeração Industrial e Comercial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Transferência de Calor e Termodinâmica Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Transferência de Calor II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ar Condicionado, Climatização e Ventilação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Controle de Sistemas Mecânicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Vibrações Mecânicas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Máquinas e Equipamentos Térmicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Engenharia de Sistemas Termodinâmicos II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 2",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto Integrado – Ênfase em Mecânica Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Qualidade e Controle Estatístico",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Segurança e Saúde do Trabalho",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração para Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Lubrificação e Manutenção Industrial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia Científica e Tecnológica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 3",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto Integrado – Ênfase em Engenharia Térmica e Fluidos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto Integrado – Ênfase em Fabricação Mecânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto de Sistemas Térmicos de Potência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Engenharia de Sistemas Termodinâmicos II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 180,
+      "ch_total": 180,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado Obrigatório",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 198,
+      "ch_ext": 0,
+      "ch_total": 198,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto Integrado – Ênfase em Controle e Automação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I (TCC I)"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Língua Brasileira de Sinais – Libras",
+      "ch_total": 72
+    },
+    {
+      "nome": "Dinâmica dos Fluidos Computacional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Técnicas de Controle Moderno",
+      "ch_total": 72
+    },
+    {
+      "nome": "Seleção de Materiais em Projetos Mecânicos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Análise Estrutural Por Elementos Finitos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Turbulência",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução à Dinâmica Não Linear",
+      "ch_total": 72
+    },
+    {
+      "nome": "Análise Modal Experimental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Educação Étnico-racial e Direitos Humanos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Gerenciamento Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução à Economia",
+      "ch_total": 36
+    },
+    {
+      "nome": "Empreendedorismo e Inovação",
+      "ch_total": 36
+    },
+    {
+      "nome": "Eletrônica Analógica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Energia Solar",
+      "ch_total": 72
+    },
+    {
+      "nome": "Energia de Biomassa",
+      "ch_total": 54
+    },
+    {
+      "nome": "Instalações Elétricas",
+      "ch_total": 36
+    },
+    {
+      "nome": "Laboratório de Instalações Elétricas",
+      "ch_total": 36
+    },
+    {
+      "nome": "Liderança e Gestão Talentos e Projetos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Planejamento, Elaboração e Análise de Projetos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Máquinas Elétricas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão da Manutenção",
+      "ch_total": 36
+    },
+    {
+      "nome": "Comunicação e Expressão",
+      "ch_total": 36
+    },
+    {
+      "nome": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "ch_total": 36
+    },
+    {
+      "nome": "Ergonomia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Engenharia Econômica",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Oficina de Mecânica Aplicada",
+      "nova": "Oficinas"
+    },
+    {
+      "antiga": "Oficina de Tecnologia Mecânica",
+      "nova": "Oficinas"
+    },
+    {
+      "antiga": "Engenharia dos Materiais I",
+      "nova": "Ciências dos Materiais"
+    },
+    {
+      "antiga": "Tecnologia da Fundição",
+      "nova": "Processamento de Materiais"
+    },
+    {
+      "antiga": "Tecnologia Siderúrgica e Metalúrgica",
+      "nova": "Processamento de Materiais"
+    },
+    {
+      "antiga": "Metalurgia do Pó, Plásticos e Polímeros",
+      "nova": "Processamento de Materiais"
+    },
+    {
+      "antiga": "Tecnologia de Usinagem",
+      "nova": "Tecnologia de Usinagem"
+    },
+    {
+      "antiga": "Laboratório de Tecnologia de Usinagem",
+      "nova": "Tecnologia de Usinagem"
+    },
+    {
+      "antiga": "Vibrações e Ruídos em Sistemas Mecânicos I",
+      "nova": "Vibrações Mecânicas"
+    },
+    {
+      "antiga": "Vibrações e Ruídos em Sistemas Mecânicos II",
+      "nova": "Vibrações Mecânicas"
+    },
+    {
+      "antiga": "Vibrações e Ruídos: Laboratório Experimental e Computacional",
+      "nova": "Vibrações Mecânicas"
+    },
+    {
+      "antiga": "Conformação Mecânica e Ensaios",
+      "nova": "Conformação Mecânica dos Metais"
+    },
+    {
+      "antiga": "Laboratório Experimental de Tensões e Deformações",
+      "nova": "Conformação Mecânica dos Metais"
+    },
+    {
+      "antiga": "Elementos Finitos em Análise de Estruturas e Mecanismos",
+      "nova": "Elementos Finitos"
+    },
+    {
+      "antiga": "Controle e Automação de Sistemas Mecânicos",
+      "nova": "Controle de Sistemas Mecânicos"
+    },
+    {
+      "antiga": "Empreendimentos para Engenharia",
+      "nova": "Administração para Engenharia"
+    },
+    {
+      "antiga": "Máquinas e Equipamentos Térmicos",
+      "nova": "Máquinas e Equipamentos Térmicos"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso",
+      "nova": "Trabalho de Conclusão de Curso I"
+    },
+    {
+      "antiga": "Equações Diferenciais Parciais",
+      "nova": "Métodos Numéricos para Engenharia"
+    },
+    {
+      "antiga": "Análise Numérica",
+      "nova": "Métodos Numéricos para Engenharia"
+    },
+    {
+      "antiga": "Projeto Integrado de Fabricação Mecânica",
+      "nova": "Projeto Integrado - Ênfase em Fabricação Mecânica"
+    },
+    {
+      "antiga": "Projeto Integrado de Mecânica Aplicada",
+      "nova": "Projeto Integrado - Ênfase em Mecânica Aplicada"
+    },
+    {
+      "antiga": "Máquinas de Elevação e Transporte",
+      "nova": "Projeto Integrado - Ênfase em Mecânica Aplicada"
+    },
+    {
+      "antiga": "Projeto Integrado de Engenharia Térmica e Fluidos",
+      "nova": "Projeto Integrado - Ênfase em Engenharia Térmica e Fluidos"
+    },
+    {
+      "antiga": "Automação Hidráulica e Pneumática",
+      "nova": "Automação Eletrohidráulica e Eletropneumática"
+    },
+    {
+      "antiga": "Sistemas Térmicos de Potência",
+      "nova": "Projeto de Sistemas Térmicos de Potência"
+    },
+    {
+      "antiga": "Estágio Supervisionado",
+      "nova": "Estágio Supervisionado Obrigatório"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FAEN_EngCivil_Producao_Alimentos_Energia_Mecanica/Engenharia_Mecanica_PPC_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

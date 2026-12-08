@@ -1,0 +1,1063 @@
+{
+  "curso": "Biotecnologia - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FCBA",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir do período letivo 2023-1",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "O novo PPC entra em vigor a partir do período letivo 2023-1 para todos os estudantes matriculados no curso"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3852,
+    "horas_relogio": 3210
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2736,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 82,
+    "estagio_supervisionado": 324,
+    "tcc": 180,
+    "extensao": 386,
+    "total": 3852
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 12
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 4,
+      "tcc2_semestre_ideal": 5,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Biologia Celular",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biossegurança e Bioética",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Botânica I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Filosofia da Ciência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Biotecnologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioestatística Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Botânica II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Botânica I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos de Química"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Microbiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projetos de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioinformática I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia Molecular",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Biologia Celular"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Entomologia Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Físico-Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos de Química"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Microbiologia Industrial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Microbiologia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioinformática II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biotecnologia no Manejo Integrado de Pragas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Genética Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Imunologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Economia I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia Científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos de Química"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Bioquímica I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biotecnologia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fisiologia Vegetal"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Engenharia Genética I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Biologia Molecular"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química Analítica Instrumental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioestatística Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioprocessos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biotecnologia Ambiental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Microbiologia Industrial"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biotecnologia Animal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direito e Propriedade Intelectual",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Empreendedorismo e Inovação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Engenharia Genética II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bromatologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensaios Microbiológicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Microbiologia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Enzimologia e Tecnologia de Processos Microbianos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão de Qualidade de Produtos e Bioprocessos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Melhoramento Genético Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Genética Geral"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Planejamento de Processos Biotecnológicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 82,
+      "ch_ext": 0,
+      "ch_total": 82,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 386,
+      "ch_ext": 0,
+      "ch_total": 386,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 324,
+      "ch_ext": 0,
+      "ch_total": 324,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Aplicações Biotecnológicas de Enzimas Microbianas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Biodireito",
+      "ch_total": 72
+    },
+    {
+      "nome": "Bioinformática III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Biologia Forense",
+      "ch_total": 36
+    },
+    {
+      "nome": "Controle Preventivo da Poluição",
+      "ch_total": 54
+    },
+    {
+      "nome": "Enologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ecologia da Paisagem",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação Ambiental - Princípios e Práticas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Evolução",
+      "ch_total": 72
+    },
+    {
+      "nome": "Fisiologia de Microrganismos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Fitotaxonomia Aplicada",
+      "ch_total": 54
+    },
+    {
+      "nome": "Fundamentos de Biodiversidade",
+      "ch_total": 36
+    },
+    {
+      "nome": "Fundamentos do Melhoramento Animal",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução a Microinformática",
+      "ch_total": 54
+    },
+    {
+      "nome": "LIBRAS - Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Melhoramento Genético Animal Aplicado",
+      "ch_total": 72
+    },
+    {
+      "nome": "Microbiologia Ambiental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Prática de Inferência Filogenética Molecular",
+      "ch_total": 72
+    },
+    {
+      "nome": "Princípios de Lógica de Programação em R e Python",
+      "ch_total": 36
+    },
+    {
+      "nome": "Química Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sustentabilidade, segurança alimentar e saúde nas cadeias agroalimentares",
+      "ch_total": 54
+    },
+    {
+      "nome": "Redação Científica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Taxonomia e Sistemática dos Insetos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Biologia Celular e Molecular",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos em Corpo, Saúde e Sexualidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Biotecnologia I",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos Especiais em Biotecnologia II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos Especiais em Biotecnologia III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Saúde",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tratamento e Controle de Efluentes e Resíduos",
+      "ch_total": 54
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Administração de Empresas, Marketing e Finanças",
+      "nova": "Empreendedorismo e Inovação"
+    },
+    {
+      "antiga": "Bioestatística Básica",
+      "nova": "Bioestatística"
+    },
+    {
+      "antiga": "Biossegurança e Bioética",
+      "nova": "Biossegurança e Bioética"
+    },
+    {
+      "antiga": "Biotecnologia no Controle de Pragas",
+      "nova": "Biotecnologia no Manejo Integrado de Pragas"
+    },
+    {
+      "antiga": "Bioquímica II",
+      "nova": "Bioquímica II"
+    },
+    {
+      "antiga": "Melhoramento Genético",
+      "nova": "Melhoramento Genético Vegetal"
+    },
+    {
+      "antiga": "Metodologia Científica",
+      "nova": "Filosofia da Ciência"
+    },
+    {
+      "antiga": "Metodologia Científica",
+      "nova": "Metodologia Científica"
+    },
+    {
+      "antiga": "Trabalho do Conclusão de Curso I",
+      "nova": "Trabalho do Conclusão de Curso I"
+    },
+    {
+      "antiga": "Sistemas de Qualidade",
+      "nova": "Gestão da Qualidade de Produtos e Bioprocessos"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCBA_Biologia_Biotecnologia_GestaoAmbiental/Biotecnologia_PPC_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

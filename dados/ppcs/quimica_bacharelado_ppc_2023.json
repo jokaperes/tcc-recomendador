@@ -1,0 +1,861 @@
+{
+  "curso": "Química Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FACET",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "Em vigor a partir de 2023",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos ingressantes a partir do ano letivo de 2023."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3168,
+    "horas_relogio": 2640
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2502,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 216,
+    "atividades_complementares": 18,
+    "estagio_supervisionado": 54,
+    "tcc": 54,
+    "extensao": 324,
+    "total": 3168
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 12
+    },
+    "optativas": {
+      "ch_exigida": 216
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Higiene e Segurança no Laboratório e na Indústria Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mineralogia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral Experimental I",
+      "codigo": "06110005235",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Química Geral I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Álgebra Linear e Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral Experimental II",
+      "codigo": "06110007386",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Química Geral II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Inorgânica I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física III",
+      "codigo": "06110004921",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Físico-Química I",
+      "codigo": "06110006991",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Química Analítica Qualitativa",
+      "codigo": "7008839",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Química Geral II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Química Analítica Qualitativa Experimental",
+      "codigo": "7008840",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Química Inorgânica II",
+      "codigo": "06110007092",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Inorgânica I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Reatividade de Compostos Orgânicos",
+      "codigo": "07008843",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos de Química Orgânica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Análise Estrutural de Compostos Orgânicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Desenho Técnico Básico",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Físico-Química II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Físico-Química I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Quantitativa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Química Analítica Qualitativa"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Quantitativa Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Inorgânica Experimental I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Inorgânica I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica Geral",
+      "codigo": "06100004090",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Físico-Química III",
+      "codigo": "06110007017",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Princípios de Processos Químicos",
+      "codigo": "06110006800",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Físico-Química I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Química Bacharelado 2026/2 (Ensalamento FACET, código ao lado do nome)."
+    },
+    {
+      "nome": "Química Analítica Instrumental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Instrumental Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Orgânica Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Reatividade de Compostos Orgânicos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Físico-Química Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Microbiologia e Fermentação Industrial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Operações Unitárias da Indústria Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 90,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 324,
+      "ch_total": 324,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Curricular Supervisionado Tecnológico",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processos da Indústria Química Inorgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processos da Indústria Química Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Química Ambiental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química de Polímeros Naturais e Sintéticos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Analítica Instrumental II: Cromatografia e Análise Térmica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química de Materiais",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Inorgânica Experimental II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Organometálica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Métodos cromatográficos aplicados a compostos orgânicos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Nuclear",
+      "ch_total": 54
+    },
+    {
+      "nome": "Redação Científica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Empreendedorismo",
+      "ch_total": 54
+    },
+    {
+      "nome": "LIBRAS - Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Química Quântica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Seminários Gerais: Química e Sociedade",
+      "ch_total": 54
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Atividades Complementares",
+      "nova": "Atividades Complementares"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso I",
+      "nova": "Trabalho de Conclusão de Curso I"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACET_EngComputacao_Fisica_Matematica_Quimica_SI/Química Bacharelado_PPC_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

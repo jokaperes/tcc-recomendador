@@ -1,0 +1,1056 @@
+{
+  "curso": "Química - Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "FACET",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplicam-se aos estudantes ingressantes a partir de 2024.1."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3942,
+    "horas_relogio": 3285
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2880,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 108,
+    "atividades_complementares": 18,
+    "estagio_supervisionado": 486,
+    "tcc": 36,
+    "extensao": 414,
+    "total": 3942
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 108
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Fundamentos de Didática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História da Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mineralogia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral Experimental I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Álgebra Linear e Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bases Teóricas para a Aprendizagem I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral Experimental II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bases Teóricas para a Aprendizagem II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Ambiental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Experimentação no Ensino de Química I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Política e Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Inorgânica I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado de Ensino I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Experimentação no Ensino de Química II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Físico-Química I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Geral II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Qualitativa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Química Geral II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Qualitativa Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Inorgânica II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Inorgânica I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Reatividade de Compostos Orgânicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos de Química Orgânica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 180,
+      "ch_total": 180,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado de Ensino II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Físico-Química II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Físico-Química I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Informática no Ensino de Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Quantitativa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Química Analítica Qualitativa"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Quantitativa Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Inorgânica Experimental I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Química Inorgânica I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado de Ensino III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Estágio Supervisionado de Ensino I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Físico-Química III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologias no Ensino de Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 90,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Instrumental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Orgânica Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Reatividade de Compostos Orgânicos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Alfabetização Científica em Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado de Ensino IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 126,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [
+        "Química Geral II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Formação de Professores de Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Físico-Química Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pesquisa no Ensino de Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 90,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "TCC",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 234,
+      "ch_total": 234,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo e documentos normativos na Educação Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado de Ensino V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 144,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [
+        "Estágio Supervisionado de Ensino IV"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "LIBRAS - Língua Brasileira de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química e Sociedade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "TCC",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Avaliação no Ensino de Química",
+      "ch_total": 54
+    },
+    {
+      "nome": "Inclusão no Ensino de Química",
+      "ch_total": 54
+    },
+    {
+      "nome": "Teoria da Subjetividade no Ensino de Química",
+      "ch_total": 54
+    },
+    {
+      "nome": "Multimodalidade e o Ensino de Química",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Quântica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química de Materiais",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Ambiental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Analítica Instrumental II – Cromatografia e Análise Térmica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Métodos cromatográficos aplicados a compostos orgânicos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Inorgânica Experimental II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Organometálica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Redação Científica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Empreendendo com a Química",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química de polímeros naturais e sintéticos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Química Analítica Instrumental Experimental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Análise Estrutural de Compostos Orgânicos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Química Bioinorgânica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ludicidade no Ensino de Química",
+      "ch_total": 54
+    },
+    {
+      "nome": "Divulgação Científica no Ensino de Química",
+      "ch_total": 54
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino I",
+      "nova": "Estágio Supervisionado de Ensino I"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino II",
+      "nova": "Estágio Supervisionado de Ensino II"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino III",
+      "nova": "Estágio Supervisionado de Ensino III"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino III",
+      "nova": "Estágio Supervisionado de Ensino IV"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino IV",
+      "nova": "Estágio Supervisionado de Ensino IV"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino III",
+      "nova": "Estágio Supervisionado de Ensino V"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado de Ensino IV",
+      "nova": "Estágio Supervisionado de Ensino V"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso",
+      "nova": "Trabalho de Conclusão de Curso I"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso",
+      "nova": "Trabalho de Conclusão de Curso II"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACET_EngComputacao_Fisica_Matematica_Quimica_SI/Química Licenciatura_PPC _(2024).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Licenciatura",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

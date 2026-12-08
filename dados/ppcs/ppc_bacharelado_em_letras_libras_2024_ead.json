@@ -1,0 +1,751 @@
+{
+  "curso": "Letras Libras, com Habilitação em Tradutor/Intérprete em Libras - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "Faculdade de Educação a Distância (EaD)",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "Este PPC entrará em vigor no primeiro semestre letivo de 2024.",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos ingressantes a partir de 2024/1 e aos estudantes que ingressaram em anos anteriores por migração obrigatória para o PPC-2024."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3009.6,
+    "horas_relogio": 2508
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2750.4,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 0,
+    "atividades_complementares": 0,
+    "estagio_supervisionado": 259.2,
+    "tcc": 0,
+    "extensao": 316.8,
+    "total": 3009.6
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 0
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 0,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Educação a Distância",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da Educação de Surdos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Leitura e Produção de Texto",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 30,
+      "chp": 30,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras I: Iniciante",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 3,
+      "chp": 57,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 60,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos Linguísticos I: Fonética e Fonologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras II: Iniciante",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 3,
+      "chp": 57,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [
+        "Libras I: Iniciante"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Língua Portuguesa como L1 - I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 30,
+      "chp": 30,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos Linguísticos II: Morfossintaxe",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos da Interpretação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos da Tradução I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 43,
+      "chp": 17,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras III: Pré-Intermediário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 3,
+      "chp": 57,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [
+        "Libras II: Iniciante"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Língua Portuguesa como L1 - II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Escrita de sinais I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos Linguísticos III: Semântica e Pragmática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos da Interpretação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Libras na ambiência do espaço escolar",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras IV: Intermediário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Libras III: Pré-Intermediário"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Língua Portuguesa como L1 - III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos da Tradução II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 48,
+      "chp": 24,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Comunicação e Libras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras V: Intermediário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Libras IV: Intermediário"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Prática de Tradução I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Arte e Libras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Interpretação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras VI: Avançado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Prática de Tradução II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Prática de Tradução I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Tradução",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Libras IV: Intermediário",
+        "Laboratório de Interpretação I",
+        "Prática de Tradução II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Direito linguístico da pessoa surda",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Interpretação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras VII: Avançado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Interpretação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Libras IV: Intermediário",
+        "Laboratório de Interpretação I",
+        "Laboratório de Interpretação II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de interpretação III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras VIII: Acadêmica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Direitos Humanos, Cidadania e Diversidade",
+      "nova": "Educação em direitos Humanos"
+    },
+    {
+      "antiga": "Educação a Distância",
+      "nova": "Educação a Distância"
+    },
+    {
+      "antiga": "Escrita de Sinais",
+      "nova": "Escrita de Sinais I"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Interpretação",
+      "nova": "Estágio Supervisionado em Interpretação"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Tradução",
+      "nova": "Estágio Supervisionado em Tradução"
+    },
+    {
+      "antiga": "Estudos da Interpretação I",
+      "nova": "Estudos da Interpretação I"
+    },
+    {
+      "antiga": "Estudos da Interpretação II",
+      "nova": "Estudos da Interpretação II"
+    },
+    {
+      "antiga": "Estudos da Tradução I",
+      "nova": "Estudos da Tradução I"
+    },
+    {
+      "antiga": "Estudos da Tradução II",
+      "nova": "Estudos da Tradução II"
+    },
+    {
+      "antiga": "Fonética e Fonologia",
+      "nova": "Estudos Linguísticos I: Fonética e Fonologia"
+    },
+    {
+      "antiga": "Fundamentos da Educação de Surdos",
+      "nova": "Fundamentos da Educação de Surdos"
+    },
+    {
+      "antiga": "Laboratório de Interpretação I",
+      "nova": "Laboratório de Interpretação I"
+    },
+    {
+      "antiga": "Laboratório de Interpretação II",
+      "nova": "Laboratório de Interpretação II"
+    },
+    {
+      "antiga": "Laboratório de Interpretação III",
+      "nova": "Laboratório de Interpretação III"
+    },
+    {
+      "antiga": "Leitura e Produção de Texto",
+      "nova": "Leitura e Produção de Texto"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais I",
+      "nova": "Libras I: Iniciante"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais II",
+      "nova": "Libras II: Iniciante"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais III",
+      "nova": "Libras III: Pré-Intermediário"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais IV",
+      "nova": "Libras IV: Intermediário"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais V",
+      "nova": "Libras V: Intermediário"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais VI",
+      "nova": "Libras VI: Avançado"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais VII",
+      "nova": "Libras VII: Avançado"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais VIII",
+      "nova": "Libras VIII: Acadêmica"
+    },
+    {
+      "antiga": "Morfologia",
+      "nova": "Estudos Linguísticos II: Morfossintaxe"
+    },
+    {
+      "antiga": "Sintaxe",
+      "nova": "Estudos Linguísticos II: Morfossintaxe"
+    },
+    {
+      "antiga": "Português I",
+      "nova": "Língua Portuguesa como L1- I"
+    },
+    {
+      "antiga": "Português II",
+      "nova": "Língua Portuguesa como L1- II"
+    },
+    {
+      "antiga": "Português III",
+      "nova": "Língua Portuguesa como L1- III"
+    },
+    {
+      "antiga": "Prática de Tradução I",
+      "nova": "Prática de Tradução I"
+    },
+    {
+      "antiga": "Prática de Tradução II",
+      "nova": "Prática de Tradução II"
+    },
+    {
+      "antiga": "Semântica e Pragmática",
+      "nova": "Estudos Linguísticos III: Semântica e Pragmática"
+    },
+    {
+      "antiga": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "nova": "Sociedade, Meio Ambiente e Sustentabilidade"
+    },
+    {
+      "antiga": "Tópicos em Cultura, Diversidade Étnico-racial e Cidadania",
+      "nova": "Tópicos em Cultura e Diversidade Étnico-racial"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/EAD_Fisica_Biologia_EducFisica_LetrasLibras_RH/PPC Bacharelado em Letras Libras_2024 (EaD).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "EaD",
+  "habilitacao": "Tradução e Interpretação em Libras",
+  "unidade_carga_componentes": "horas_relogio"
+}

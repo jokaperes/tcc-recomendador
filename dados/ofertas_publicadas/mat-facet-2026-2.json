@@ -1,0 +1,289 @@
+{
+ "curso": "Área de Matemática (FACET)",
+ "periodo": "2026-2",
+ "ofertas": [
+  {
+   "nome": "Cálculo Diferencial e Integral II",
+   "curso": "Bacharelado em Engenharia Civil",
+   "fonte": "",
+   "codigo": "06110003704",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "07:20",
+     "fim": "09:00"
+    },
+    {
+     "dia": 4,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral",
+   "curso": "Bacharelado em Engenharia Civil",
+   "fonte": "",
+   "codigo": "06110003577",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Probabilidade e Estatística",
+   "curso": "Engenharia de Alimentos - Bacharelado",
+   "fonte": "",
+   "codigo": "06110004760",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 3,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral II",
+   "curso": "Engenharia de Alimentos - Bacharelado",
+   "fonte": "",
+   "codigo": "06110003704",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 2,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Numérico",
+   "curso": "Engenharia de Alimentos - Bacharelado",
+   "fonte": "",
+   "codigo": "06110004905",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "13:20",
+     "fim": "15:00"
+    },
+    {
+     "dia": 2,
+     "inicio": "13:20",
+     "fim": "15:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral",
+   "curso": "Engenharia de Energia - Bacharelado",
+   "fonte": "",
+   "codigo": "06110003577",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 4,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral III",
+   "curso": "Engenharia de Energia - Bacharelado",
+   "fonte": "",
+   "codigo": "06110003712",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 4,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral II",
+   "curso": "Engenharia de Produção - Bacharelado",
+   "fonte": "",
+   "codigo": "06110003704",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "07:20",
+     "fim": "09:00"
+    },
+    {
+     "dia": 3,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Numérico",
+   "curso": "Engenharia de Produção - Bacharelado",
+   "fonte": "",
+   "codigo": "06110004905",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 3,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Probabilidade e Estatística",
+   "curso": "Bacharelado em Engenharia Civil",
+   "fonte": "",
+   "codigo": "06110004760",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "07:20",
+     "fim": "09:00"
+    },
+    {
+     "dia": 3,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Probabilidade e Estatística",
+   "curso": "Engenharia Mecânica - Bacharelado",
+   "fonte": "",
+   "codigo": "06110004760",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "13:20",
+     "fim": "15:00"
+    },
+    {
+     "dia": 4,
+     "inicio": "13:20",
+     "fim": "15:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral II",
+   "curso": "Engenharia Mecânica - Bacharelado",
+   "fonte": "",
+   "codigo": "06110003704",
+   "turma": "T1",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 3,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  }
+ ]
+}

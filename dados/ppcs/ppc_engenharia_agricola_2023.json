@@ -1,0 +1,1289 @@
+{
+  "curso": "Engenharia Agrícola - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FCA",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2023.1",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se integralmente aos ingressantes a partir de 2023.1; ingressantes anteriores ficam dispensados das 470 h/a de extensão e 144 h/a de optativas, cumprindo o total do curso."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4700,
+    "horas_relogio": 3916.7
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 3816,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 36,
+    "estagio_supervisionado": 198,
+    "tcc": 36,
+    "extensao": 470,
+    "total": 4700
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 9,
+      "maximo": 15
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 10,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Botânica Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ecologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão Rural, Sociologia e Comunicação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Engenharia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Materiais para Construção Mecânica Aplicada a Engenharia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Representação de Instalações Agropecuárias",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Agrometeorologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Algoritmos e Programação Aplicada a Engenharia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução a Metodologia Científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Ciência do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Topografia/Planimetria e Altimetria",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Rural e Agronegócio",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Exploração de Culturas Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Implantação, Condução e Análise de Experimentos Agropecuários",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Probabilidade e Estatística"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Álgebra Linear e Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração Rural e Projetos Agropecuários",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fenômenos de Transporte",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Materiais de Construção",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecânica Vetorial para Engenharia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Física I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecânica dos Solos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Representação de Elementos Mecânicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 18,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geoprocessamento",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Hidráulica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fenômenos de Transporte"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos Numéricos para Engenharia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Resistência dos Materiais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistema Água-Solo-Planta-Atmosfera",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Termodinâmica aplicada a Engenharia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elementos de Máquinas Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Resistência dos Materiais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletrotécnica e Instalações Elétricas Rurais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Física III"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Hidrologia e Drenagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Agrometeorologia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Legislação Profissional Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Motores e Tratores Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecnologias na Produção de Animais Domésticos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Construções Rurais e Ambiência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Materiais de Construção"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletrônica Aplicada à Agricultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Irrigação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Hidráulica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Máquinas e Implementos Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Motores e Tratores Agrícolas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Propriedades Físicas de Produtos Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tratamento e Reaproveitamento de Resíduos na Agricultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Automação de Processos Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Eletrotécnica e Instalações Elétricas Rurais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elaboração de Projetos Científicos e Tecnológicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletrificação Rural",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Eletrotécnica e Instalações Elétricas Rurais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Energia na Agricultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estruturas para Construções Rurais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Resistência dos Materiais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Manejo e Conservação do Solo e da Água",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pré-Processamento e Armazenamento de Produtos Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Propriedades Físicas de Produtos Agrícolas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Agricultura de Precisão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Engenharia de Sistemas Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Obras Hidráulicas Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Hidrologia e Drenagem",
+        "Hidráulica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto de Máquinas Agrícolas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Elementos de Máquinas Agrícolas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projeto e Manejo de Sistemas de Irrigação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Irrigação"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemas de Secagem e Aeração de Grãos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Pré-Processamento e Armazenamento de Produtos Agrícolas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão Universitária",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 470,
+      "ch_total": 470,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Curricular Supervisionado Obrigatório",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 198,
+      "ch_ext": 0,
+      "ch_total": 198,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Elaboração de Projetos Científicos e Tecnológicos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Língua Brasileira de Sinais – Libras",
+      "ch_total": 72
+    },
+    {
+      "nome": "Acionamento de Motores Elétricos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Aproveitamento energético da biomassa",
+      "ch_total": 36
+    },
+    {
+      "nome": "Conhecimento e Tecnologias nas Ciências Agrárias",
+      "ch_total": 36
+    },
+    {
+      "nome": "Desenho Assistido por Computador Aplicado à Engenharia Agrícola",
+      "ch_total": 36
+    },
+    {
+      "nome": "Ergonomia em Máquinas Agrícolas",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos de Projetos de Unidades Armazenadoras de grãos e sementes",
+      "ch_total": 36
+    },
+    {
+      "nome": "Gerenciamento de Unidades Armazenadoras",
+      "ch_total": 54
+    },
+    {
+      "nome": "Introdução a Engenharia de Segurança do Trabalho",
+      "ch_total": 36
+    },
+    {
+      "nome": "Irrigação de Jardins e Gramados Esportivos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Irrigação de Pastagens",
+      "ch_total": 36
+    },
+    {
+      "nome": "Micro Centrais Hidroelétricas",
+      "ch_total": 36
+    },
+    {
+      "nome": "Pós-colheita de Produtos Agrícolas",
+      "ch_total": 36
+    },
+    {
+      "nome": "Práticas de Oficina e Construção Mecânica",
+      "ch_total": 36
+    },
+    {
+      "nome": "Prevenção e Combate a Incêndios e Explosões",
+      "ch_total": 36
+    },
+    {
+      "nome": "Princípios de Fertilidade do Solo",
+      "ch_total": 36
+    },
+    {
+      "nome": "Projetos Georreferenciados",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sustentabilidade na agricultura",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos Especiais em Engenharia Agrícola e Biossistemas I",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos Especiais em Engenharia Agrícola e Biossistemas II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Topografia e Geodésia Aplicada II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Empreendedorismo e Inovação",
+      "ch_total": 36
+    },
+    {
+      "nome": "Instalações Agropecuárias",
+      "ch_total": 36
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Ecologia aplicada à Ciências Agrárias",
+      "nova": "Ecologia"
+    },
+    {
+      "antiga": "Propriedades Físicas de Produtos Agrícolas (72h)",
+      "nova": "Propriedades Físicas de Produtos Agrícolas (54h)"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso (54h)",
+      "nova": "Trabalho de Conclusão de Curso (36h)"
+    },
+    {
+      "antiga": "Extensão Rural, Sociologia e Comunicação (72h)",
+      "nova": "Extensão Rural, Sociologia e Comunicação (54h)"
+    },
+    {
+      "antiga": "Elementos de ciências do solo",
+      "nova": "Introdução à ciência do solo"
+    },
+    {
+      "antiga": "Irrigação de Jardins e Gramados Esportivos (54h)",
+      "nova": "Irrigação de Jardins e Gramados Esportivos (36h)"
+    },
+    {
+      "antiga": "Práticas de Oficina e Construção Mecânica (54h)",
+      "nova": "Práticas de Oficina e Construção Mecânica (36h)"
+    },
+    {
+      "antiga": "Conhecimento e Tecnologias (72h)",
+      "nova": "Conhecimento e Tecnologias nas Ciências Agrárias (36h)"
+    },
+    {
+      "antiga": "Princípios de Fertilidade do Solo (54h)",
+      "nova": "Princípios de Fertilidade do Solo (36h)"
+    },
+    {
+      "antiga": "Sustentabilidade na produção de alimentos e energia",
+      "nova": "Sustentabilidade na agricultura"
+    },
+    {
+      "antiga": "Micro Centrais Hidroelétricas (54h)",
+      "nova": "Micro Centrais Hidroelétricas (36h)"
+    },
+    {
+      "antiga": "Gerenciamento de Unidades Armazenadoras (36h)",
+      "nova": "Gerenciamento de Unidades Armazenadoras (54h)"
+    },
+    {
+      "antiga": "Irrigação de pastagens (54h)",
+      "nova": "Irrigação de pastagens (36h)"
+    },
+    {
+      "antiga": "Termodinâmica Aplicada a Processos de Engenharia Agrícola I",
+      "nova": "Termodinâmica Aplicada a Engenharia Agrícola"
+    },
+    {
+      "antiga": "Algoritmos e Programação para Engenharia Agrícola",
+      "nova": "Algoritmos e Programação Aplicada à Engenharia Agrícola"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado",
+      "nova": "Estágio Supervisionado Obrigatório"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCA_Agronomia_EngAgricola_Aquicultura_Zootecnia/PPC_Engenharia_Agricola_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

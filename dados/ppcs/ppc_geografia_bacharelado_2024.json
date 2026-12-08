@@ -1,0 +1,766 @@
+{
+  "curso": "Geografia - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "Faculdade de Ciências Humanas",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplicável aos ingressantes a partir de 2024"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3165,
+    "horas_relogio": 2637.5
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2520,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 45,
+    "estagio_supervisionado": 108,
+    "tcc": 72,
+    "extensao": 321,
+    "total": 3165
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 7,
+      "maximo": 10
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Disciplina Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Geografia da População",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia, Sociedade e Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geologia I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Laboratório de Textos Científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estatística Aplicada à Geografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia Cultural",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geomorfologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Pensamento Geográfico",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Cartografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Climatologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia Agrária",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia Econômica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Hidrografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Cartografia Temática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Cartografia"
+      ]
+    },
+    {
+      "nome": "Geografia Urbana",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geoprocessamento",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Solos, Ambiente e Espaço",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Campo I: Teoria, Prática e Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 144,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Clima Urbano",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geomorfologia Fluvial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sistemas de Informações Geográficas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teorias e Métodos em Geografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos Especiais em Geografia: Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 204,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Biogeografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado em Geografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 108,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geografia das Indústrias",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Gerenciamento de Recursos Hídricos e Bacias Hidrográficas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sensoriamento Remoto",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 36,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades Complementares de Extensão - Bacharelado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 45,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Disciplina Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Planejamento Ambiental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Planejamento Urbano e Regional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Regionalização do Espaço Mundial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Topografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Campo II: Teoria, Prática e Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 144,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I (TCC I)"
+      ]
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Linguagens e Ensino de Geografia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ensino de Geografia Física",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ensino de Geografia na perspectiva Educacional inclusiva",
+      "ch_total": 72
+    },
+    {
+      "nome": "Estatı́stica Aplicada à Geografia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Dinâmicas Territoriais e Questão Agrária",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografia da América Latina",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografia do Mato Grosso do Sul",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografia e Estudos Ambientais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Clima Urbano",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geomorfologia Fluvial",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografia e Turismo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografia Histórica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografias Indígenas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Industrialização em Mato Grosso do Sul",
+      "ch_total": 72
+    },
+    {
+      "nome": "LIBRAS - Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "PDI - Processamento Digital de Imagens",
+      "ch_total": 72
+    },
+    {
+      "nome": "Território e Territorialização",
+      "ch_total": 72
+    },
+    {
+      "nome": "Saúde e Fronteira(s)",
+      "ch_total": 72
+    },
+    {
+      "nome": "Geografia da Saúde",
+      "ch_total": 72
+    },
+    {
+      "nome": "Urbanização e Cidades Médias",
+      "ch_total": 72
+    },
+    {
+      "nome": "Urbano e cidade em imagens",
+      "ch_total": 72
+    },
+    {
+      "nome": "Redes e Fluxos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Geografia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Cartografia Escolar e Geotecnologias",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação especial",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Climatologia Geográfica",
+      "nova": "Climatologia"
+    },
+    {
+      "antiga": "Geografia, Sociedade e Natureza: concepções e abordagens",
+      "nova": "Geografia, Sociedade e Natureza"
+    },
+    {
+      "antiga": "Cartografia Escolar e Geotecnologias aplicadas ao ensino",
+      "nova": "Cartografia Escolar e Geotecnologias"
+    },
+    {
+      "antiga": "Introdução à Ciência Geográfica",
+      "nova": "Pensamento Geográfico"
+    },
+    {
+      "antiga": "Sistemas de Informação Geográfica",
+      "nova": "Sistemas de Informações Geográficas"
+    },
+    {
+      "antiga": "Gestão de Bacias Hidrográficas",
+      "nova": "Gerenciamento de Recursos Hídricos e Bacias Hidrográficas"
+    },
+    {
+      "antiga": "Trabalho Orientado de Monografia I",
+      "nova": "Trabalho de Conclusão de Curso I (TCC I)"
+    },
+    {
+      "antiga": "Trabalho Orientado de Monografia II",
+      "nova": "Trabalho de Conclusão de Curso II (TCC II)"
+    },
+    {
+      "antiga": "Trabalho Orientado de Monografia III",
+      "nova": "Trabalho de Conclusão de Curso II (TCC II)"
+    },
+    {
+      "antiga": "Geografia e Trabalho de campo I",
+      "nova": "Trabalho de Campo I: teoria, prática e extensão"
+    },
+    {
+      "antiga": "Geografia e Trabalho de campo II",
+      "nova": "Trabalho de Campo II: teoria, prática e extensão"
+    },
+    {
+      "antiga": "Fundamentos de Biogeografia",
+      "nova": "Biogeografia"
+    },
+    {
+      "antiga": "Políticas Públicas de Educação",
+      "nova": "Política e Gestão Educacional"
+    },
+    {
+      "antiga": "Pedologia",
+      "nova": "Solos, Ambiente e Espaço"
+    },
+    {
+      "antiga": "Epistemologia e Ciências Humanas",
+      "nova": "Teorias e Métodos em Geografia"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCH_CienciasSociais_Geografia_Historia_Psicologia/_PPC GEOGRAFIA.pdf",
+    "extraido_em": "2026-08-20",
+    "metodo_correcao": "transcrição local da Tabela 2; sem uso de LLM"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula",
+  "habilitacao": ""
+}

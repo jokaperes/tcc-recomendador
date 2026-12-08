@@ -1,0 +1,1482 @@
+{
+  "_meta": {
+    "fonte": "PPC Bacharelado em Engenharia de Computação - FACET/UFGD (Dourados-MS, 2016; matriz 2014)",
+    "arquivo_origem": "dados/PPCS/FACET_EngComputacao_Fisica_Matematica_Quimica_SI/ppc_engenharia_de_computacao_2016_adendo_2022.pdf",
+    "extraido_em": "2026-06-17",
+    "schema_versao": "1.0",
+    "observacoes": [
+      "ESTE eh o PPC do Joaquim (ingresso 2022, anterior a 2023-1).",
+      "Disciplinas sem codigo no PPC; 'codigo' fica null ate mapear com o historico academico (fonte autoritativa). Codigo conhecido: TCC I = 06110004484 (plano de ensino 2026/1).",
+      "CH em horas-aula (h/a). cht=teorica, chp=pratica, ch_total=total.",
+      "Pre-requisitos da Tabela 1 do PPC 2016. 'TCC II <- TCC I' confirmado na ementa (pre-requisito explicito).",
+      "ELETIVAS (qualquer curso da UFGD) e OPTATIVAS (rol especifico) sao listas distintas neste PPC; ambas extraidas do Quadro 2.",
+      "Periodicidade de oferta NAO consta no PPC 2016 (diferente do 2023); deve ser estimada pelo historico de LODs para a previsao de colacao.",
+      "Limite de creditos/CH por semestre NAO esta no PPC (esta no RGCG da UFGD). Regras de ENADE sao do INEP/MEC. Ambos externos.",
+      "Pré-requisitos das 37 optativas conferidos nas ementas das páginas 72–93 do PDF de origem; pagina_pre_requisitos registra a página do campo, inclusive quando a ficha continua na página seguinte.",
+      "Pré-requisitos explícitos das ementas complementam quatro componentes ausentes da Tabela 1. As divergências de Circuitos Elétricos e Microcontroladores permanecem registradas sem escolher uma fonte por inferência.",
+      "Projeto de Banco de Dados (optativa da matriz 2023) aceita como optativa do PPC 2016 por decisão de Joaquim em 09/11/2026, com base no lançamento OPT do SIGECAD."
+    ],
+    "divergencias_fonte": [
+      {
+        "tipo": "pre_requisito_divergente_entre_secoes",
+        "evidencia": "Análise de Circuitos Elétricos: a Tabela 1 (p. 21) exige Física II; a ementa (p. 39) exige Física III.",
+        "componente": "Análise de Circuitos Elétricos",
+        "campo": "pre_requisitos",
+        "tabela_1": {
+          "pagina": 21,
+          "valor": [
+            "Física II"
+          ]
+        },
+        "ementa": {
+          "pagina": 39,
+          "valor": [
+            "Física III"
+          ]
+        },
+        "tratamento": "Preservados os valores distintos. Sem aprovação nos requisitos das duas fontes, a elegibilidade exige confirmação da coordenação."
+      },
+      {
+        "tipo": "pre_requisito_divergente_entre_secoes",
+        "evidencia": "Microcontroladores e Aplicações: a Tabela 1 (p. 21) exige Eletrônica Digital; a ementa (p. 52) exige Arquitetura e Organização de Computadores.",
+        "componente": "Microcontroladores e Aplicações",
+        "campo": "pre_requisitos",
+        "tabela_1": {
+          "pagina": 21,
+          "valor": [
+            "Eletrônica Digital"
+          ]
+        },
+        "ementa": {
+          "pagina": 52,
+          "valor": [
+            "Arquitetura e Organização de Computadores"
+          ]
+        },
+        "tratamento": "Preservados os valores distintos. Sem aprovação nos requisitos das duas fontes, a elegibilidade exige confirmação da coordenação."
+      },
+      {
+        "tipo": "carga_divergente_entre_secoes",
+        "evidencia": "Estágio Supervisionado: 288 h-aula na matriz (p. 21), na tabela de carga (p. 28) e na ementa (p. 94); a seção 3.9 (p. 97) cita 144.",
+        "componente": "Estágio Supervisionado",
+        "campo": "ch_total",
+        "matriz": {
+          "pagina": 21,
+          "valor": 288
+        },
+        "tabela_carga": {
+          "pagina": 28,
+          "valor": 288
+        },
+        "ementa": {
+          "pagina": 94,
+          "valor": 288
+        },
+        "secao_3_9": {
+          "pagina": 97,
+          "valor": 144
+        },
+        "tratamento": "Mantidas as 288 horas-aula da matriz, da tabela de carga e da ementa; a seção 3.9 cita 144 horas-aula."
+      }
+    ],
+    "identidade_componentes": {
+      "arquivo_oferta": "dados/ofertas/ufgd-lods-tcc-completo/facet_2026_2/0626 - Sistemas de Informação.pdf",
+      "criterio": "Códigos publicados na oferta oficial coincidentes com registros anteriores ao semestre comparado em históricos SIGECAD de EC. Não deduzir equivalência de códigos distintos por nome ou carga."
+    }
+  },
+  "curso": "Bacharelado em Engenharia de Computação",
+  "instituicao": "UFGD",
+  "unidade": "FACET",
+  "ppc": {
+    "versao": "2016",
+    "vigencia": "ingressantes antes de 2023-1",
+    "vigencia_ingresso_max": "2022-2",
+    "regra_versao": "PPC antigo; vale para quem ingressou antes de 2023-1. Ingresso >= 2023-1 segue o PPC 2023.",
+    "vigencia_ingresso_min": "2014-1",
+    "vigencia_fonte": "Res. CEPEC 106/2013 (curso implantado em 2014-1); Res. CEPEC 185/2014 (matriz 2014, efeito em 2015 para todos os matriculados); Res. CEPEC 615/2023 (ingressantes antes de 2023-1)."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4320,
+    "horas_relogio": 3600
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2664,
+    "eixo_comum_universidade": 144,
+    "eletivas": 324,
+    "optativas": 576,
+    "atividades_complementares": 144,
+    "estagio_supervisionado": 288,
+    "tcc": 180,
+    "total": 4320,
+    "nota": "Use estes totais por categoria para ENADE (CH cumprida vs total) e para a previsao de colacao (pendentes por categoria)."
+  },
+  "regras": {
+    "vagas": 60,
+    "turno": "Matutino e vespertino (integral)",
+    "regime_matricula": "Regime de credito semestral",
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 16
+    },
+    "carga_min_max_por_semestre": "Nao definida no PPC; consultar o RGCG da UFGD.",
+    "eixo_universidade": {
+      "escolher": 2,
+      "de_total": 15,
+      "ch_cada": 72,
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "descricao": "Componentes cursaveis em qualquer curso de graduacao da UFGD.",
+      "slots": 5,
+      "ch_exigida": 324
+    },
+    "optativas": {
+      "descricao": "Escolhidas no rol de optativas do curso.",
+      "slots": 8,
+      "ch_exigida": 576
+    },
+    "semipresencial": [
+      "Fundamentos de Sistemas de Informacao",
+      "Metodologia Cientifica para Computacao",
+      "Computacao e Sociedade",
+      "Governanca de TI"
+    ],
+    "tcc": {
+      "tcc1_semestre_ideal": 9,
+      "tcc1_ch": 72,
+      "tcc2_semestre_ideal": 10,
+      "tcc2_ch": 108,
+      "tcc2_requer_aprovacao_tcc1": true
+    },
+    "estagio": {
+      "ch": 288,
+      "pre_requisito": "A partir do 8º semestre (p. 97)."
+    },
+    "atividades_complementares": {
+      "ch": 144
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Desenho por Computador",
+      "codigo": "07008975",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Eixo temático de formação comum à Universidade I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "UNIV",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Eletrônica Digital",
+      "codigo": "07008972",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": "06110004719",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Laboratório de Desenho por Computador",
+      "codigo": "07008977",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 36,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Laboratório de Eletrônica Digital",
+      "codigo": "07008973",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 36,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": "06110004760",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC.",
+      "pre_requisitos_divergentes": [
+        "Cálculo Diferencial e Integral I"
+      ],
+      "pagina_pre_requisitos_ementa": 34
+    },
+    {
+      "nome": "Álgebra Linear e Geometria Analítica",
+      "codigo": "06110003879",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados I",
+      "codigo": "7008708",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Arquitetura e Organização de Computadores",
+      "codigo": "06110004786",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Eletrônica Digital"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral I",
+      "codigo": "06110004735",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Introdução ao Cálculo"
+      ],
+      "pagina_pre_requisitos": 33,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Eixo temático de formação comum à Universidade II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "UNIV",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Eletiva I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "ELT",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eletiva": true
+    },
+    {
+      "nome": "Laboratório de Programação I",
+      "codigo": "7008716",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados II",
+      "codigo": "07008709",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados I"
+      ],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral II",
+      "codigo": "06110003704",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral I"
+      ],
+      "pagina_pre_requisitos": 38,
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Eletiva II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "ELT",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eletiva": true
+    },
+    {
+      "nome": "Fundamentos de Teoria da Computação",
+      "codigo": "07008715",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Física I",
+      "codigo": "06110003917",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Laboratório de Programação II",
+      "codigo": "07008717",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Laboratório de Programação I"
+      ],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados III",
+      "codigo": "07008710",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral III",
+      "codigo": "06110003712",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral II"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Eletiva III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "ELT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eletiva": true
+    },
+    {
+      "nome": "Eletiva IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "ELT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eletiva": true
+    },
+    {
+      "nome": "Física II",
+      "codigo": "06110004913",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Métodos Numéricos para Computação",
+      "codigo": "07008719",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral II"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Análise de Algoritmos",
+      "codigo": "07008711",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Fundamentos de Teoria da Computação"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Banco de Dados I",
+      "codigo": "07008974",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Física III",
+      "codigo": "06110004921",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Física I"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Laboratório de Banco de Dados I",
+      "codigo": "07008976",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 36,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Linguagens Formais e Autômatos",
+      "codigo": "07008718",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Fundamentos de Teoria da Computação"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Análise de Circuitos Elétricos",
+      "codigo": "07008712",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Física II"
+      ],
+      "pre_requisitos_divergentes": [
+        "Física III"
+      ],
+      "pagina_pre_requisitos_ementa": 39,
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Análise de Sinais e Sistemas",
+      "codigo": "07008721",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral III"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Eletiva V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "ELT",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_eletiva": true
+    },
+    {
+      "nome": "Engenharia de Software I",
+      "codigo": "06110004328",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Programação Orientada a Objetos",
+      "codigo": "07008730",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados I"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Circuitos Eletrônicos",
+      "codigo": "07008713",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Análise de Circuitos Elétricos"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Microcontroladores e Aplicações",
+      "codigo": "07008729",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Eletrônica Digital"
+      ],
+      "pre_requisitos_divergentes": [
+        "Arquitetura e Organização de Computadores"
+      ],
+      "pagina_pre_requisitos_ementa": 52,
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Sistemas Operacionais I",
+      "codigo": "07008720",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tecnologia e Comunicação de Dados",
+      "codigo": "07008732",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Inteligência Artificial",
+      "codigo": "06110004646",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Introdução à Computação Gráfica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Álgebra Linear e Geometria Analítica"
+      ]
+    },
+    {
+      "nome": "Laboratório de Computação Gráfica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 36,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Álgebra Linear e Geometria Analítica"
+      ],
+      "pagina_pre_requisitos": 51
+    },
+    {
+      "nome": "Optativa V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Redes de Computadores",
+      "codigo": "06110004450",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Sistemas Distribuídos",
+      "codigo": "06110004409",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Sistemas de Integração e Automação Industrial",
+      "codigo": "07008731",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Microcontroladores e Aplicações"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 144,
+      "ch_total": 144,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Computação e Sociedade",
+      "codigo": "07008733",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "semipresencial": true,
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Optativa VI",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Optativa VII",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": "6110004484",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Empreendedorismo",
+      "codigo": "04000549",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 10,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACE",
+      "pre_requisitos": [],
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Estágio Supervisionado",
+      "codigo": "07008734",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 288,
+      "ch_total": 288,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "semestre_minimo": 8,
+      "pagina_semestre_minimo": 97,
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Optativa VIII",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": null,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": "07009827",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 108,
+      "chp": 0,
+      "ch_total": 108,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I"
+      ],
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    }
+  ],
+  "eletivas": [
+    {
+      "nome": "Ambientes Virtuais Interativos",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Banco de Dados II",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Contabilidade",
+      "ch_total": 72,
+      "lotacao": "FACE"
+    },
+    {
+      "nome": "Custos",
+      "ch_total": 72,
+      "lotacao": "FACE"
+    },
+    {
+      "nome": "Engenharia de Software II",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "codigo": "06110004360",
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Fundamentos de Sistemas de Informação",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "semipresencial": true
+    },
+    {
+      "nome": "Gerência de Projetos",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Gerência de Redes de Computadores",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Introdução à Administração",
+      "ch_total": 72,
+      "lotacao": "FACE"
+    },
+    {
+      "nome": "LIBRAS - Linguagem Brasileira de Sinais",
+      "ch_total": 72,
+      "lotacao": "FAED"
+    },
+    {
+      "nome": "Operações, Produção e Logística",
+      "ch_total": 72,
+      "lotacao": "FACE"
+    },
+    {
+      "nome": "Representação do Conhecimento",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Sistemas de Apoio a Decisão",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "codigo": "06110004433",
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Auditoria e Segurança de Sistemas de Informação",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Seminário em Computação Paralela e Distribuída",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Algoritmos de enumeração e pesquisa em Python com aplicações em jogos",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados II"
+      ],
+      "pagina_pre_requisitos": 66
+    },
+    {
+      "nome": "Processamento e Análise de Imagens",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Informática na Educação",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Paradigmas de Linguagens de Programação",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Seminários",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Empreendedorismo Social",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Recuperação da Informação",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Segurança em Redes de Computadores",
+      "ch_total": 72,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Governança de TI",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "semipresencial": true
+    },
+    {
+      "nome": "Sistemas Embarcados",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_inclusao": "Fora do rol do PPC 2016. Incluída por decisão de Joaquim (10/11/2026): componente obrigatório da matriz 2023 (8º semestre, 72 h/a), sem tabela de equivalência; o PPC 2016 define eletivas como componentes cursáveis em qualquer curso de graduação da UFGD.",
+      "codigo": "07011157",
+      "fonte_codigo": "Histórico SIGECAD de estudante de EC (PPC 2016), conferido por nome e carga horária."
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Arquitetura e Organização de Computadores II",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Arquitetura e Organização de Computadores"
+      ],
+      "pagina_pre_requisitos": 72
+    },
+    {
+      "nome": "Construção de Ontologias",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 73
+    },
+    {
+      "nome": "Controle e Servomecanismo",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Análise de Circuitos Elétricos",
+        "Análise de Sinais e Sistemas"
+      ],
+      "pagina_pre_requisitos": 74
+    },
+    {
+      "nome": "Desenvolvimento de Aplicações Web",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Programação Orientada a Objetos"
+      ],
+      "pagina_pre_requisitos": 74,
+      "codigo": "07008740",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Fenômenos dos Transportes",
+      "ch_total": 72,
+      "lotacao": "FAEN",
+      "pre_requisitos": [
+        "Física II"
+      ],
+      "pagina_pre_requisitos": 76
+    },
+    {
+      "nome": "Interação humano-computador",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 75,
+      "codigo": "07008741",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Qualidade de Software",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 77
+    },
+    {
+      "nome": "Química Tecnológica",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 78
+    },
+    {
+      "nome": "Mecânica Vetorial para Engenharia",
+      "ch_total": 72,
+      "lotacao": "FAEN",
+      "pre_requisitos": [
+        "Física I"
+      ],
+      "pagina_pre_requisitos": 75
+    },
+    {
+      "nome": "Metodologia Científica para Computação",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "semipresencial": true,
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 76,
+      "codigo": "07010250",
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Resistência dos Materiais I",
+      "ch_total": 72,
+      "lotacao": "FAEN",
+      "pre_requisitos": [
+        "Mecânica Vetorial para Engenharia"
+      ],
+      "pagina_pre_requisitos": 78
+    },
+    {
+      "nome": "Sistemas Multiagentes",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 79
+    },
+    {
+      "nome": "Tópicos em Arquitetura de Computadores",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 80
+    },
+    {
+      "nome": "Tópicos em Aprendizagem de Máquina",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 80
+    },
+    {
+      "nome": "Tópicos Avançados em Computação I",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 81
+    },
+    {
+      "nome": "Tópicos Avançados em Computação II",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 81
+    },
+    {
+      "nome": "Tópicos Avançados em Computação III",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 82
+    },
+    {
+      "nome": "Tópicos em Banco de Dados",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 82
+    },
+    {
+      "nome": "Tópicos em Computação Gráfica",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 83
+    },
+    {
+      "nome": "Tópicos em Inteligência Artificial",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 84,
+      "codigo": "07008749",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tópicos em Engenharia de Computação I",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 84
+    },
+    {
+      "nome": "Tópicos em Engenharia de Computação II",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 85
+    },
+    {
+      "nome": "Tópicos em Engenharia de Computação III",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 85
+    },
+    {
+      "nome": "Tópicos em Engenharia de Software",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 86,
+      "codigo": "06110004620",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tópicos em Programação",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 86
+    },
+    {
+      "nome": "Tópicos em Programação de Redes de Computadores",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 87
+    },
+    {
+      "nome": "Tópicos em Programação para Dispositivos Móveis",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 87
+    },
+    {
+      "nome": "Tópicos em Redes de Computadores",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 88
+    },
+    {
+      "nome": "Tópicos em Redes Neurais Artificiais",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 89,
+      "codigo": "07000604",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tópicos em Robótica Móvel",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 89,
+      "codigo": "07000605",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tópicos em Sistemas de Informação",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 90,
+      "codigo": "07008757",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tópicos em Sistemas Embarcados",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 90,
+      "codigo": "07008758",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Tópicos em Sistemas Operacionais",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 91
+    },
+    {
+      "nome": "Tópicos em Telecomunicações",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 92
+    },
+    {
+      "nome": "Tópicos em Teoria da Computação",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 92
+    },
+    {
+      "nome": "Tópicos em Visão Computacional",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 93,
+      "codigo": "07008760",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    },
+    {
+      "nome": "Verificação, Validação e Testes de Software",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "pagina_pre_requisitos": 93
+    },
+    {
+      "nome": "Projeto de Banco de Dados",
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "fonte_inclusao": "Fora do rol do PPC 2016. Incluída por decisão de Joaquim (09/11/2026): o SIGECAD lança a turma da matriz 2023 (PPC 2023, rol de optativas, 72 h/a) como OPT para estudantes do PPC 2016.",
+      "codigo": "07010258",
+      "fonte_codigo": "Históricos SIGECAD de estudantes de EC (PPC 2016), conferidos por nome e carga horária."
+    }
+  ],
+  "eixo_comum_universidade": {
+    "regra": "Cursar 2 das 15 disciplinas do eixo comum à Universidade (72 h/a cada).",
+    "opcoes_parciais": [
+      "Direitos Humanos, Cidadania e Diversidades",
+      "Ciência e cotidiano",
+      "Conhecimento e tecnologias",
+      "Corpo, saúde e sexualidade",
+      "Economias regionais, arranjos produtivos e mercados",
+      "Educação, sociedade e cidadania",
+      "Ética e paradigmas do conhecimento",
+      "Linguagens, lógica e discurso",
+      "Sociedade, meio ambiente e sustentabilidade",
+      "Sustentabilidade na produção de alimentos e energia",
+      "Tecnologia da informação e comunicação",
+      "Território e Fronteiras"
+    ],
+    "observacao": "Rol com as 12 disciplinas que têm ementa na seção 3.7.1 (p. 29-32). O texto cita 15 (p. 29) e 12 (p. 22)."
+  },
+  "equivalencias": [
+    {
+      "antiga": "Desenho por computador (matriz 2013)",
+      "ch_antiga": 72,
+      "nova": "Desenho por computador + Laboratório de Desenho por computador",
+      "ch_nova": 72,
+      "obs": "matriz 2014",
+      "documentada": true,
+      "pagina_fonte": 28,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Eletrônica Digital (matriz 2013)",
+      "ch_antiga": 72,
+      "nova": "Eletrônica Digital + Laboratório de Eletrônica Digital",
+      "ch_nova": 72,
+      "obs": "matriz 2014",
+      "documentada": true,
+      "pagina_fonte": 28,
+      "direcao": "antiga_para_nova"
+    }
+  ],
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

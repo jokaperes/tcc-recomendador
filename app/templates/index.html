@@ -1,0 +1,286 @@
+{% extends "base.html" %}
+{% block conteudo %}
+    <noscript><p class="aviso">Ative o JavaScript para consultar.</p></noscript>
+    <div class="inicio">
+    <aside class="inicio-texto" aria-labelledby="titulo-inicio">
+      <h2 id="titulo-inicio">Sugestões para a sua matrícula</h2>
+      <p>O site confere pré-requisitos, carga horária e horários na oferta do semestre.</p>
+      <ul>
+        <li>Um exemplo de composição, com alternativas</li>
+        <li>A grade semanal com os horários da oferta</li>
+        <li>O que falta em cada categoria do curso</li>
+      </ul>
+    </aside>
+    <form class="cartao consulta" action="/recomendar" method="post" enctype="multipart/form-data" id="form-consulta"{% if ofertas_guardadas %} data-ofertas-guardadas="true"{% endif %}>
+      <fieldset id="campos-consulta" {% if not consentimento.aceito %}disabled{% endif %}>
+      <div class="resumo-consulta" id="resumo-consulta" hidden><p id="texto-resumo-consulta"></p><button type="button" class="botao-link" id="alterar-consulta" aria-controls="campos-consulta">Alterar arquivos e turnos</button></div>
+      <section id="erro-consulta" class="erro resumo-erro" role="alert" tabindex="-1" hidden><h3>Não foi possível concluir a consulta</h3><p id="mensagem-erro-consulta"></p><a id="revisar-consulta" href="#etapa-arquivos">Revisar arquivos e opções</a></section>
+
+      <section class="etapa-consulta" aria-labelledby="etapa-arquivos">
+        <h2 class="visualmente-oculto" id="etapa-arquivos" tabindex="-1">Arquivos</h2>
+        <div class="arquivos{% if ofertas_guardadas %} uma-coluna{% endif %}">
+          <div class="arquivo">
+            <span class="arquivo-titulo">Histórico acadêmico</span>
+            <span class="drop">
+              <label class="botao-arquivo"><input type="file" title="" name="historico" accept="application/pdf,.pdf" required aria-label="Histórico acadêmico"><em>Escolher PDF</em></label>
+              <small class="nome-arquivo">Nenhum arquivo</small>
+            </span>
+            <small>1. <a href="https://sigecad-academico.app.ufgd.edu.br/graduacao/relatorios/historicoacademico" target="_blank" rel="noopener">Baixe no SIGECAD</a> com o login da UFGD<br>2. Escolha o PDF aqui</small>
+          </div>
+          {% if not ofertas_guardadas %}
+          <div class="arquivo">
+            <span class="arquivo-titulo">Ofertas do seu curso</span>
+            <span class="drop">
+              <label class="botao-arquivo"><input type="file" title="" name="lod" accept=".xlsx,.xlsm,.csv,.json,.pdf" multiple aria-label="Ofertas do seu curso"><em>Escolher arquivos</em></label>
+              <small class="nome-arquivo">Nenhum arquivo</small>
+            </span>
+            <small>Até 4 arquivos do mesmo semestre</small>
+          </div>
+          {% endif %}
+        </div>
+        {% if ofertas_guardadas %}
+        <div class="oferta-guardada">
+          <p><strong>O site já tem a oferta de {{ ofertas_guardadas }}.</strong> <span id="texto-oferta-propria" hidden>Você vai enviar a oferta do seu curso.</span></p>
+          <button type="button" class="botao-link" id="alternar-oferta-curso" aria-controls="oferta-curso" aria-expanded="false" data-abrir="Não é de {{ cursos_guardados }}? Enviar a oferta do seu curso" data-fechar="Usar a oferta do site">Não é de {{ cursos_guardados }}? Enviar a oferta do seu curso</button>
+        </div>
+        <div class="arquivos uma-coluna" id="oferta-curso" hidden>
+          <div class="arquivo">
+            <span class="arquivo-titulo">Ofertas do seu curso</span>
+            <span class="drop">
+              <label class="botao-arquivo"><input type="file" title="" name="lod" accept=".xlsx,.xlsm,.csv,.json,.pdf" multiple disabled aria-label="Ofertas do seu curso"><em>Escolher arquivos</em></label>
+              <small class="nome-arquivo">Nenhum arquivo</small>
+            </span>
+            <small>Até 4 arquivos do mesmo semestre</small>
+          </div>
+        </div>
+        {% endif %}
+        <label class="opcao-externa"><input type="checkbox" name="incluir_outros_cursos" id="incluir-outros-cursos" value="true" aria-controls="ofertas-adicionais"> Incluir ofertas de outros cursos</label>
+        <div id="ofertas-adicionais" class="ofertas-adicionais" hidden>
+          {% if outros_cursos_guardados %}<div class="oferta-guardada"><p><strong>O site já inclui as ofertas de {{ outros_cursos_guardados }}.</strong></p></div>{% endif %}
+          <div class="arquivo">
+            <span class="arquivo-titulo">Outros cursos{% if outros_cursos_guardados %} <small>(opcional)</small>{% endif %}</span>
+            <span class="drop">
+              <label class="botao-arquivo"><input type="file" title="" name="lods_externas" accept=".xlsx,.xlsm,.csv,.json,.pdf" multiple disabled aria-label="Ofertas de outros cursos"><em>Escolher arquivos</em></label>
+              <small class="nome-arquivo">Nenhum arquivo</small>
+            </span>
+            <small>{% if outros_cursos_guardados %}Envie só se quiser incluir um curso que não está acima. O site usa até 4 listas de oferta por consulta.{% else %}Listas de oferta de outros cursos, se você tiver{% endif %}</small>
+          </div>
+        </div>
+      </section>
+
+      <fieldset class="etapa-consulta">
+        <legend class="etapa-titulo" id="etapa-turnos">Turnos disponíveis</legend>
+        <div class="escolhas-turno">
+          <label class="turno"><input type="checkbox" name="turnos" value="manha" checked> <span><strong>Manhã</strong> <small>até 12h</small></span></label>
+          <label class="turno"><input type="checkbox" name="turnos" value="tarde" checked> <span><strong>Tarde</strong> <small>12h–18h</small></span></label>
+          <label class="turno"><input type="checkbox" name="turnos" value="noite" checked> <span><strong>Noite</strong> <small>após 18h</small></span></label>
+        </div>
+      </fieldset>
+
+      <section class="etapa-consulta etapa-envio" aria-label="Versão e consulta">
+        <input type="hidden" name="autorizar_transferencia" id="autorizar-transferencia" value="false">
+        <div class="linha-acao">
+          <label class="variante">
+            <span>Versão</span>
+            <select name="variante">
+              <option value="v1" {% if variante == 'v1' %}selected{% endif %}>V1 · Algoritmo local</option>
+              <option value="v2" {% if variante == 'v2' %}selected{% endif %}>V2 · IA, instruções mínimas</option>
+              <option value="v3" {% if variante == 'v3' %}selected{% endif %}>V3 · IA, instruções estruturadas</option>
+              <option value="v4" {% if variante == 'v4' %}selected{% endif %}>V4 · IA + composição local</option>
+            </select>
+          </label>
+          <button type="submit" id="btn-enviar" aria-describedby="consulta-privacidade">Consultar sugestões</button>
+          <p class="envio-externo" id="consulta-privacidade" hidden>Envia um resumo acadêmico, sem nome, CPF ou RGA. Se o site não conseguir ler a lista de oferta, o texto dela também vai para a IA. <a href="/informacoes#servicos-externos">Privacidade</a></p>
+        </div>
+        <div id="status-consulta" class="status-consulta" role="status" aria-live="polite" aria-atomic="true" hidden><span class="indicador-processamento" aria-hidden="true"></span><span id="mensagem-status-consulta"></span></div>
+        <div class="acoes-secundarias">
+          <button type="button" class="botao-link" id="limpar-arquivos">Limpar</button>
+          <div class="consultas-salvas" id="consultas-salvas" hidden>
+            <span id="titulo-consultas-salvas">Resultados salvos:</span>
+            <span class="consultas-versoes" id="consultas-versoes" role="group" aria-labelledby="titulo-consultas-salvas"></span>
+          </div>
+        </div>
+      </section>
+      </fieldset>
+    </form>
+    </div>
+
+    <div id="saida-consulta" aria-live="polite" aria-busy="false">
+    {% if erro %}<section class="erro" role="alert">{{ erro }}</section>{% endif %}
+    {% if resultado %}
+    {% set restricoes = resultado.bloqueadas | rejectattr("diagnostico.motivo.value", "in", ["ja_aprovada", "em_andamento"]) | list %}
+    <section class="resultado" data-variante="{{ resultado.variante }}">
+      <header class="resultado-topo">
+        <h2 class="resultado-titulo" tabindex="-1">Sugestões <span class="selo">{{ resultado.variante | upper }}</span></h2>
+        {% set ofertas = resultado | resumo_ofertas %}
+        <p class="sub">{{ resultado.curso | nome_curso }} · PPC {{ resultado.ppc_versao }}{% if not ofertas.propria %} · Oferta {{ resultado.periodo_lod }}{% endif %}</p>
+        {% if ofertas.propria or ofertas.outros %}<p class="nota-oferta">{% if ofertas.propria %}Oferta {{ ofertas.propria.periodo }} guardada no site{% if ofertas.propria.data %} ({{ ofertas.propria.data }}){% endif %} · <a href="#etapa-arquivos">Enviar versão mais nova</a>{% endif %}{% if ofertas.outros %}{% if ofertas.propria %}<br>{% endif %}Outros cursos: {{ ofertas.outros | join(", ") }}{% endif %}</p>{% endif %}{% for fonte in resultado.fontes_oferta if "lida com IA" in fonte %}<p class="nota-oferta"><strong>Lista de oferta:</strong> {{ fonte }}</p>{% endfor %}
+      </header>
+      <p class="aviso-decisao">{% if resultado.variante == 'v1' %}As verificações automáticas{% else %}A IA e as verificações automáticas{% endif %} podem errar. A decisão de matrícula é sua.</p>
+      {% set avisos = resultado | avisos_visiveis %}
+      {% if avisos %}<ul class="avisos-resultado" aria-label="Observações sobre os documentos">{% for aviso in avisos %}<li>{{ aviso }}</li>{% endfor %}</ul>{% endif %}
+
+      <section class="grade-semanal" aria-labelledby="titulo-grade">
+  <h3 class="titulo-secao" id="titulo-grade">Grade do exemplo</h3>
+  {% if grade_semanal.linhas %}
+  <div class="grade-rolagem" tabindex="0" role="region" aria-label="Grade semanal de horários">
+    <table class="grade-tabela">
+      <caption class="visualmente-oculto">Horários da lista de oferta</caption>
+      <thead>
+        <tr>
+          <th scope="col">Horário</th>
+          {% for dia in grade_semanal.dias %}<th scope="col">{{ dia }}</th>{% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for linha in grade_semanal.linhas %}
+        <tr>
+          <th scope="row">{{ linha.inicio }}–{{ linha.fim }}</th>
+          {% for eventos in linha.celulas %}
+          <td>
+            {% for disciplina in eventos %}
+            <div class="grade-aula">
+              <strong>{{ disciplina.nome }}</strong>
+              {% if disciplina.turma and disciplina.turma not in ['—', 'PPC'] %}<span>Turma {{ disciplina.turma }}</span>{% endif %}
+            </div>
+            {% endfor %}
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <ul class="grade-dias">{% for dia, aulas in grade_semanal.por_dia %}<li><h4>{{ dia }}</h4><ul>{% for _, inicio, fim, d in aulas %}<li><span class="grade-hora">{{ inicio }}–{{ fim }}</span> <span><strong>{{ d.nome }}</strong>{% if d.turma and d.turma not in ['—', 'PPC'] %} <small>Turma {{ d.turma }}</small>{% endif %}</span></li>{% endfor %}</ul></li>{% endfor %}</ul>
+  {% elif not grade_semanal.sem_horario %}
+  <p class="nota-secao">Nenhuma disciplina com horário na oferta.</p>
+  {% endif %}
+  {% if grade_semanal.sem_horario %}
+  <p class="grade-sem-horario"><strong>Sem horário na oferta:</strong> {% for disciplina in grade_semanal.sem_horario %}{{ disciplina.nome }}{{ ', ' if not loop.last }}{% endfor %}</p>
+  {% endif %}
+</section>
+
+      <div class="colunas">
+        <div class="coluna-sugestoes">
+          <div class="cabecalho-secao">
+            <h3 class="titulo-secao" id="sugestoes-disciplinas">Exemplo de composição</h3>
+            {% if resultado.ch_sugerida %}<span class="total-carga">{{ resultado.ch_sugerida }}&nbsp;h/a</span>{% endif %}
+          </div>
+          {% set divisao = resultado.ch_sugerida and resultado.ch_atividades %}
+          {% if divisao or resultado.ch_limite %}{% set rotulos = {"TCC (PPC)": "TCC", "Estágio (PPC)": "estágio", "Atividade (PPC)": "atividades", "Extensão (PPC)": "extensão"} %}{% set presentes = [] %}{% for origem in resultado.recomendadas | map(attribute="origem") | unique %}{% if origem in rotulos %}{% set _ = presentes.append(rotulos[origem]) %}{% endif %}{% endfor %}<p class="nota-secao">{% if divisao %}{{ resultado.ch_componentes_regulares }}&nbsp;h/a em disciplinas + {{ resultado.ch_atividades }}&nbsp;h/a de {{ presentes | join(", ") if presentes else "atividades do PPC" }}{% if resultado.ch_limite %} · limite{% endif %}{% else %}Limite{% endif %}{% if resultado.ch_limite %} de {{ resultado.ch_limite }}&nbsp;h/a, o semestre mais pesado do fluxo ideal do PPC{% endif %}.</p>{% endif %}
+          {% if not resultado.recomendadas %}
+          <div class="vazio"><p><strong>Nenhuma disciplina sugerida.</strong> Revise os arquivos ou os turnos{% if resultado.a_confirmar or restricoes %} e veja o que <a href="#restricoes-disciplinas">precisa de confirmação</a>{% endif %}.</p></div>
+          {% endif %}
+          {% for d in resultado.recomendadas %}
+          {% set estado = d | estado_horario %}
+          <article class="disc ok{% if estado %} sem-horario{% endif %}" data-nome="{{ d.nome }}">
+            <h4>{{ d.nome }}</h4>
+            <p class="disc-meta">{{ d.origem | replace(" (PPC)", "") }} · {{ d.ch }}&nbsp;h/a{% if d is not sem_turma and d.turma %} · turma {{ d.turma }}{% endif %}{% set sem = d | semestre_ideal %}{% if sem %} · {{ sem }}{% endif %}</p>
+            {% if d.horarios %}<p class="hora">{{ d.horarios | horarios }}</p>{% endif %}
+            {% if estado %}<p class="estado-disciplina">{{ estado }}</p>{% endif %}
+            {% if d.equivale_a %}<p class="oferta-origem">Disciplina da matriz nova que vale por {{ d.equivale_a | join(" + ") }} no seu PPC. Confirme o aproveitamento com a coordenação.</p>{% endif %}
+            {% if d.curso_oferta is outro_curso(resultado.curso) %}<p class="oferta-origem">Turma de {{ d.curso_oferta | curso_curto }} · vaga depende da coordenação</p>{% endif %}
+          </article>
+          {% endfor %}
+          {% set alternativas = resultado.alternativas | rejectattr("nome", "in", resultado.recomendadas | map(attribute="nome") | list) | list %}
+          {% if alternativas %}
+          <details class="cartao alternativas">
+            <summary>Alternativas ({{ alternativas|length }}): substituem itens do exemplo</summary>
+            {% for d in alternativas %}
+            <article class="disc alternativa">
+              <h4>{{ d.nome }}</h4>
+              {% set estado = d | estado_horario %}
+              <p class="disc-meta">{{ d.origem | replace(" (PPC)", "") }} · {{ d.ch }}&nbsp;h/a{% if d is not sem_turma and d.turma %} · turma {{ d.turma }}{% endif %}</p>
+              {% if d.horarios %}<p class="hora">{{ d.horarios | horarios }}</p>{% endif %}
+              {% if estado %}<p class="estado-disciplina">{{ estado }}</p>{% endif %}
+              {% if d.curso_oferta is outro_curso(resultado.curso) %}<p class="oferta-origem">Turma de {{ d.curso_oferta | curso_curto }} · vaga depende da coordenação</p>{% endif %}
+            </article>
+            {% endfor %}
+          </details>
+          {% endif %}
+          {% if resultado.pendencias %}
+          {% set so_obrigatorias = resultado.pendencias | rejectattr("origem", "equalto", "Obrigatória") | list | length == 0 %}
+          {% set voltam = resultado.pendencias | selectattr("previsao") | list %}
+          {% set procurar = resultado.pendencias | rejectattr("previsao") | list %}
+          <div class="sem-turma-curso">
+            <p><strong>{{ "Obrigatórias" if so_obrigatorias else "Pendentes" }} sem turma do seu curso em {{ resultado.periodo_lod | replace(".", "-") }}</strong></p>
+            {% for grupo, titulo in [(procurar, "Sem turma prevista no seu curso: procure em outro curso"), (voltam, "Costumam ter turma no outro semestre")] %}{% if grupo %}
+            {% if voltam and procurar %}<p class="grupo-motivo">{{ titulo }}</p>{% endif %}
+            {% macro item_pendente(d) %}{% set cursos = d.nome | outros_cursos(resultado.curso, 3) %}{% set detalhes = [d.previsao, ("também em " ~ cursos) if cursos, d.substituto, (d.dica ~ ((": " ~ d.exemplos | join(", ") ~ ".") if d.exemplos else "")) if d.dica] | select | join(" · ") %}<li>{{ d.nome }} <small>{% if not so_obrigatorias %}{{ d.origem }} · {% endif %}{{ d.ch }}&nbsp;h/a</small>{% if detalhes %}<small class="pendente-detalhe">{{ detalhes[:1] | upper }}{{ detalhes[1:] }}</small>{% endif %}</li>{% endmacro %}
+            <ul>{% for d in grupo[:4] %}{{ item_pendente(d) }}{% endfor %}</ul>
+            {% if grupo | length > 4 %}<details class="mais-pendentes"><summary>Mais {{ grupo | length - 4 }}</summary><ul>{% for d in grupo[4:] %}{{ item_pendente(d) }}{% endfor %}</ul></details>{% endif %}
+            {% endif %}{% endfor %}
+            <p class="nota-secao">Procure turma em outro curso e confirme com a coordenação.</p>
+          </div>
+          {% endif %}
+        </div>
+
+        <div class="coluna-restricoes" id="restricoes-disciplinas">
+          {% if resultado.a_confirmar or restricoes %}
+          <h3 class="titulo-secao">Confirme com a coordenação</h3>
+          {% if resultado.a_confirmar %}
+          <div class="grupo-confirmacao">
+            <p><strong>Aproveitamento a confirmar</strong></p>
+            {% macro item_confirmar(d) %}<li>{{ d.nome }}{% if d.curso_oferta is outro_curso(resultado.curso) %} <small>({{ d.curso_oferta | curso_curto }})</small>{% endif %}</li>{% endmacro %}
+            {% for grupo in resultado.a_confirmar | groupby("justificativa") %}{% set visiveis = 6 if grupo.list | length > 8 else 8 %}
+            <p class="grupo-motivo">{{ grupo.grouper | rotulo_confirmacao }}</p>
+            <ul>{% for d in grupo.list[:visiveis] %}{{ item_confirmar(d) }}{% endfor %}</ul>
+            {% if grupo.list | length > visiveis %}<details class="mais-pendentes"><summary>Mais {{ grupo.list | length - visiveis }}</summary><ul>{% for d in grupo.list[visiveis:] %}{{ item_confirmar(d) }}{% endfor %}</ul></details>{% endif %}
+            {% endfor %}
+          </div>
+          {% endif %}
+          {% if restricoes %}
+          <div class="grupo-confirmacao">
+            <p><strong>Ainda não elegíveis</strong></p>
+            <ul class="lista-restricoes">{% for d in restricoes %}<li><span class="motivo">{{ d.diagnostico.motivo.value | motivo }}</span> {{ d.nome }}<small>{{ d.diagnostico.detalhe }}</small></li>{% endfor %}</ul>
+          </div>
+          {% endif %}
+          {% endif %}
+
+          {% if resultado.omissoes %}
+          <h3 class="titulo-secao">Obrigatórias elegíveis que a IA não incluiu</h3>
+          <ul class="lista-simples">{% for d in resultado.omissoes %}<li>{{ d.nome }}</li>{% endfor %}</ul>
+          {% endif %}
+
+        </div>
+      </div>
+
+
+      <section class="faixa-progresso">
+          {% if resultado.categorias or resultado.enade or resultado.colacao %}
+          <h3 class="titulo-secao" id="titulo-categorias">Progresso curricular</h3>
+          <div class="progresso">
+          {% if resultado.colacao or resultado.enade %}
+          <dl class="indicadores">
+            {% if resultado.colacao %}<div><dt>Conclusão curricular estimada</dt><dd>{{ resultado.colacao.periodo | replace(".", "-") if resultado.colacao.periodo else "Sem estimativa" }}</dd>{% if not resultado.colacao.periodo %}<dd class="indicador-nota">{{ resultado.colacao.detalhe }}</dd>{% endif %}</div>{% endif %}
+            {% if resultado.enade %}<div><dt>Carga cumprida para o ENADE (estimativa)</dt><dd>{{ ("%.1f"|format(resultado.enade.percentual))|replace(".", ",") }}%</dd><dd class="indicador-nota">{{ resultado.enade | enade_resumo }}</dd></div>{% endif %}
+          </dl>
+          {% endif %}
+          {% if resultado.categorias %}
+          {% set concluidas = [] %}{% set abertas = [] %}
+          {% for c in resultado.categorias %}{% if c.exigida and c.cumprida >= c.exigida and not c.pendentes and not c.falta %}{% set _ = concluidas.append(c) %}{% else %}{% set _ = abertas.append(c) %}{% endif %}{% endfor %}
+          {% if abertas %}
+          <ul class="categorias">
+            {% for c in abertas %}
+            {% set raw = (c.cumprida / c.exigida * 100) if c.exigida else 0 %}
+            {% set pct = raw if raw <= 100 else 100 %}
+            <li>
+              <span class="cat-nome">{{ c.categoria }}</span>
+              <span class="cat-valor">{{ c.cumprida | milhar }}/{{ c.exigida | milhar }}&nbsp;h/a</span>
+              <progress class="trilha" value="{{ c.cumprida if c.cumprida <= c.exigida else c.exigida }}" max="{{ c.exigida if c.exigida > 0 else 1 }}" aria-label="{{ c.categoria }}: {{ ("%.0f"|format(pct)) }}% concluído">{{ ("%.0f"|format(pct)) }}%</progress>
+              {% if c.pendentes or c.andamento %}<small class="cat-estado">{% if c.pendentes %}{{ "Falta" if c.pendentes|length == 1 else "Faltam" }} {{ c.pendentes|join(" e ") }}{% endif %}{% if c.pendentes and c.andamento %} · {% endif %}{% if c.andamento %}{{ c.andamento }} em andamento{% endif %}</small>{% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+          {% if concluidas %}<p class="cat-concluidas"><strong>Categorias concluídas:</strong> {% for c in concluidas %}{{ c.categoria }}{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+          {% endif %}
+          </div>
+          {% endif %}
+      </section>
+
+    </section>
+    {% endif %}
+    </div>
+
+{% endblock %}

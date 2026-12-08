@@ -1,0 +1,1244 @@
+{
+  "curso": "Ciências Biológicas - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "Faculdade de Ciências Biológicas e Ambientais (FCBA)",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2023",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos discentes ingressantes a partir de 2023"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3960,
+    "horas_relogio": 3300
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2610,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 360,
+    "atividades_complementares": 72,
+    "estagio_supervisionado": 432,
+    "tcc": 90,
+    "extensao": 396,
+    "total": 3960
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 12
+    },
+    "optativas": {
+      "ch_exigida": 360
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Bases Legais para Atuação do Biólogo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia Celular",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Ambiental - Princípios e Práticas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Filosofia da Ciência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Matemática e Estatística para Ciências Biológicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemática Filogenética e Classificação Biológica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Anatomia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Biologia Celular"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia do Desenvolvimento",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Gestão Ambiental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Histologia Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Biologia Celular"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Práticas Extensionistas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico- racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biofísica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia Molecular",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Microbiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Morfologia Externa dos Vegetais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Parasitologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Invertebrados I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Anatomia e Fisiologia Humana",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Diversidade de Microrganismos em Ambientes Naturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Microbiologia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia Científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Invertebrados II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Zoologia dos Invertebrados I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ecologia de Indivíduos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Genética",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Imunologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Paleontologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemática Vegetal I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Cordados I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biogeografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia da Conservação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ecologia de Populações",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Ecologia de Indivíduos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa V",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemática Vegetal II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 18,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Morfologia Externa dos Vegetais",
+        "Sistemática Vegetal I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Cordados II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Zoologia dos Cordados I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Botânica Econômica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ecologia de Comunidades e Ecossistemas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Ecologia de Indivíduos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Evolução",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa VI",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso em Ciências Biológicas I (TCC I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 396,
+      "ch_total": 396,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Ciências Biológicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 432,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso em Ciências Biológicas II (TCC II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso em Ciências Biológicas I (TCC I)"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Abordagens em Neurociência para o Ensino de Ciências e de Biologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Agroecologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Análise Ambiental do Meio Biótico: Fauna",
+      "ch_total": 72
+    },
+    {
+      "nome": "Aplicações Biotecnológicas de Enzimas Microbianas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Auditoria de Sistema de Gestão",
+      "ch_total": 54
+    },
+    {
+      "nome": "Avaliação de Impactos Ambientais e Licenciamento Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Avaliação e Gerenciamento de Riscos Ambientais",
+      "ch_total": 54
+    },
+    {
+      "nome": "Bioestatística Experimental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Bioinformática I",
+      "ch_total": 54
+    },
+    {
+      "nome": "Bioinformática II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Biologia de Campo",
+      "ch_total": 36
+    },
+    {
+      "nome": "Biologia e Conservação dos Meliponíneos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Biomorfologia de Insetos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Bioprocessos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Bioquímica II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Biossegurança e Bioética",
+      "ch_total": 54
+    },
+    {
+      "nome": "Biotecnologia Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Biotecnologia Animal",
+      "ch_total": 36
+    },
+    {
+      "nome": "Biotecnologia no Controle de Pragas",
+      "ch_total": 54
+    },
+    {
+      "nome": "Biotecnologia Vegetal",
+      "ch_total": 72
+    },
+    {
+      "nome": "Botânica de Campo",
+      "ch_total": 54
+    },
+    {
+      "nome": "Comportamento Animal",
+      "ch_total": 54
+    },
+    {
+      "nome": "Direito Ambiental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ecologia da Paisagem",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ecologia da Polinização",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ecologia de Campo",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ecologia de Riachos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ecologia e comportamento de aranhas",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ecologia Numérica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Engenharia Genética I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Engenharia Genética II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Ensaios Microbiológicos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Enzimologia e Tecnologia de Processos Microbianos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Epidemiologia para Ciências Biológicas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Etnobiologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Fisiologia de Microrganismos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Fitotaxonomia Aplicada",
+      "ch_total": 54
+    },
+    {
+      "nome": "Fundamentos de Limnologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Geotecnologia Instrumental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão da Biodiversidade",
+      "ch_total": 36
+    },
+    {
+      "nome": "Gestão de Áreas Naturais Protegidas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão de Qualidade de Produtos e Bioprocessos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Gestão Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão de Resíduos Sólidos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Higiene e Saúde",
+      "ch_total": 54
+    },
+    {
+      "nome": "Histologia de órgãos e sistemas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ictiologia de Água Doce",
+      "ch_total": 72
+    },
+    {
+      "nome": "Insetos sociais",
+      "ch_total": 54
+    },
+    {
+      "nome": "Introdução à Biotecnologia",
+      "ch_total": 36
+    },
+    {
+      "nome": "Introdução à Microinformática",
+      "ch_total": 54
+    },
+    {
+      "nome": "Inventário, manejo e conservação da flora e da vegetação",
+      "ch_total": 72
+    },
+    {
+      "nome": "LIBRAS – Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Legislação em Ciências Biológicas e Ambientais",
+      "ch_total": 54
+    },
+    {
+      "nome": "Melhoramento Genético Vegetal",
+      "ch_total": 72
+    },
+    {
+      "nome": "Microbiologia Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Microbiologia Industrial",
+      "ch_total": 72
+    },
+    {
+      "nome": "Monitoramento Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Morfofisiologia Celular Comparada",
+      "ch_total": 72
+    },
+    {
+      "nome": "Origem e evolução de plantas terrestres",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ornitologia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Paisagismo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Prática de Inferência Filogenética Molecular",
+      "ch_total": 72
+    },
+    {
+      "nome": "Princípios de lógica de programação em R e Python",
+      "ch_total": 36
+    },
+    {
+      "nome": "Poluição Ambiental",
+      "ch_total": 54
+    },
+    {
+      "nome": "Recuperação de Áreas Degradadas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Redação Científica",
+      "ch_total": 54
+    },
+    {
+      "nome": "Sensoriamento Remoto",
+      "ch_total": 54
+    },
+    {
+      "nome": "Sustentabilidade, segurança alimentar e saúde nas cadeias agroalimentares",
+      "ch_total": 54
+    },
+    {
+      "nome": "Taxonomia e Sistemática de Insetos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tecnologia no Ensino de Ciências da Natureza",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos em Biologia Celular e Molecular",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos em Corpo, Saúde e Sexualidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Biotecnologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos Especiais em Meio Ambiente e Biodiversidade",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos Especiais em Saúde",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tratamento e Controle de Efluentes e Resíduos",
+      "ch_total": 54
+    },
+    {
+      "nome": "Trilhas Interpretativas para o Ensino de Ciências e de Biologia",
+      "ch_total": 54
+    },
+    {
+      "nome": "Unidades de Conservação",
+      "ch_total": 54
+    },
+    {
+      "nome": "Zoonose",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Bioestatística",
+      "nova": "Matemática e Estatística para Ciências Biológicas"
+    },
+    {
+      "antiga": "Introdução ao Cálculo",
+      "nova": "Matemática e Estatística para Ciências Biológicas"
+    },
+    {
+      "antiga": "Biogeografia",
+      "nova": "Biogeografia"
+    },
+    {
+      "antiga": "Evolução",
+      "nova": "Evolução"
+    },
+    {
+      "antiga": "Gestão Ambiental",
+      "nova": "Fundamentos de Gestão Ambiental"
+    },
+    {
+      "antiga": "Histologia Básica",
+      "nova": "Histologia Básica"
+    },
+    {
+      "antiga": "Metodologia Científica",
+      "nova": "Filosofia da Ciência"
+    },
+    {
+      "antiga": "Metodologia Científica",
+      "nova": "Metodologia Científica"
+    },
+    {
+      "antiga": "Morfologia Externa dos Vegetais",
+      "nova": "Morfologia Externa dos Vegetais"
+    },
+    {
+      "antiga": "Tópicos Especiais para Atuação do Biólogo",
+      "nova": "Bases Legais para Atuação do Biólogo"
+    },
+    {
+      "antiga": "Zoologia dos Cordados I",
+      "nova": "Zoologia dos Cordados I"
+    },
+    {
+      "antiga": "Zoologia dos Cordados II",
+      "nova": "Zoologia dos Cordados II"
+    },
+    {
+      "antiga": "Ecologia",
+      "nova": "Ecologia de Indivíduos"
+    },
+    {
+      "antiga": "Fisiologia de Microrganismos",
+      "nova": "Diversidade de Microrganismos em Ambientes Naturais"
+    },
+    {
+      "antiga": "Fundamentos de Aquicultura",
+      "nova": "Fundamentos de Limnologia"
+    },
+    {
+      "antiga": "Legislação em Ciências Biológicas e Ambientais",
+      "nova": "Direito Ambiental"
+    },
+    {
+      "antiga": "Corpo, Saúde e Sexualidade",
+      "nova": "Tópicos em Corpo, Saúde e Sexualidade"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCBA_Biologia_Biotecnologia_GestaoAmbiental/Ciências Biológicas-Bacharelado_PPC (2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

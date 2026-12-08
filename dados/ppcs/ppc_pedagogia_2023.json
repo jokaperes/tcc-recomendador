@@ -1,0 +1,1212 @@
+{
+  "curso": "Pedagogia - Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "FAED",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos discentes com ingresso a partir de 2024."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4068,
+    "horas_relogio": 3390
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2304,
+    "eixo_comum_universidade": 144,
+    "eletivas": 0,
+    "optativas": 360,
+    "atividades_complementares": 252,
+    "estagio_supervisionado": 540,
+    "tcc": 180,
+    "extensao": 288,
+    "total": 4068
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 16
+    },
+    "optativas": {
+      "ch_exigida": 360
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 144
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Eixo Comum à universidade I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Filosofia da Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da Educação Infantil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Didática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História da Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo da Educação Infantil I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Didática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de textos Científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sociologia Geral e da Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria e Prática do Currículo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Teórico-Práticas de Aprofundamento I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo da Educação Infantil II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo e Alfabetização",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo e Ensino de Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História da Educação Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 96,
+      "ch_total": 96,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo e Ensino de Ciências e Saúde",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo e Ensino de História e Geografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo e Ensino de Língua Portuguesa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado na Docência da Educação Infantil I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 96,
+      "ch_total": 96,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado na Docência da Educação Infantil II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos e Técnicas de Pesquisa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Normas Jurídico-Legais da Educação Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 1",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Política e Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Arte, Corpo e Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 96,
+      "ch_total": 96,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado na docência nos Anos Iniciais do Ensino Fundamental I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 2",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 3",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pesquisa em Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em outros Espaços Educacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eixo Comum à universidade II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Estágio Supervisionado em Outros Espaços Educacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado na docência nos Anos Iniciais do Ensino Fundamental II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "LIBRAS - Língua Brasileira de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Organização e gestão da Educação Escolar",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Graduação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Pesquisa em Educação"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Teórico-Práticas de Aprofundamento II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 126,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado na Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Medida e Avaliação na Educação Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 4",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa 5",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Graduação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Trabalho de Graduação I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico- racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Avaliação e Qualidade educacional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Avaliação Institucional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação à Distância",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Economia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Literatura",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Relações de Gênero",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Tecnologias da Informação e da Comunicação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Trabalho",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação Escolar Indígena",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação Especial e Inclusiva",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação no Campo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação, Família e Políticas sociais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Fundamentos e Metodologia da Educação de Jovens e Adultos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão de Ações Socioeducativas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão de Unidades Educacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão Democrática da Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "História da Infância",
+      "ch_total": 72
+    },
+    {
+      "nome": "Historiografia da Educação Brasileira",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Arte e do Movimento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Ciências e Saúde",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de História e Geografia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Língua Portuguesa",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Matemática",
+      "ch_total": 72
+    },
+    {
+      "nome": "Políticas de Educação Superior",
+      "ch_total": 72
+    },
+    {
+      "nome": "Políticas e Gestão da Alfabetização",
+      "ch_total": 72
+    },
+    {
+      "nome": "Projetos e Estudos independentes",
+      "ch_total": 72
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento Infantil",
+      "ch_total": 72
+    },
+    {
+      "nome": "Recreação e Lazer na Escola",
+      "ch_total": 72
+    },
+    {
+      "nome": "Temas Emergentes em Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Didática, Currículo e Ensino",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Educação, Inclusão e Diversidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Fundamentos da Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Políticas, Gestão e Avaliação da Educação",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Educação Especial",
+      "nova": "Educação Especial"
+    },
+    {
+      "antiga": "Laboratório de Textos Científicos I",
+      "nova": "Laboratório de Textos Científicos I"
+    },
+    {
+      "antiga": "Tópicos em Cultura e Diversidade Etnico-racial",
+      "nova": "Tópicos em Cultura e Diversidade Étnico- racial"
+    },
+    {
+      "antiga": "Educação em Direitos Humanos",
+      "nova": "Educação em Direitos Humanos"
+    },
+    {
+      "antiga": "Arte, Corpo e Educação",
+      "nova": "Arte, Corpo e Educação"
+    },
+    {
+      "antiga": "Currículo da Educação Infantil I",
+      "nova": "Currículo da Educação Infantil I"
+    },
+    {
+      "antiga": "Currículo da Educação Infantil II",
+      "nova": "Currículo da Educação Infantil II"
+    },
+    {
+      "antiga": "Currículo e Alfabetização",
+      "nova": "Currículo e Alfabetização"
+    },
+    {
+      "antiga": "Currículo e Ensino de Ciências e Saúde",
+      "nova": "Currículo e Ensino de Ciências e Saúde"
+    },
+    {
+      "antiga": "Currículo e Ensino de História e Geografia",
+      "nova": "Currículo e Ensino de História e Geografia"
+    },
+    {
+      "antiga": "Currículo e Ensino de Língua Portuguesa",
+      "nova": "Currículo e Ensino de Língua Portuguesa"
+    },
+    {
+      "antiga": "Currículo e Ensino de Matemática",
+      "nova": "Currículo e Ensino de Matemática"
+    },
+    {
+      "antiga": "Didática",
+      "nova": "Didática"
+    },
+    {
+      "antiga": "Filosofia da Educação",
+      "nova": "Filosofia da Educação"
+    },
+    {
+      "antiga": "Fundamentos de Didática",
+      "nova": "Fundamentos de Didática"
+    },
+    {
+      "antiga": "Fundamentos da Educação Infantil",
+      "nova": "Fundamentos da Educação Infantil"
+    },
+    {
+      "antiga": "História da Educação",
+      "nova": "História da Educação"
+    },
+    {
+      "antiga": "História da Educação Brasileira",
+      "nova": "História da Educação Brasileira"
+    },
+    {
+      "antiga": "LIBRAS - Língua Brasileira de Sinais",
+      "nova": "LIBRAS - Língua Brasileira de Sinais"
+    },
+    {
+      "antiga": "Medida e Avaliação na Educação Brasileira",
+      "nova": "Medida e Avaliação na Educação Brasileira"
+    },
+    {
+      "antiga": "Métodos e Técnicas de Pesquisa",
+      "nova": "Métodos e Técnicas de Pesquisa"
+    },
+    {
+      "antiga": "Normas Jurídico-Legais da Educação Brasileira",
+      "nova": "Normas Jurídico-Legais da Educação Brasileira"
+    },
+    {
+      "antiga": "Organização e Gestão da Educação Escolar",
+      "nova": "Organização e Gestão da Educação Escolar"
+    },
+    {
+      "antiga": "Pesquisa em Educação",
+      "nova": "Pesquisa em Educação"
+    },
+    {
+      "antiga": "Política e Gestão Educacional",
+      "nova": "Política e Gestão Educacional"
+    },
+    {
+      "antiga": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "nova": "Psicologia do Desenvolvimento e da Aprendizagem"
+    },
+    {
+      "antiga": "Sociologia Geral e da Educação",
+      "nova": "Sociologia Geral e da Educação"
+    },
+    {
+      "antiga": "Teoria e Prática do Currículo",
+      "nova": "Teoria e Prática do Currículo"
+    },
+    {
+      "antiga": "Trabalho de Graduação I",
+      "nova": "Trabalho de Graduação I"
+    },
+    {
+      "antiga": "Trabalho de Graduação II",
+      "nova": "Trabalho de Graduação II"
+    },
+    {
+      "antiga": "Atividades Teórico-Práticas de Aprofundamento I",
+      "nova": "Atividades Teórico-Práticas de Aprofundamento I"
+    },
+    {
+      "antiga": "Atividades Teórico-Práticas de Aprofundamento II",
+      "nova": "Atividades Teórico-Práticas de Aprofundamento II"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Gestão e na Docência nos anos iniciais do Ensino Fundamental I",
+      "nova": "Estágio Supervisionado na Docência nos anos iniciais do Ensino Fundamental I"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Gestão e na Docência nos anos iniciais do Ensino Fundamental II",
+      "nova": "Estágio Supervisionado na Docência nos anos iniciais do Ensino Fundamental II"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Gestão e na Docência Educação Infantil I",
+      "nova": "Estágio Supervisionado na Docência da Educação Infantil I"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Gestão e na Docência Educação Infantil II",
+      "nova": "Estágio Supervisionado na Docência da Educação Infantil II"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Gestão Educacional",
+      "nova": "Estágio Supervisionado na Gestão Educacional"
+    },
+    {
+      "antiga": "ESTÁGIO SUPERVISIONADO EM OUTROS ESPAÇOS EDUCACIONAIS",
+      "nova": "Estágio Supervisionado em outros Espaços Educacionais"
+    },
+    {
+      "antiga": "Avaliação e Qualidade educacional",
+      "nova": "Avaliação e Qualidade educacional"
+    },
+    {
+      "antiga": "Avaliação Institucional",
+      "nova": "Avaliação Institucional"
+    },
+    {
+      "antiga": "Educação à Distância",
+      "nova": "Educação à Distância"
+    },
+    {
+      "antiga": "Educação e Economia",
+      "nova": "Educação e Economia"
+    },
+    {
+      "antiga": "Educação e Literatura",
+      "nova": "Educação e Literatura"
+    },
+    {
+      "antiga": "Educação e Relações de Gênero",
+      "nova": "Educação e Relações de Gênero"
+    },
+    {
+      "antiga": "Educação e Tecnologias da Informação e da Comunicação",
+      "nova": "Educação e Tecnologias da Informação e da Comunicação"
+    },
+    {
+      "antiga": "Educação e Trabalho",
+      "nova": "Educação e Trabalho"
+    },
+    {
+      "antiga": "Educação Escolar Indígena",
+      "nova": "Educação Escolar Indígena"
+    },
+    {
+      "antiga": "Educação Especial e Inclusiva",
+      "nova": "Educação Especial e Inclusiva"
+    },
+    {
+      "antiga": "Educação no Campo",
+      "nova": "Educação no Campo"
+    },
+    {
+      "antiga": "Fundamentos e Metodologia da Educação de Jovens e Adultos",
+      "nova": "Fundamentos e Metodologia da Educação de Jovens e Adultos"
+    },
+    {
+      "antiga": "Gestão de Ações Sócio-Educativas",
+      "nova": "Gestão de Ações Socioeducativas"
+    },
+    {
+      "antiga": "Gestão de Unidades Educacionais",
+      "nova": "Gestão de Unidades Educacionais"
+    },
+    {
+      "antiga": "Gestão Democrática da Educação",
+      "nova": "Gestão Democrática da Educação"
+    },
+    {
+      "antiga": "História da Infância",
+      "nova": "História da Infância"
+    },
+    {
+      "antiga": "Historiografia da Educação Brasileira",
+      "nova": "Historiografia da Educação Brasileira"
+    },
+    {
+      "antiga": "Metodologia do Ensino da Arte e do Movimento",
+      "nova": "Metodologia do Ensino de Arte e do Movimento"
+    },
+    {
+      "antiga": "Metodologia do Ensino de Ciências e Saúde",
+      "nova": "Metodologia do Ensino de Ciências e Saúde"
+    },
+    {
+      "antiga": "Metodologia do Ensino de História e Geografia",
+      "nova": "Metodologia do Ensino de História e Geografia"
+    },
+    {
+      "antiga": "Metodologia do Ensino de Língua Portuguesa",
+      "nova": "Metodologia do Ensino de Língua Portuguesa"
+    },
+    {
+      "antiga": "Metodologia do Ensino do Ensino de Matemática",
+      "nova": "Metodologia do Ensino de Matemática"
+    },
+    {
+      "antiga": "Políticas de Educação Superior",
+      "nova": "Políticas de Educação Superior"
+    },
+    {
+      "antiga": "Políticas e Gestão de Alfabetização",
+      "nova": "Políticas e Gestão da Alfabetização"
+    },
+    {
+      "antiga": "Projetos e Estudos independentes",
+      "nova": "Projetos e Estudos independentes"
+    },
+    {
+      "antiga": "Psicologia do Desenvolvimento Infantil",
+      "nova": "Psicologia do Desenvolvimento Infantil"
+    },
+    {
+      "antiga": "Recreação e Lazer na Escola",
+      "nova": "Recreação e Lazer na Escola"
+    },
+    {
+      "antiga": "Temas Emergentes em Educação",
+      "nova": "Temas Emergentes em Educação"
+    },
+    {
+      "antiga": "Tópicos Especiais em Didática, Currículo e Ensino",
+      "nova": "Tópicos Especiais em Didática, Currículo e Ensino"
+    },
+    {
+      "antiga": "Tópicos Especiais em Educação, Inclusão e Diversidade",
+      "nova": "Tópicos Especiais em Educação, Inclusão e Diversidade"
+    },
+    {
+      "antiga": "Tópicos Especiais em Fundamentos da Educação",
+      "nova": "Tópicos Especiais em Fundamentos da Educação"
+    },
+    {
+      "antiga": "Tópicos Especiais em Política, Gestão e Avaliação da Educação",
+      "nova": "Tópicos Especiais em Políticas, Gestão e Avaliação da Educação"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FAED_EducFisica_Pedagogia_EducEspecial/_PPC - Pedagogia 2023.pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Licenciatura",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "descricao": "Parâmetros acadêmicos de referência. O site usa somente os percentuais cadastrados para um indicador parcial do ENADE; não decide habilitação nem aplica integralmente o RGCG.",
+    "fontes": {
+      "enade": "Referências por edição e modalidade registradas em planejamento/requisitos-e-uml/requisitos.md. Os percentuais abaixo são parâmetros parciais e não substituem o edital aplicável.",
+      "rgcg": "RGCG compilado e anotado, 3ª versão, setembro de 2026; fonte local em dados/documentos-curriculares/normas-gerais/. Conferência de pré-requisitos nas pp. 17–18 e 46 e de período especial nas pp. 40–43."
+    },
+    "revisado_em": "2026-10-21"
+  },
+  "enade": {
+    "unidade_referencia": "carga horária MÍNIMA do currículo do curso (PPC)",
+    "ingressante": {
+      "criterio": "iniciou o curso no ano do exame e tem de 0% a 25% da CH mínima integralizada",
+      "obs": "ingressantes habilitados costumam ser dispensados da prova, com situação regularizada pelo INEP"
+    },
+    "concluinte_bacharelado_licenciatura": {
+      "criterio": "Percentual cadastrado para o indicador de carga: 80%. A habilitação depende também da edição, área, modalidade, previsão de conclusão e demais critérios do edital; não é decidida pelo site.",
+      "percentual_minimo": 80
+    },
+    "concluinte_tecnologico": {
+      "percentual_minimo": 75
+    },
+    "como_o_assistente_calcula": "percentual = CH aprovada no histórico / carga mínima do PPC, preservando a unidade cadastrada. A comparação com o limiar é um indicador parcial, sem combinar a projeção com uma decisão de elegibilidade.",
+    "atencao": "Percentuais e datas mudam por edital; o assistente deve apontar que confirmem o edital do ano vigente.",
+    "caso_ufgd_eng_computacao_2026": {
+      "fonte": "E-mail da Coordenação de Engenharia de Computação (UFGD), 14/05/2026.",
+      "regra_local": "Faz a prova quem NÃO colará grau em agosto/2026 E tem previsão de integralizar o curso até julho/2027.",
+      "obrigatoriedade": "Prova obrigatória; condicionada à colação de grau.",
+      "data_corte_colacao": "2026-08",
+      "data_limite_integralizacao": "2027-07",
+      "campos_exigidos_inep": [
+        "CPF",
+        "Nome do estudante",
+        "Ano de conclusão do Ensino Médio",
+        "Ano de início do curso de graduação",
+        "Ano previsto de conclusão",
+        "Semestre previsto de conclusão"
+      ],
+      "conexao_projeto": "Registro histórico da comunicação de maio de 2026. A projeção do site estima conclusão curricular e não preenche automaticamente o cadastro do ENADE.",
+      "registro_historico": true
+    }
+  },
+  "rgcg_ufgd": {
+    "credito": {
+      "horas_aula_por_credito": 18,
+      "disciplina_min": "36 h-aula (2 créditos)",
+      "multiplos_de": 18,
+      "observacao": "Preservar a unidade e as cargas publicadas no PPC; não converter hora-relógio em hora-aula nem corrigir divergências por inferência."
+    },
+    "pre_requisitos": {
+      "cadeia_maxima": "Sequência 3 + 1: A → B → C → D, conforme nota ao art. 24 do RGCG compilado/anotado de setembro de 2026.",
+      "limite_global": "O percentual de 30% refere-se às disciplinas que são pré-requisitos, com base de cálculo e exclusões descritas na nota ao art. 24; não às disciplinas que apenas exigem pré-requisito."
+    },
+    "matricula": {
+      "regime": "Sistema de Matrícula por Créditos (SMC); matrícula por semestre, em módulos/blocos temáticos, renovada a cada semestre",
+      "teto_creditos_por_semestre": null,
+      "obs_teto": "Não há teto numérico universal cadastrado para a matrícula regular; considerar matriz, oferta e horários. A limitação de uma disciplina no período especial do antigo art. 103 foi revogada. A redação do art. 97, § 2º, mantém até 4 h-aula por turno e 8 h-aula por dia, por disciplina. Essas regras não estão integralmente implementadas no site."
+    },
+    "choque_horario": {
+      "regra_explicita_no_rgcg": false,
+      "obs": "Não há artigo proibindo choque de horário; é restrição prática da matrícula. O assistente valida choque cruzando os horários da LOD."
+    },
+    "tempo_formacao_comum": "primeiros até 3 semestres (componentes comuns à Universidade + à área + >=3 específicos)"
+  }
+}

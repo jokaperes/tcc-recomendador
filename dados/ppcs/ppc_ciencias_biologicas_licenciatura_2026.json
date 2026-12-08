@@ -1,0 +1,1024 @@
+{
+  "curso": "Ciências Biológicas - Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "Faculdade de Ciências Biológicas e Ambientais (FCBA)",
+  "ppc": {
+    "versao": "2026",
+    "vigencia": "Entrará em vigor no primeiro semestre letivo de 2026",
+    "vigencia_ingresso_min": "2025-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos ingressantes a partir de 2025 (com transição curricular) e novos ingressantes a partir de 2026.1."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3924,
+    "horas_relogio": 3270
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 3042,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 0,
+    "atividades_complementares": 0,
+    "estagio_supervisionado": 486,
+    "tcc": 0,
+    "extensao": 396,
+    "total": 3924
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 12
+    },
+    "optativas": {
+      "ch_exigida": 0
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 0,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Biologia Celular",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Ambiental: Princípios e Práticas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Filosofia da Ciência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Matemática e Estatística para Ciências Biológicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia Científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Política e Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemática Filogenética e Classificação Biológica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Anatomia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Biologia Celular"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado I: Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Histologia Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Biologia Celular"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Saberes Docentes em Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 54,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia Molecular",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Didática e Planejamento no Ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado II: Ciências da Natureza no Ensino Fundamental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Estágio Supervisionado I: Gestão Educacional"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Química Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos de Química"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Microbiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Morfologia Externa dos Vegetais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Invertebrados I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 54,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia do Desenvolvimento",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Corpo, Saúde e Sexualidade no ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Currículo no Ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado III: Ciências da Natureza no Ensino Fundamental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Estágio Supervisionado II: Ciências da Natureza no Ensino Fundamental"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História, Epistemologia e Ética da Ciência no Ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tendências e Perspectivas do Ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Invertebrados II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Zoologia dos Invertebrados I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Avaliação no Ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biofísica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado IV: Biologia no Ensino Médio",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Estágio Supervisionado I: Gestão Educacional"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Genética",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemática Vegetal I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Cordados I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado V: Biologia no Ensino Médio",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Estágio Supervisionado IV: Biologia no Ensino Médio"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemática Vegetal II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 18,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Morfologia Externa dos Vegetais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia dos Cordados II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Zoologia dos Cordados I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ecologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Evolução",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Língua Brasileira de Sinais – LIBRAS",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Paleontologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecnologia no Ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Anatomia e Fisiologia Humana",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza VI",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 72,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pesquisa no ensino de Ciências da Natureza",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Matemática e Estatística para Ciências Biológicas",
+      "nova": "Matemática e Estatística para Ciências Biológicas"
+    },
+    {
+      "antiga": "Educação Ambiental: Princípios e Práticas",
+      "nova": "Educação Ambiental: Princípios e Práticas"
+    },
+    {
+      "antiga": "Estágio Supervisionado II: Ciências da Natureza no Ensino Fundamental",
+      "nova": "Estágio Supervisionado II: Ciências da Natureza no Ensino Fundamental"
+    },
+    {
+      "antiga": "Estágio Supervisionado III: Ciências da Natureza no Ensino Fundamental",
+      "nova": "Estágio Supervisionado III: Ciências da Natureza no Ensino Fundamental"
+    },
+    {
+      "antiga": "Estágio Supervisionado IV: Biologia do Ensino Médio",
+      "nova": "Estágio Supervisionado IV: Biologia no Ensino Médio"
+    },
+    {
+      "antiga": "Estágio Supervisionado V: Biologia do Ensino Médio",
+      "nova": "Estágio Supervisionado V: Biologia do Ensino Médio"
+    },
+    {
+      "antiga": "Evolução",
+      "nova": "Evolução"
+    },
+    {
+      "antiga": "Histologia Básica",
+      "nova": "Histologia Básica"
+    },
+    {
+      "antiga": "Filosofia da Ciência",
+      "nova": "Filosofia da Ciência"
+    },
+    {
+      "antiga": "Metodologia Científica",
+      "nova": "Metodologia Científica"
+    },
+    {
+      "antiga": "Morfologia Externa dos Vegetais",
+      "nova": "Morfologia Externa dos Vegetais"
+    },
+    {
+      "antiga": "História e Filosofia da Ciência no Ensino de Ciências da Natureza",
+      "nova": "História, Epistemologia e Ética da Ciência no Ensino de Ciências da Natureza"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza I",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza I"
+    },
+    {
+      "antiga": "Saberes Docentes e Concepções de Ensino-aprendizagem em Ciências da Natureza",
+      "nova": "Saberes Docentes e Concepções de Ensino-aprendizagem em Ciências da Natureza"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza Il",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza Il"
+    },
+    {
+      "antiga": "Tendências e Perspectivas do Ensino de Ciências da Natureza",
+      "nova": "Tendências e Perspectivas do Ensino de Ciências da Natureza"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza Ill",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza Ill"
+    },
+    {
+      "antiga": "Didática e Planejamento no Ensino de Ciências da Natureza",
+      "nova": "Didática e Planejamento no Ensino de Ciências da Natureza"
+    },
+    {
+      "antiga": "Avaliação no Ensino de Ciências da Natureza",
+      "nova": "Avaliação no Ensino de Ciências da Natureza"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza IV",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza IV"
+    },
+    {
+      "antiga": "Currículo no Ensino de Ciências da Natureza",
+      "nova": "Currículo no Ensino de Ciências da Natureza"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza V",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza V"
+    },
+    {
+      "antiga": "Pesquisa no Ensino de Ciências da Natureza",
+      "nova": "Pesquisa no Ensino de Ciências da Natureza"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza VI",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza VI"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza VIl",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza VI"
+    },
+    {
+      "antiga": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza VIll",
+      "nova": "Articulação entre Formação Inicial e Continuada em Ensino de Ciências da Natureza V"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCBA_Biologia_Biotecnologia_GestaoAmbiental/PPC - Ciências Biológicas Licenciatura (2026).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Licenciatura",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

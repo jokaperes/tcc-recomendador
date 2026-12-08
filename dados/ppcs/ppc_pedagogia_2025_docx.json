@@ -1,0 +1,1039 @@
+{
+  "curso": "Pedagogia - Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "FAED",
+  "ppc": {
+    "versao": "2025",
+    "vigencia": "A partir de 2026",
+    "vigencia_ingresso_min": "2026-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "A partir de ingressantes em 2026"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4094,
+    "horas_relogio": 3412
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2682,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 120,
+    "estagio_supervisionado": 558,
+    "tcc": 180,
+    "extensao": 410,
+    "total": 4094
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 16
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Atividades de Curricularização da Extensão I (ACE I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 36,
+      "ch_total": 36,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação e Tecnologias da Informação e da Comunicação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado em Gestão Educacional I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 54,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Filosofia da Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Fundamentos da Educação Infantil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Fundamentos de Didática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Organização e Gestão da Educação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 36,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo da Educação Infantil I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Didática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sociologia Geral e da Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teoria e Prática do Currículo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão II (ACE II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 86,
+      "ch_total": 86,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo da Educação Infantil II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo e Alfabetização",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo e Ensino de Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado na Docência da Educação Infantil I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "História da Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo e Ensino de Ciências e Saúde",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo e Ensino de História e Geografia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Currículo e Ensino de Língua Portuguesa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado na Docência da Educação Infantil II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Laboratório de Textos Científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Arte, Corpo e Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão III (ACE III)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 96,
+      "ch_total": 96,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado na Docência nos Anos Iniciais do Ensino Fundamental I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "História da Educação Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Política e Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades Teórico-Práticas de Aprofundamento",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 120,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação em Outros Espaços Educacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado na Docência nos Anos Iniciais do Ensino Fundamental II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Libras - Língua Brasileira de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Métodos e Técnicas de Pesquisa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Normas Jurídico-Legais da Educação Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão IV (ACE IV)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 96,
+      "ch_total": 96,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação Escolar Indígena",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado em Outros Espaços Educacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Trabalho de Graduação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Métodos e Técnicas de Pesquisa"
+      ]
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-Racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Curricularização da Extensão V (ACE V)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 96,
+      "ch_total": 96,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação Especial e Práticas Pedagógicas Inclusivas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado em Gestão Educacional II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Fundamentos e Metodologia da Educação de Jovens e Adultos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Medida e Avaliação na Educação Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Organização e Gestão da Educação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 36,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Seminário de Trabalho de Graduação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Graduação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Trabalho de Graduação I"
+      ]
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Avaliação e Qualidade Educacional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Avaliação Institucional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação a Distância",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Economia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Literatura",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Relações de Gênero",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação e Trabalho",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação no Campo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão de Ações Socioeducativas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão de Unidades Educacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão Democrática da Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "História da Infância",
+      "ch_total": 72
+    },
+    {
+      "nome": "Historiografia da Educação Brasileira",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Arte e do Movimento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Ciências e Saúde",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de História e Geografia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Língua Portuguesa",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia do Ensino de Matemática",
+      "ch_total": 72
+    },
+    {
+      "nome": "Pesquisa em Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Políticas de Educação Superior",
+      "ch_total": 72
+    },
+    {
+      "nome": "Políticas e Gestão da Alfabetização",
+      "ch_total": 72
+    },
+    {
+      "nome": "Projetos e Estudos Independentes",
+      "ch_total": 72
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento Infantil",
+      "ch_total": 72
+    },
+    {
+      "nome": "Recreação e Lazer na Escola",
+      "ch_total": 72
+    },
+    {
+      "nome": "Temas Emergentes em Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Didática, Currículo e Ensino",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Educação, Inclusão e Diversidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Fundamentos da Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Políticas, Gestão e Avaliação da Educação",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Atividades de Curricularização da Extensão I (ACE I) [antiga]",
+      "nova": "Atividades de Curricularização da Extensão I (ACE I)"
+    },
+    {
+      "antiga": "Atividades de Curricularização da Extensão II (ACE II) [antiga]",
+      "nova": "Atividades de Curricularização da Extensão II (ACE II)"
+    },
+    {
+      "antiga": "Atividades de Curricularização da Extensão III (ACE III) [antiga]",
+      "nova": "Atividades de Curricularização da Extensão III (ACE III)"
+    },
+    {
+      "antiga": "Atividades de Curricularização da Extensão IV (ACE IV) [antiga]",
+      "nova": "Atividades de Curricularização da Extensão IV (ACE IV)"
+    },
+    {
+      "antiga": "Atividades de Curricularização da Extensão V (ACE V) [antiga]",
+      "nova": "Atividades de Curricularização da Extensão V (ACE V)"
+    },
+    {
+      "antiga": "Atividades Teórico-Práticas de Aprofundamento [antiga]",
+      "nova": "Atividades Teórico-Práticas de Aprofundamento"
+    },
+    {
+      "antiga": "Arte, Corpo e Educação [antiga]",
+      "nova": "Arte, Corpo e Educação"
+    },
+    {
+      "antiga": "Didática [antiga]",
+      "nova": "Didática"
+    },
+    {
+      "antiga": "Currículo da Educação Infantil I [antiga]",
+      "nova": "Currículo da Educação Infantil I"
+    },
+    {
+      "antiga": "Currículo da Educação Infantil II [antiga]",
+      "nova": "Currículo da Educação Infantil II"
+    },
+    {
+      "antiga": "Currículo e Alfabetização [antiga]",
+      "nova": "Currículo e Alfabetização"
+    },
+    {
+      "antiga": "Currículo e Ensino de Ciências e Saúde [antiga]",
+      "nova": "Currículo e Ensino de Ciências e Saúde"
+    },
+    {
+      "antiga": "Currículo e Ensino de História e Geografia [antiga]",
+      "nova": "Currículo e Ensino de História e Geografia"
+    },
+    {
+      "antiga": "Currículo e Ensino de Língua Portuguesa [antiga]",
+      "nova": "Currículo e Ensino de Língua Portuguesa"
+    },
+    {
+      "antiga": "Currículo e Ensino de Matemática [antiga]",
+      "nova": "Currículo e Ensino de Matemática"
+    },
+    {
+      "antiga": "Educação Escolar Indígena [antiga]",
+      "nova": "Educação Escolar Indígena"
+    },
+    {
+      "antiga": "Educação Especial [antiga]",
+      "nova": "Educação Especial"
+    },
+    {
+      "antiga": "Educação Especial e Práticas Pedagógicas Inclusivas [antiga]",
+      "nova": "Educação Especial e Práticas Pedagógicas Inclusivas"
+    },
+    {
+      "antiga": "Educação e Tecnologias da Informação e da Comunicação [antiga]",
+      "nova": "Educação e Tecnologias da Informação e da Comunicação"
+    },
+    {
+      "antiga": "Educação em Direitos Humanos [antiga]",
+      "nova": "Educação em Direitos Humanos"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Docência da Educação Infantil I [antiga]",
+      "nova": "Estágio Supervisionado na Docência da Educação Infantil I"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Docência da Educação Infantil II [antiga]",
+      "nova": "Estágio Supervisionado na Docência da Educação Infantil II"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Docência nos Anos Iniciais do Ensino Fundamental I [antiga]",
+      "nova": "Estágio Supervisionado na Docência nos Anos Iniciais do Ensino Fundamental I"
+    },
+    {
+      "antiga": "Estágio Supervisionado na Docência nos Anos Iniciais do Ensino Fundamental II [antiga]",
+      "nova": "Estágio Supervisionado na Docência nos Anos Iniciais do Ensino Fundamental II"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Gestão Educacional I [antiga]",
+      "nova": "Estágio Supervisionado em Gestão Educacional I"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Gestão Educacional II [antiga]",
+      "nova": "Estágio Supervisionado em Gestão Educacional II"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Outros Espaços Educacionais [antiga]",
+      "nova": "Estágio Supervisionado em Outros Espaços Educacionais"
+    },
+    {
+      "antiga": "Laboratório de Textos Científicos I [antiga]",
+      "nova": "Laboratório de Textos Científicos I"
+    },
+    {
+      "antiga": "Filosofia da Educação [antiga]",
+      "nova": "Filosofia da Educação"
+    },
+    {
+      "antiga": "Fundamentos de Didática [antiga]",
+      "nova": "Fundamentos de Didática"
+    },
+    {
+      "antiga": "Fundamentos da Educação Infantil [antiga]",
+      "nova": "Fundamentos da Educação Infantil"
+    },
+    {
+      "antiga": "Fundamentos e Metodologia da Educação de Jovens e Adultos [antiga]",
+      "nova": "Fundamentos e Metodologia da Educação de Jovens e Adultos"
+    },
+    {
+      "antiga": "História da Educação [antiga]",
+      "nova": "História da Educação"
+    },
+    {
+      "antiga": "História da Educação Brasileira [antiga]",
+      "nova": "História da Educação Brasileira"
+    },
+    {
+      "antiga": "Libras - Língua Brasileira de Sinais [antiga]",
+      "nova": "Libras - Língua Brasileira de Sinais"
+    },
+    {
+      "antiga": "Medida e Avaliação na Educação Brasileira [antiga]",
+      "nova": "Medida e Avaliação na Educação Brasileira"
+    },
+    {
+      "antiga": "Métodos e Técnicas de Pesquisa [antiga]",
+      "nova": "Métodos e Técnicas de Pesquisa"
+    },
+    {
+      "antiga": "Normas Jurídico-Legais da Educação Brasileira [antiga]",
+      "nova": "Normas Jurídico-Legais da Educação Brasileira"
+    },
+    {
+      "antiga": "Organização e Gestão da Educação I [antiga]",
+      "nova": "Organização e Gestão da Educação I"
+    },
+    {
+      "antiga": "Organização e Gestão da Educação II [antiga]",
+      "nova": "Organização e Gestão da Educação II"
+    },
+    {
+      "antiga": "Seminário de Trabalho de Graduação [antiga]",
+      "nova": "Seminário de Trabalho de Graduação"
+    },
+    {
+      "antiga": "Política e Gestão Educacional [antiga]",
+      "nova": "Política e Gestão Educacional"
+    },
+    {
+      "antiga": "Psicologia do Desenvolvimento e da Aprendizagem [antiga]",
+      "nova": "Psicologia do Desenvolvimento e da Aprendizagem"
+    },
+    {
+      "antiga": "Sociologia Geral e da Educação [antiga]",
+      "nova": "Sociologia Geral e da Educação"
+    },
+    {
+      "antiga": "Teoria e Prática do Currículo [antiga]",
+      "nova": "Teoria e Prática do Currículo"
+    },
+    {
+      "antiga": "Tópicos em Cultura e Diversidade Étnico-racial [antiga]",
+      "nova": "Tópicos em Cultura e Diversidade Étnico-racial"
+    },
+    {
+      "antiga": "Trabalho de Graduação I [antiga]",
+      "nova": "Trabalho de Graduação I"
+    },
+    {
+      "antiga": "Trabalho de Graduação II [antiga]",
+      "nova": "Trabalho de Graduação II"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FAED_EducFisica_Pedagogia_EducEspecial/PPC PEDAGOGIA  2025_.docx.pdf",
+    "extraido_em": "2026-08-20",
+    "metodo_correcao": "transcrição local da Tabela 2 do PPC; sem uso de LLM"
+  },
+  "grau": "Licenciatura",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

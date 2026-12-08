@@ -1,0 +1,1416 @@
+{
+  "curso": "Agronomia - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FCA",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "Em vigor a partir de 2023",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos discentes ingressantes a partir de 2023."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4752,
+    "horas_relogio": 3960
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 3906,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 18,
+    "estagio_supervisionado": 162,
+    "tcc": 36,
+    "extensao": 486,
+    "total": 4752
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 16
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 9,
+      "tcc2_semestre_ideal": 10,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Citologia e Anatomia Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ecologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução a Agronomia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Geral e Orgânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Representação de Instalações Agropecuárias",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zoologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Metodologia Científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Morfologia e Sistemática Vegetal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Química Analítica Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Agrometeorologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Genética na Agropecuária",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Implantação, Condução e Análise de Experimentos Agropecuários",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Ciência do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Microbiologia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Topografia e Geodésia Aplicada I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Entomologia Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geotecnologias",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gênese, Morfologia e Classificação do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Hidráulica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Introdução ao Cálculo"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metabolismo e Desenvolvimento de Plantas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Bioquímica",
+        "Citologia e Anatomia Vegetal"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Máquinas e Mecanização Agrícola",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Topografia e Geodésia Aplicada II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Topografia e Geodésia Aplicada I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Zootecnia Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia e Bioquímica do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biotecnologia na Agricultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metabolismo e Desenvolvimento de Plantas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Rural e Agronegócio",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Entomologia Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Entomologia Agrícola"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fertilidade do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Gênese, Morfologia e Classificação do Solo"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Nutrição e Alimentação Animal",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração Rural e Projetos Agropecuários",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Avicultura e Suinocultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fitopatologia Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Microbiologia Agrícola"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Horticultura Ornamental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Legislação, Avaliação e Perícia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Manejo e Conservação do Solo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Nutrição Mineral de Plantas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Silvicultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bovinocultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cultura do Algodão, Arroz, Feijão e Mandioca",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metabolismo e Desenvolvimento de Plantas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fitopatologia Aplicada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fitopatologia Geral"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Forragicultura e Pastagens",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metabolismo e Desenvolvimento de Plantas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Hidrologia e Drenagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Agrometeorologia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Melhoramento de Plantas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Genética na Agropecuária"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Técnicas de Construções Rurais e Ambiência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Agricultura de Precisão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Geotecnologias"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Biologia e Manejo de Plantas Daninhas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metabolismo e Desenvolvimento de Plantas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cultura da Cana-de-Açúcar, Girassol e Trigo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metabolismo e Desenvolvimento de Plantas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fruticultura Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Irrigação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Hidráulica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Olericultura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecnologia de Sementes",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Armazenamento de Grãos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Tecnologia de Sementes"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cultura do Café, Milho e Soja",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metabolismo e Desenvolvimento de Plantas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão Rural, Sociologia e Comunicação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Manejo de Recursos Naturais Renováveis",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativas",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecnologia de Produtos Agropecuários",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Bioquímica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 18,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 18,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 486,
+      "ch_total": 486,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Curricular Supervisionado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 162,
+      "ch_ext": 0,
+      "ch_total": 162,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 18,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 18,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I (TCC I)"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Análise de Sementes",
+      "ch_total": 72
+    },
+    {
+      "nome": "Avaliação da Fertilidade do Solo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Cálculos para Fins de Fertilidade do Solo e Adubação",
+      "ch_total": 54
+    },
+    {
+      "nome": "Controle Químico de Doenças de Plantas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Controle Químico de Pragas Agrícolas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Culturas Oleaginosas Alternativas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Diagnose de Doenças de Plantas",
+      "ch_total": 36
+    },
+    {
+      "nome": "Empreendedorismo e Inovação",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estatística Experimental Computacional",
+      "ch_total": 54
+    },
+    {
+      "nome": "Fisiologia Pós-Colheita",
+      "ch_total": 72
+    },
+    {
+      "nome": "Fontes Renováveis de Energia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Fruticultura do Cerrado",
+      "ch_total": 54
+    },
+    {
+      "nome": "Fruticultura Especial",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução ao Geoprocessamento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Integração Lavoura-Pecuária",
+      "ch_total": 36
+    },
+    {
+      "nome": "QGIS Avançado",
+      "ch_total": 36
+    },
+    {
+      "nome": "Manejo de Plantas Daninhas Resistentes a Herbicidas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Olericultura Especial",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ovinocultura e Caprinocultura",
+      "ch_total": 54
+    },
+    {
+      "nome": "Paisagismo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Plantas Medicinais, Aromáticas e Condimentares",
+      "ch_total": 72
+    },
+    {
+      "nome": "Processos de Transferência Solo-Água",
+      "ch_total": 72
+    },
+    {
+      "nome": "Propagação de Plantas",
+      "ch_total": 54
+    },
+    {
+      "nome": "Projetos Georreferenciados",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Agronomia I",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em Agronomia II",
+      "ch_total": 54
+    },
+    {
+      "nome": "Tópicos em Agronomia III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Classificação e Levantamento do Solo na Definição de Ambientes de Produção",
+      "ch_total": 36
+    },
+    {
+      "nome": "Irrigação de Jardins e Gramados Esportivos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tecnologia de Aplicação de Produtos Fitossanitários",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [
+    {
+      "nome": "Alimentação Saudável: da Produção ao Consumo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Apreciação Artística na Contemporaneidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ciência e Cotidiano",
+      "ch_total": 72
+    },
+    {
+      "nome": "Conhecimento e Tecnologias",
+      "ch_total": 72
+    },
+    {
+      "nome": "Corpo, Saúde e Sexualidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Direitos Humanos, Cidadania e Diversidades",
+      "ch_total": 72
+    },
+    {
+      "nome": "Economias Regionais, Arranjos Produtivos e Mercados",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação, Sociedade e Cidadania",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ética e Paradigmas do Conhecimento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Interculturalidade e Relações Étnico-Raciais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Linguagens, Lógica e Discurso",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sustentabilidade na Produção de Alimentos e de Energia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tecnologia de Informação e Comunicação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Território, Fronteiras e Globalização",
+      "ch_total": 72
+    },
+    {
+      "nome": "Territórios e Fronteiras",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução a Engenharia de Segurança do Trabalho",
+      "ch_total": 36
+    },
+    {
+      "nome": "Prevenção e Combate a Incêndios e Explosões",
+      "ch_total": 36
+    }
+  ],
+  "equivalencias": [
+    {
+      "antiga": "Atividades Complementares",
+      "nova": "Atividades Complementares"
+    },
+    {
+      "antiga": "Bioquímica I",
+      "nova": "Bioquímica"
+    },
+    {
+      "antiga": "Classificação e Física do Solo",
+      "nova": "Introdução à Ciência do Solo"
+    },
+    {
+      "antiga": "Classificação e Física do Solo",
+      "nova": "Física do solo"
+    },
+    {
+      "antiga": "Construções Rurais",
+      "nova": "Técnicas de Construções Rurais e Ambiência"
+    },
+    {
+      "antiga": "Entomologia Aplicada",
+      "nova": "Entomologia Aplicada"
+    },
+    {
+      "antiga": "Extensão Rural, Sociologia e Comunicação",
+      "nova": "Extensão Rural, Sociologia e Comunicação"
+    },
+    {
+      "antiga": "Fertilidade do Solo",
+      "nova": "Fertilidade do Solo"
+    },
+    {
+      "antiga": "Fertilidade do Solo",
+      "nova": "Nutrição de Plantas"
+    },
+    {
+      "antiga": "Fertilidade do Solo",
+      "nova": "Nutrição Mineral de Plantas"
+    },
+    {
+      "antiga": "Forragicultura",
+      "nova": "Forragicultura e Pastagens"
+    },
+    {
+      "antiga": "Geoprocessamento Aplicado",
+      "nova": "Introdução ao Geoprocessamento"
+    },
+    {
+      "antiga": "Geoprocessamento e Agricultura de Precisão",
+      "nova": "Geotecnologias"
+    },
+    {
+      "antiga": "Geoprocessamento e Agricultura de Precisão",
+      "nova": "Agricultura de Precisão"
+    },
+    {
+      "antiga": "Jardinocultura",
+      "nova": "Horticultura ornamental"
+    },
+    {
+      "antiga": "Manejo de Recursos Naturais Renováveis",
+      "nova": "Manejo de Recursos Naturais Renováveis"
+    },
+    {
+      "antiga": "Manejo e Conservação do Solo",
+      "nova": "Manejo e Conservação do Solo"
+    },
+    {
+      "antiga": "Matemática Fundamental",
+      "nova": "Cálculo Diferencial e Integral I"
+    },
+    {
+      "antiga": "Morfologia e Gênese do Solo",
+      "nova": "Gênese, Morfologia e Classificação do solo"
+    },
+    {
+      "antiga": "Plantas Daninhas e o seu Controle",
+      "nova": "Biologia e Manejo de Plantas Daninhas"
+    },
+    {
+      "antiga": "Relações Solo-Organismo-Planta",
+      "nova": "Biologia e Bioquímica do Solo"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso I (TCCI)",
+      "nova": "Trabalho de Conclusão de Curso I (TCC I)"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso II (TCCII)",
+      "nova": "Trabalho de Conclusão de Curso II (TCC II)"
+    },
+    {
+      "antiga": "Zootecnia Geral",
+      "nova": "Zootecnia Geral"
+    },
+    {
+      "antiga": "Cálculo Diferencial e Integral I",
+      "nova": "Introdução ao Cálculo"
+    },
+    {
+      "antiga": "Diagnose de Doenças de Plantas",
+      "nova": "Diagnose de Doenças de Plantas"
+    },
+    {
+      "antiga": "Nutrição de Plantas",
+      "nova": "Nutrição Mineral de Plantas"
+    },
+    {
+      "antiga": "Parques e Jardins",
+      "nova": "Paisagismo"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCA_Agronomia_EngAgricola_Aquicultura_Zootecnia/AGRONOMIA_PPC_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

@@ -1,0 +1,854 @@
+{
+  "curso": "Graduação em Artes Cênicas - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FALE",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "As modificações curriculares constantes neste Plano Pedagógico Curricular entrarão em vigor para todos os estudantes matriculados no curso de Graduação em Artes Cênicas no primeiro semestre do ano de 2024."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3120,
+    "horas_relogio": 2600
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2448,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 72,
+    "estagio_supervisionado": 0,
+    "tcc": 144,
+    "extensao": 312,
+    "total": 3120
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Ateliê Corporal I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atuação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História do Teatro",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Apreciação Artística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teatro de Animação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ateliê Corporal II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atuação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Atuação I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Música e Cena",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Técnicas e Poéticas da Voz I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atuação III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Atuação II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Corpo e Movimento I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Técnicas e Poéticas da Voz II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Corpo e Movimento II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Corpo e Movimento I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Encenação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Textos Científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Visualidades da Cena",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Dramaturgia I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Encenação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 108,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [
+        "Laboratório de Encenação I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Musicalidades, Vozes e Discursos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teatro Brasileiro",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direção Teatral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Dramaturgia II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução às Artes Circenses",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teatro de Rua",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Teatro Brasileiro: Teatralidades Negras e Indígenas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ateliê de composição visual para a cena.",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Performance nas Artes Cênicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teatro nas Américas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividade de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 312,
+      "ch_ext": 0,
+      "ch_total": 312,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Projetos Culturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I (TCC I)"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Cenografia e Cenotécnica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Contação de Histórias",
+      "ch_total": 72
+    },
+    {
+      "nome": "Filosofia e Cultura",
+      "ch_total": 72
+    },
+    {
+      "nome": "Iluminação Cênica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução à Flauta Doce",
+      "ch_total": 72
+    },
+    {
+      "nome": "Jogo, Drama e Sociedade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Laboratório de Canto Coral para Artistas da Cena",
+      "ch_total": 72
+    },
+    {
+      "nome": "Laboratório de Produção Dramatúrgica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Laboratório de Teoria Artística",
+      "ch_total": 72
+    },
+    {
+      "nome": "Metodologia de Pesquisa em Artes Cênicas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Música e Tecnologia no Teatro",
+      "ch_total": 72
+    },
+    {
+      "nome": "Organicidade Corpóreo-Vocal da Ação: Uma Abordagem Baseada no Treinamento Lessac",
+      "ch_total": 72
+    },
+    {
+      "nome": "Saúde vocal e voz do ator",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teatro e Tecnologia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Técnicas e Poéticas da Voz III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Técnicas e Poéticas da Voz IV",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teoria Musical e Percepção Auditiva",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Teatro Brasileiro: Teatro e Gênero",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Artes Cênicas I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Artes Cênicas II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Voz e Dublagem",
+      "ch_total": 72
+    },
+    {
+      "nome": "Voz e Palavra na Performance Teatral Contemporânea",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Ateliê Corporal",
+      "nova": "Ateliê Corporal I"
+    },
+    {
+      "antiga": "Políticas Públicas em Arte-Educação",
+      "nova": "Políticas Públicas, Teatro e Educação"
+    },
+    {
+      "antiga": "Técnicas e Poéticas do Corpo I",
+      "nova": "Ateliê Corporal II"
+    },
+    {
+      "antiga": "Técnicas e Poéticas do Corpo II",
+      "nova": "Corpo e Movimento I"
+    },
+    {
+      "antiga": "Técnicas e Poéticas do Corpo III",
+      "nova": "Corpo e Movimento II"
+    },
+    {
+      "antiga": "Espaço e Visualidade I",
+      "nova": "Visualidades da Cena"
+    },
+    {
+      "antiga": "Espaço e Visualidade II",
+      "nova": "Ateliê de Composição Visual para a Cena"
+    },
+    {
+      "antiga": "Música e Cena I",
+      "nova": "Música e Cena"
+    },
+    {
+      "antiga": "Música e Cena II",
+      "nova": "Musicalidades, Vozes e Discursos"
+    },
+    {
+      "antiga": "Teatro Latino Americano",
+      "nova": "Teatro nas Américas"
+    },
+    {
+      "antiga": "Teatro de Animação",
+      "nova": "Teatro de Animação I"
+    },
+    {
+      "antiga": "Linguagens Teatrais e Educação Infantil",
+      "nova": "Teatro, Infância e Juventude"
+    },
+    {
+      "antiga": "Teatro Brasileiro I",
+      "nova": "Teatro Brasileiro"
+    },
+    {
+      "antiga": "Teatro Brasileiro II",
+      "nova": "Tópicos em Teatro Brasileiro: Teatralidades Negras e Indígenas"
+    },
+    {
+      "antiga": "Laboratório de Projetos Culturais I",
+      "nova": "Laboratório de Projetos Culturais"
+    },
+    {
+      "antiga": "Apreciação Artística na Contemporaneidade",
+      "nova": "Laboratório de Apreciação Artística"
+    },
+    {
+      "antiga": "Encenação I",
+      "nova": "Laboratório de Encenação I"
+    },
+    {
+      "antiga": "Encenação II",
+      "nova": "Laboratório de Encenação I"
+    },
+    {
+      "antiga": "Encenação III",
+      "nova": "Laboratório de Encenação II"
+    },
+    {
+      "antiga": "Encenação IV",
+      "nova": "Laboratório de Encenação II"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso I",
+      "nova": "Trabalho de Conclusão de Curso I"
+    },
+    {
+      "antiga": "Fundamentos da Psicologia Aplicados ao Teatro",
+      "nova": "Metodologia do Ensino do Teatro IV"
+    },
+    {
+      "antiga": "Teatro de Rua (eletiva)",
+      "nova": "Teatro de Rua (obrigatória)"
+    },
+    {
+      "antiga": "Performance (eletiva)",
+      "nova": "Performance nas Artes Cênicas (obrigatória)"
+    },
+    {
+      "antiga": "Atividades complementares (bacharelado)",
+      "nova": "Atividades complementares (bacharelado)"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACALE_ArtesCenicas_EscritaCriativa_Letras/_PPC ARTES CÊNICAS 2024.pdf",
+    "extraido_em": "2026-08-20",
+    "divergencias_fonte": [
+      {
+        "tipo": "carga_divergente_entre_secoes",
+        "evidencia": "TCC I: 72 h-aula na matriz (p. 30); 36 na equivalência (p. 42) e na Tabela 15 (p. 50); a seção 5.10 (p. 57) cita 108 h-aula para o TCC.",
+        "componente": "Trabalho de Conclusão de Curso I (TCC I)",
+        "campo": "ch_total",
+        "matriz": {
+          "pagina": 30,
+          "valor": 72
+        },
+        "equivalencia": {
+          "pagina": 42,
+          "valor": 36
+        },
+        "tabela_15": {
+          "pagina": 50,
+          "valor": 36
+        },
+        "secao_5_10": {
+          "pagina": 57,
+          "valor": "108 horas-aula para o TCC"
+        },
+        "tratamento": "Preservado o valor da matriz curricular; a divergência fica registrada sem ajuste."
+      }
+    ]
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

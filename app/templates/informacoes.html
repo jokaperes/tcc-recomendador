@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block titulo %}Informações e privacidade{% endblock %}
+{% block pagina %}informacoes{% endblock %}
+{% block conteudo %}
+<div class="informacoes">
+  <header class="info-cabecalho">
+    <h2>Informações e privacidade</h2>
+  </header>
+
+  <ul class="info-resumo" aria-label="Resumo">
+    <li>
+      <strong>Leitura no servidor</strong>
+      <span>Os arquivos são lidos no servidor do projeto e apagados ao fim da consulta.</span>
+    </li>
+    <li>
+      <strong>Consultas não são salvas</strong>
+      <span>Sem banco de dados e sem registro das consultas.</span>
+    </li>
+    <li>
+      <strong>IA só com sua autorização</strong>
+      <span>A V1 não usa IA. V2, V3 e V4 enviam só um resumo do histórico e da oferta. Seus arquivos não são enviados, nem notas, nome, CPF ou RGA.</span>
+    </li>
+    <li>
+      <strong>A decisão é sua</strong>
+      <span>As sugestões podem conter erros. A matrícula é escolha sua.</span>
+    </li>
+  </ul>
+
+  <div class="info-corpo">
+    <nav class="info-indice" aria-label="Seções desta página">
+      <a href="#funcionamento">O projeto</a>
+      <a href="#apoio-a-decisao">Apoio à decisão</a>
+      <a href="#dados">Dados utilizados</a>
+      <a href="#armazenamento">Armazenamento</a>
+      <a href="#servicos-externos">V2, V3 e V4</a>
+      <a href="#direitos">Seus direitos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <article class="info-texto cartao">
+      <section id="funcionamento">
+        <h3>O projeto</h3>
+        <p>Este site faz parte do TCC de {{ responsavel_privacidade }} e sugere disciplinas a partir do histórico, do PPC e da lista de oferta, verificando pré-requisitos, cargas horárias e horários.</p>
+        <dl class="info-lista">
+          <div><dt>Histórico</dt><dd>PDF do SIGECAD. Define seu curso e PPC.</dd></div>
+          <div><dt>Ofertas</dt><dd>Até quatro listas do mesmo semestre, em XLSX, XLSM, CSV, JSON ou PDF, com até 8 MB por arquivo e 16 MB no total. Quando o site já tem a oferta do seu curso, o envio é opcional: o resultado mostra qual oferta foi usada e a data. O site só usa a oferta guardada se ela não for mais antiga que o seu histórico; você sempre pode enviar uma versão mais nova.</dd></div>
+          <div><dt>Outros cursos</dt><dd>Opcional. Com a opção marcada, entram as ofertas guardadas de outros cursos do mesmo semestre e os arquivos que você enviar. Não muda o curso nem o PPC do histórico. Vaga e aproveitamento nessas turmas dependem da coordenação.</dd></div>
+          <div><dt>Limite de carga</dt><dd>A sugestão não passa da carga do semestre mais pesado do fluxo ideal do seu PPC, sem contar a extensão.</dd></div>
+        </dl>
+        <dl class="info-versoes">
+          <div><dt>V1</dt><dd>Regras locais, sem serviço externo.</dd></div>
+          <div><dt>V2</dt><dd>IA com instruções mínimas.</dd></div>
+          <div><dt>V3</dt><dd>IA com instruções estruturadas.</dd></div>
+          <div><dt>V4</dt><dd>Como a V3, mas o site completa a lista com regras algorítmicas locais.</dd></div>
+        </dl>
+        <p class="info-nota">Nas versões com IA, a resposta passa pelas mesmas verificações locais.</p>
+      </section>
+
+      <section id="apoio-a-decisao">
+        <h3>Apoio à decisão</h3>
+        <p>A IA pode cometer erros, e as verificações do sistema também podem falhar. A decisão final sobre quais disciplinas cursar é sua.</p>
+        <p>As explicações são produzidas por regras locais. A estimativa de conclusão curricular depende de aprovação e oferta futura. O indicador do ENADE considera carga horária e não determina sua elegibilidade ao exame.</p>
+      </section>
+
+      <section id="dados">
+        <h3>Dados utilizados</h3>
+        <p>O histórico pode conter nome, CPF, RGA, notas e situação acadêmica. Na leitura, o servidor separa só curso, faculdade, ingresso e as disciplinas, com notas, períodos e cargas; nome, CPF e RGA são descartados e não passam para nenhuma etapa da recomendação.</p>
+        <ul>
+          <li>Envie apenas seu próprio histórico.</li>
+          <li>O site não guarda nem registra seus arquivos, dados ou resultados, e o autor do site não tem como vê-los. A única exceção é a contagem opcional descrita em Armazenamento.</li>
+          <li>Arquivos e resultados não são usados para treinar IA.</li>
+          <li>Se o seu histórico já tiver disciplinas do semestre da oferta, como a matrícula em andamento, o site as ignora e recomenda como se você ainda fosse se matricular.</li>
+        </ul>
+      </section>
+
+      <section id="armazenamento">
+        <h3>Armazenamento</h3>
+        <dl class="info-lista">
+          <div><dt>Arquivos</dt><dd>Cópias em área temporária de acesso restrito, apagadas ao fim da consulta, inclusive quando a consulta dá erro. Se o servidor parar no meio, as cópias que sobrarem são apagadas no reinício.</dd></div>
+          <div><dt>Resultados</dt><dd>Ficam em memória nesta página até você sair, recarregar, limpar a consulta ou a sessão expirar. Trocar arquivo, turno ou a opção de ofertas externas descarta os resultados anteriores. Voltar a um resultado já consultado não faz novo envio externo.</dd></div>
+          <div><dt>Registros</dt><dd>O site não guarda registro das consultas. Se você permitir no termo, guarda só, para a avaliação do TCC, quantas disciplinas sugeridas por cada versão coincidem com a sua matrícula em andamento (por exemplo, “V1 composição 5/6 · com alternativas 6/6”), com um código sorteado. Não entram nome, curso, disciplinas, data nem outro dado do histórico. Sem matrícula em andamento no semestre da oferta, nada é guardado.</dd></div>
+        </dl>
+      </section>
+
+      <section id="servicos-externos">
+        <h3>V2, V3 e V4</h3>
+        <p>O botão “Autorizar e consultar a IA” autoriza um único envio para a versão escolhida. A leitura dos arquivos e a preparação do resumo acontecem no servidor do projeto. Se o servidor não conseguir ler uma lista de oferta enviada, o texto dessa lista vai para a IA extrair as turmas, e o resultado passa pelas mesmas conferências. A V1 continua disponível sem envio externo.</p>
+        <div class="info-envio">
+          <div>
+            <h4>É enviado</h4>
+            <p>Curso, ingresso, disciplinas aprovadas e pendentes, equivalências documentadas, cargas, estimativas, turnos disponíveis e horários das turmas elegíveis. Só quando o site não consegue ler a lista de oferta: o texto dessa lista.</p>
+          </div>
+          <div>
+            <h4>Não é enviado</h4>
+            <p>O histórico (PDF ou texto), notas, nome, CPF e RGA.</p>
+          </div>
+        </div>
+        <p>O site exige a política ZDR, em que os serviços não guardam os dados enviados, e usa a DeepInfra como provedora. Veja a <a href="https://openrouter.ai/docs/guides/features/zdr" rel="noreferrer">documentação do ZDR</a> e as políticas da <a href="https://openrouter.ai/privacy" rel="noreferrer">OpenRouter</a> e da <a href="https://deepinfra.com/privacy" rel="noreferrer">DeepInfra</a>.</p>
+        <p>A autorização vale só para esta sessão e para os mesmos arquivos, turnos, opção de ofertas externas e versão. O servidor mantém o registro da autorização por pouco tempo, sem o conteúdo acadêmico.</p>
+      </section>
+
+      <section id="direitos">
+        <h3>Seus direitos</h3>
+        <p>Você pode recusar o termo. Como o site não guarda seus dados, não há o que acessar, corrigir ou apagar depois da consulta. Dúvidas sobre o uso dos dados ou sobre uma recomendação podem ser enviadas ao contato abaixo.</p>
+        <p class="info-nota">O tratamento tem como base o seu consentimento, para a finalidade informada. A autorização para usar a IA é pedida na consulta, separada do aceite inicial, conforme os artigos 7º, 8º e 9º da <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" rel="noreferrer">LGPD</a>. Os direitos estão previstos nos artigos 18 e 20.</p>
+      </section>
+
+      <section id="contato" class="info-contato">
+        <h3>Responsável e contato</h3>
+        <p><strong>{{ responsavel_privacidade }}</strong><br><a href="mailto:{{ contato_privacidade }}">{{ contato_privacidade }}</a></p>
+      </section>
+    </article>
+  </div>
+</div>
+{% endblock %}

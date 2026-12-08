@@ -1,0 +1,31 @@
+<dialog class="termo" id="termo-aceitacao" aria-labelledby="titulo-termo">
+  <form id="form-termo">
+    <div class="termo-cabecalho">
+      <h2 id="titulo-termo">Termo de uso</h2>
+    </div>
+    <div class="termo-leitura">
+      <div class="termo-texto">
+        <p>As sugestões podem conter erros. O assistente apoia sua análise; a decisão final sobre quais disciplinas cursar é sua.</p>
+        <p>Os arquivos são lidos no servidor do site, e as cópias temporárias são excluídas após a consulta.</p>
+        <p>Na V1, a consulta é local. Nas versões V2, V3 e V4, um resumo acadêmico é enviado à IA somente após sua autorização na consulta.</p>
+        <p>Responsável: {{ responsavel_privacidade }}.<br><a href="mailto:{{ contato_privacidade }}">{{ contato_privacidade }}</a></p>
+        <a class="link-informacoes" href="/informacoes">Informações e privacidade</a>
+      </div>
+    </div>
+      <div class="termo-opcoes">
+        <label class="opcao-consentimento">
+          <input type="checkbox" id="aceite-local" name="tratamento_local" required>
+          <span>Autorizo o uso dos dados para a consulta e enviarei meu próprio histórico.</span>
+        </label>
+        <label class="opcao-consentimento">
+          <input type="checkbox" id="aceite-acerto" name="registrar_acerto">
+          <span>Opcional: permito registrar, sem identificação, quantas disciplinas sugeridas por cada versão coincidem com a minha matrícula em andamento.</span>
+        </label>
+      </div>
+    <p class="termo-erro" id="erro-termo" role="alert" hidden></p>
+    <div class="termo-acoes">
+      <button type="button" class="botao-secundario" id="recusar-termo">Não aceitar</button>
+      <button type="submit" id="aceitar-termo" disabled>Aceitar e continuar</button>
+    </div>
+  </form>
+</dialog>

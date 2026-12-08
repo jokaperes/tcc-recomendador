@@ -1,0 +1,1036 @@
+{
+  "curso": "Educação Física - Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "FAED",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "A partir de 2024"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4174,
+    "horas_relogio": 3478
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2700,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 108,
+    "atividades_complementares": 30,
+    "estagio_supervisionado": 824,
+    "tcc": 72,
+    "extensao": 440,
+    "total": 4174
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 16
+    },
+    "optativas": {
+      "ch_exigida": 108
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 6,
+      "tcc2_semestre_ideal": 7,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Anatomia Humana",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 45,
+      "chp": 45,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos Históricos e Filosóficos da Educação Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 90,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gêneros, Sexualidades e práticas corporais e esportivas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 90,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Jogos e Brincadeiras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria e Prática da Dança",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "ATPA I (extensão)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 135,
+      "ch_ext": 135,
+      "ch_total": 135,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bases Fisiológicas aplicadas à Educação Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Crescimento e desenvolvimento motor",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria e Prática da Ginástica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria e prática dos esportes aquáticos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cinesiologia e Biomecânica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Física e Socorros de Urgência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria e Prática do Atletismo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-Racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "ATPA II (extensão)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 135,
+      "ch_ext": 135,
+      "ch_total": 135,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Textos Científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Medidas e Avaliação em Educação Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria do Treinamento, prescrição e saúde",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria e Prática dos esportes coletivos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "ATPA III (extensão)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 50,
+      "ch_ext": 50,
+      "ch_total": 50,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Física Inclusiva",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Física na Educação Infantil e anos iniciais do ensino fundamental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio na Educação Escolar",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 206,
+      "ch_ext": 0,
+      "ch_total": 206,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Lutas e esportes de combate aplicados à Educação Física Escolar",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria da Educação Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "ATPA IV (extensão)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 50,
+      "ch_ext": 50,
+      "ch_total": 50,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Teórico-prática de aprofundamento (ATPA)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 30,
+      "ch_ext": 0,
+      "ch_total": 30,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Didática da Educação Física",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Física no Ensino Fundamental - anos finais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio na Educação Infantil e anos iniciais do Ensino Fundamental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 206,
+      "ch_ext": 0,
+      "ch_total": 206,
+      "pre_requisitos": [
+        "Educação Física na Educação Infantil e anos iniciais do ensino fundamental"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia do Exercício",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos e Técnicas de Pesquisa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Laboratório de Textos Científicos I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 16,
+      "chp": 20,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Aprendizagem e controle motor",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Física no Ensino Médio e na Educação de Jovens e Adultos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio no Ensino Fundamental – anos finais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 206,
+      "ch_ext": 0,
+      "ch_total": 206,
+      "pre_requisitos": [
+        "Educação Física no Ensino Fundamental - anos finais"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 16,
+      "chp": 20,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Política e Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Laboratório de Textos Científicos I",
+        "Métodos e Técnicas de Pesquisa"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 70,
+      "ch_ext": 70,
+      "ch_total": 70,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação dos povos do campo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio no Ensino Médio e na Educação de Jovens e Adultos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 206,
+      "ch_ext": 0,
+      "ch_total": 206,
+      "pre_requisitos": [
+        "Educação Física no Ensino Médio e na Educação de Jovens e Adultos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 16,
+      "chp": 20,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Organização de Eventos Esportivos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teorias do Lazer e Recreação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Práticas de esportes paralímpicos",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados de Handebol",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados de voleibol",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados de Basquetebol",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados de natação",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados às Lutas e Esportes de Combate",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados de Futebol",
+      "ch_total": 36
+    },
+    {
+      "nome": "Estudos Avançados de Atletismo",
+      "ch_total": 36
+    },
+    {
+      "nome": "Práticas em Lazer e Recreação",
+      "ch_total": 36
+    },
+    {
+      "nome": "Teoria e prática dos esportes de raquete",
+      "ch_total": 36
+    },
+    {
+      "nome": "Teoria e prática dos esportes de aventura",
+      "ch_total": 36
+    },
+    {
+      "nome": "Prática aplicada à atividade física em populações especiais",
+      "ch_total": 36
+    },
+    {
+      "nome": "Prática aplicada às atividades corporais e rítmicas",
+      "ch_total": 36
+    },
+    {
+      "dança de salão": "Dança de salão",
+      "nome": "Dança de salão",
+      "ch_total": 36
+    },
+    {
+      "nome": "Ética profissional em Educação Física",
+      "ch_total": 36
+    },
+    {
+      "nome": "Temas Emergentes em Educação Física",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos Especiais em Educação Física Escolar e esportes",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos Especiais em Educação Física Escolar e Saúde",
+      "ch_total": 36
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Crescimento e Desenvolvimento Motor",
+      "nova": "Crescimento e desenvolvimento motor"
+    },
+    {
+      "antiga": "Expressões rítmicas corporais",
+      "nova": "Teoria e Prática da Dança"
+    },
+    {
+      "antiga": "Corpo, Saúde e Sexualidade",
+      "nova": "Gêneros, Sexualidades e práticas corporais e esportivas"
+    },
+    {
+      "antiga": "Fundamentos Históricos da Motricidade Humana",
+      "nova": "Fundamentos Históricos do Movimento Humano e da Educação Física"
+    },
+    {
+      "antiga": "Ginástica Geral",
+      "nova": "Teoria e Prática da Ginástica"
+    },
+    {
+      "antiga": "Bases Fisiológicas aplicadas à Educação Física I",
+      "nova": "Bases Fisiológicas aplicadas à Educação Física"
+    },
+    {
+      "antiga": "Teoria e Prática dos Esportes Aquáticos",
+      "nova": "Teoria e prática dos esportes aquáticos"
+    },
+    {
+      "antiga": "Teoria e Prática dos Esportes Individuais",
+      "nova": "Teoria e Prática do Atletismo"
+    },
+    {
+      "antiga": "Cinesiologia",
+      "nova": "Cinesiologia e Biomecânica"
+    },
+    {
+      "antiga": "Teoria do Treinamento Físico",
+      "nova": "Teoria do Treinamento, prescrição e saúde"
+    },
+    {
+      "antiga": "Atividade física e saúde",
+      "nova": "Teoria do Treinamento, prescrição e saúde"
+    },
+    {
+      "antiga": "Teoria e Prática dos Esportes Coletivos I, II, III ou IV",
+      "nova": "Teoria e Prática dos esportes coletivos"
+    },
+    {
+      "antiga": "Medidas e avaliação na Educação Física",
+      "nova": "Medidas e avaliação em Educação Física"
+    },
+    {
+      "antiga": "Aprendizagem e controle motor",
+      "nova": "Aprendizagem e controle motor"
+    },
+    {
+      "antiga": "Teoria da Educação Física",
+      "nova": "Fundamentos Teórico-Filosóficos da Educação Física"
+    },
+    {
+      "antiga": "Bases Fisiológicas aplicadas à Educação Física II",
+      "nova": "Fisiologia do exercício"
+    },
+    {
+      "antiga": "Educação Física na Educação Infantil",
+      "nova": "Educação Física na Educação Infantil e anos iniciais do Ensino Fundamental"
+    },
+    {
+      "antiga": "Educação Física Adaptada",
+      "nova": "Educação Física Inclusiva"
+    },
+    {
+      "antiga": "Artes Marciais",
+      "nova": "Lutas e esportes de combate aplicados à Educação Física Escolar"
+    },
+    {
+      "antiga": "Educação Física no Ensino Fundamental",
+      "nova": "Educação Física no Ensino Fundamental - anos finais"
+    },
+    {
+      "antiga": "Estágio na Educação Infantil e nos anos iniciais do ensino fundamental",
+      "nova": "Estágio na Educação infantil e anos iniciais do Ensino fundamental"
+    },
+    {
+      "antiga": "Estágio Supervisionado de Educação Física na Educação Infantil",
+      "nova": "Estágio na Educação infantil e anos iniciais do Ensino fundamental"
+    },
+    {
+      "antiga": "Estágio no Ensino Fundamental",
+      "nova": "Estágio no Ensino Fundamental – anos finais"
+    },
+    {
+      "antiga": "Estágio Supervisionado de Educação Física no ensino fundamental",
+      "nova": "Estágio no Ensino Fundamental – anos finais"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso I",
+      "nova": "Trabalho de Conclusão de Curso"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso II",
+      "nova": "Trabalho de Conclusão de Curso"
+    },
+    {
+      "antiga": "Educação Física no Ensino Médio",
+      "nova": "Educação Física no Ensino Médio e na Educação de Jovens e Adultos"
+    },
+    {
+      "antiga": "Estágio no Ensino Médio",
+      "nova": "Estágio no Ensino Médio e na Educação de Jovens e Adultos"
+    },
+    {
+      "antiga": "Estágio Supervisionado de Educação Física no ensino médio",
+      "nova": "Estágio no Ensino Médio e na Educação de Jovens e Adultos"
+    },
+    {
+      "antiga": "Recreação e Lazer",
+      "nova": "Teorias do Lazer e Recreação"
+    },
+    {
+      "antiga": "Organização de eventos esportivos",
+      "nova": "Organização de eventos esportivos"
+    },
+    {
+      "antiga": "Teoria e prática dos esportes coletivos II",
+      "nova": "Estudos Avançados em Handebol"
+    },
+    {
+      "antiga": "Teoria e prática dos esportes coletivos IV",
+      "nova": "Estudos Avançados em voleibol"
+    },
+    {
+      "antiga": "Teoria e prática dos esportes coletivos III",
+      "nova": "Estudos Avançados em Basquetebol"
+    },
+    {
+      "antiga": "Teoria e prática dos esportes coletivos I",
+      "nova": "Estudos Avançados em Futebol"
+    },
+    {
+      "antiga": "Ética profissional em Educação Física",
+      "nova": "Ética profissional em Educação Física"
+    },
+    {
+      "antiga": "Temas emergentes em educação física",
+      "nova": "Temas emergentes em educação física"
+    },
+    {
+      "antiga": "Tópicos especiais em educação física escolar e saúde",
+      "nova": "Tópicos especiais em Educação Física escolar e saúde"
+    },
+    {
+      "antiga": "Tópicos especiais em educação física escolar e esportes",
+      "nova": "Tópicos especiais em educação física escolar e esportes"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FAED_EducFisica_Pedagogia_EducEspecial/_PPC EDUCAÇÃO FÍSICA.pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Licenciatura",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

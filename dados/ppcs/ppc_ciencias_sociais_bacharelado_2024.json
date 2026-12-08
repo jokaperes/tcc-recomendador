@@ -1,0 +1,717 @@
+{
+  "curso": "Ciências Sociais - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FCH",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos estudantes que ingressarem a partir de 2024.1."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 2886,
+    "horas_relogio": 2405
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2016,
+    "eixo_comum_universidade": 0,
+    "eletivas": 72,
+    "optativas": 288,
+    "atividades_complementares": 72,
+    "estagio_supervisionado": 0,
+    "tcc": 144,
+    "extensao": 294,
+    "total": 2886
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 7,
+      "maximo": 10
+    },
+    "optativas": {
+      "ch_exigida": 288
+    },
+    "eletivas": {
+      "ch_exigida": 72
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 0,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Formação da Sociedade Moderna",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Introdução à Antropologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Introdução à Ciência Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Introdução à Sociologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Laboratório de Textos Científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Antropologia Clássica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Formação da Sociedade Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Sociologia Clássica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teoria Política Clássica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Antropologia Contemporânea",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão - Sociologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 98,
+      "ch_total": 98,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa - Área de Sociologia",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Sociologia Contemporânea",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teoria Política Contemporânea",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Antropologia do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão - Antropologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 98,
+      "ch_total": 98,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa - Área de Antropologia",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Sociologia do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teoria Política do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão - Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 98,
+      "ch_total": 98,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Metodologia de Pesquisa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa - Área de Política",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Tópicos Especiais em Antropologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos Especiais em Ciência Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos Especiais em Sociologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Etnologia Indígena",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Temas Atuais em Antropologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Temas Atuais em Ciência Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Temas Atuais em Sociologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades Complementares - Bacharelado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Eletiva",
+      "codigo": null,
+      "tipo": "ELT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_eletiva": true
+    },
+    {
+      "nome": "Sociologia Latino-americana",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teorias da Democracia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I"
+      ]
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Antropologia da Saúde",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gênero e Antropologia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Povos indígenas contemporâneos em Mato Grosso do Sul",
+      "ch_total": 72
+    },
+    {
+      "nome": "Culturas, etnicidades e territórios",
+      "ch_total": 72
+    },
+    {
+      "nome": "Arte, cultura material e agência",
+      "ch_total": 72
+    },
+    {
+      "nome": "Autoria, autobiografias e escritos indígenas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociedade Civil e Organizações Populares",
+      "ch_total": 72
+    },
+    {
+      "nome": "Partidos Políticos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Neopopulismo e democracia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Política e Cultura no Brasil",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos especiais de economia política: O Capital de Karl Marx",
+      "ch_total": 72
+    },
+    {
+      "nome": "Trabalho e classes sociais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociologia da violência",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociologia das relações raciais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociologia rural",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociologia urbana",
+      "ch_total": 72
+    },
+    {
+      "nome": "Movimentos sociais e economia solidária",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ciências sociais e análise regional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Estágio Curricular Supervisionado I e Estágio Curricular Supervisionado II",
+      "nova": "Estágio Supervisionado I"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado III",
+      "nova": "Estágio Supervisionado II"
+    },
+    {
+      "antiga": "Estágio Curricular Supervisionado IV",
+      "nova": "Estágio Supervisionado III"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso I",
+      "nova": "Trabalho de Conclusão de Curso I"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso II",
+      "nova": "Trabalho de Conclusão de Curso II"
+    },
+    {
+      "antiga": "Gênero, sexualidade e educação",
+      "nova": "Educação, gênero e sexualidade"
+    },
+    {
+      "antiga": "Temas em educação em Ciências Sociais",
+      "nova": "Educação e relações étnico-raciais"
+    },
+    {
+      "antiga": "Política e educação",
+      "nova": "Educação e classes sociais"
+    },
+    {
+      "antiga": "Projeto de pesquisa",
+      "nova": "Metodologia de pesquisa"
+    },
+    {
+      "antiga": "Sociologia e educação",
+      "nova": "Sociologia da Educação"
+    },
+    {
+      "antiga": "Política Clássica",
+      "nova": "Teoria Política Clássica"
+    },
+    {
+      "antiga": "Política Contemporânea",
+      "nova": "Teoria Política Contemporânea"
+    },
+    {
+      "antiga": "Política do Brasil",
+      "nova": "Teoria Política do Brasil"
+    },
+    {
+      "antiga": "Estado e Teoria política",
+      "nova": "Temas atuais em Ciência Política"
+    },
+    {
+      "antiga": "Atividades Complementares – Licenciatura",
+      "nova": "Atividades Complementares – Licenciatura"
+    },
+    {
+      "antiga": "Atividades Complementares – Bacharelado",
+      "nova": "Atividades Complementares – Bacharelado"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCH_CienciasSociais_Geografia_Historia_Psicologia/_PPC CIÊNCIAS SOCIAIS.pdf",
+    "extraido_em": "2026-08-20",
+    "metodo_correcao": "transcrição local da Tabela 2; sem uso de LLM"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "habilitacao": "",
+  "unidade_carga_componentes": "horas_aula"
+}

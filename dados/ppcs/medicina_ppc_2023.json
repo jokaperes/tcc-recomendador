@@ -1,0 +1,1150 @@
+{
+  "curso": "Medicina - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FCS",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2023",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "A partir de 2023-1"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 8964,
+    "horas_relogio": 7470
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 3816,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 126,
+    "atividades_complementares": 90,
+    "estagio_supervisionado": 4032,
+    "tcc": 0,
+    "extensao": 900,
+    "total": 8964
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 12,
+      "maximo": 18
+    },
+    "optativas": {
+      "ch_exigida": 126
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 0,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Anatomia Humana",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividade de Extensão I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 150,
+      "ch_total": 150,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Concepção e Formação do Ser Humano",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Células",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia Científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecidos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Anatomia Cirúrgica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Epidemiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 18,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Genética Médica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Saúde Pública",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tecidos II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atenção à Saúde da Comunidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividade de Extensão II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 250,
+      "ch_total": 250,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bioquímica metabólica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Farmacologia Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia Humana I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mecanismos de Agressão e Defesa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 90,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Bases das Doenças Infecciosas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 90,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Farmacologia Clínica e Toxicologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fisiologia Humana II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Patologia Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Tecidos II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Semiologia Integrada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Anatomia Humana"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividade de Extensão III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 250,
+      "ch_total": 250,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cérebro e Comportamento humano",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Disciplina optativa",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Propedêutica e Habilidades Clínicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Semiologia Integrada"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Saúde do Adolescente",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Suporte Básico de Vida",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 18,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Técnica Operatória e Cirurgia Experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Anatomia Cirúrgica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cirurgia Geral, Torácica e Plástica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [
+        "Técnica Operatória e Cirurgia Experimental"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Clínica Médica I (Pneumologia e Cardiologia)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Propedêutica e Habilidades Clínicas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Diagnóstico complementar em Cardiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Neurologia Clínica e Pediátrica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [
+        "Propedêutica e Habilidades Clínicas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pediatria Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Propedêutica e Habilidades Clínicas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Saúde da Família",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividade de Extensão IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 250,
+      "ch_total": 250,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cirurgia Urológica, Vascular e Ortopedia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [
+        "Técnica Operatória e Cirurgia Experimental"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Clínica Médica II (Endocrinologia e Hematologia)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Propedêutica e Habilidades Clínicas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Clínica Médica III (Nefrologia e Gastroenterologia Clínica)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ginecologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pediatria Avançada",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Clínica Médica IV (Infectologia e Dermatologia)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Clínica Médica V (Reumatologia e Imunologia clínica)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Obstetrícia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Otorrinolaringologia, Oncologia e Oftalmologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psiquiatria",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 54,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Cérebro e Comportamento Humano"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ética Médica, Medicina Legal e Cuidados Paliativos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 108,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Cirurgia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Clínica Médica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Medicina de Família e Comunidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Pediatria",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 11,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Saúde Rural, Indígena e Quilombola, incluindo urgência e emergência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 11,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Saúde da Mulher e da Criança, incluindo urgência e emergência na área",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 11,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Saúde do Adulto, incluindo urgência e emergência psiquiátrica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 11,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Urgência e Emergência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 11,
+      "cht": 104,
+      "chp": 400,
+      "ch_ext": 0,
+      "ch_total": 504,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Atividades Integrativas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Cirurgia de Cabeça e Pescoço",
+      "ch_total": 72
+    },
+    {
+      "nome": "Doenças autoimunes sistêmicas",
+      "ch_total": 72
+    },
+    {
+      "nome": "Doenças infecciosas negligenciadas, emergentes reemergentes",
+      "ch_total": 72
+    },
+    {
+      "nome": "Fundamentos de Fitoterapia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Medicina Baseada em Evidência",
+      "ch_total": 72
+    },
+    {
+      "nome": "Neurociências",
+      "ch_total": 72
+    },
+    {
+      "nome": "Nutrição Clínica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ortopedia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Saúde Indígena",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Farmacologia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Yoga",
+      "ch_total": 72
+    },
+    {
+      "nome": "LIBRAS – Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Saúde Indígena e desigualdades etnico-raciais em saúde",
+      "ch_total": 54
+    },
+    {
+      "nome": "Gestão em Serviços de Saúde",
+      "ch_total": 54
+    },
+    {
+      "nome": "Saúde Digital",
+      "ch_total": 54
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Epidemiologia",
+      "nova": "Epidemiologia"
+    },
+    {
+      "antiga": "Bioquímica metabólica (eletiva)",
+      "nova": "Bioquímica metabólica"
+    },
+    {
+      "antiga": "Bases das doenças Infecciosas",
+      "nova": "Bases das doenças Infecciosas"
+    },
+    {
+      "antiga": "Fisiologia Humana II",
+      "nova": "Fisiologia Humana II"
+    },
+    {
+      "antiga": "Concepção e Formação do Ser Humano",
+      "nova": "Concepção e Formação do Ser Humano"
+    },
+    {
+      "antiga": "Genética Médica",
+      "nova": "Genética Médica"
+    },
+    {
+      "antiga": "Suporte Básico de Vida",
+      "nova": "Suporte Básico de Vida"
+    },
+    {
+      "antiga": "Tecidos I",
+      "nova": "Tecidos I"
+    },
+    {
+      "antiga": "Tecidos II",
+      "nova": "Tecidos II"
+    },
+    {
+      "antiga": "Otorrinolaringologia, Cirurgia de Cabeça e Pescoço e Oftalmologia",
+      "nova": "Otorrinolaringologia, Oncologia e Oftalmologia"
+    },
+    {
+      "antiga": "Cérebro e Comportamento Humano",
+      "nova": "Cérebro e Comportamento Humano"
+    },
+    {
+      "antiga": "Cardiologia (eletiva)",
+      "nova": "Diagnóstico complementar em Cardiologia"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Saúde Rural e Indígena",
+      "nova": "Estágio Supervisionado em Saúde Rural, Indígena e Quilombola"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Urgência e Emergência",
+      "nova": "Estágio Supervisionado em Urgência e Emergência"
+    },
+    {
+      "antiga": "Clínica Médica I",
+      "nova": "Clínica Médica I (Pneumologia e Cardiologia) Neurologia Clínica e Pediátrica"
+    },
+    {
+      "antiga": "Clínica Médica II",
+      "nova": "Clínica Médica II (Endocrinologia e Hematologia) e Clínica Médica III (Nefrologia e Gastroenterologia Clínica)"
+    },
+    {
+      "antiga": "Clínica Médica III",
+      "nova": "Clínica Médica IV (Infectologia e Dermatologia)"
+    },
+    {
+      "antiga": "Clínica Médica V (Reumatologia e Imunologia e Alergia)",
+      "nova": "Clínica Médica V (Reumatologia e Imunologia clínica)"
+    },
+    {
+      "antiga": "Anatomia Cirúrgica",
+      "nova": "Anatomia Cirúrgica"
+    },
+    {
+      "antiga": "Farmacologia clínica e Toxicologia",
+      "nova": "Farmacologia clínica e Toxicologia"
+    },
+    {
+      "antiga": "Células",
+      "nova": "Células"
+    },
+    {
+      "antiga": "Atenção à Saúde da Comunidade",
+      "nova": "Atenção à Saúde da Comunidade"
+    },
+    {
+      "antiga": "Farmacologia Geral",
+      "nova": "Farmacologia Geral"
+    },
+    {
+      "antiga": "Mecanismos de Agressão e Defesa",
+      "nova": "Mecanismos de Agressão e Defesa"
+    },
+    {
+      "antiga": "Metodologia Científica",
+      "nova": "Metodologia Científica"
+    },
+    {
+      "antiga": "Saúde Pública",
+      "nova": "Saúde Pública"
+    },
+    {
+      "antiga": "Ética Médica e Bioética",
+      "nova": "Ética Médica, Bioética e Cuidados Paliativos"
+    },
+    {
+      "antiga": "Patologia Especial",
+      "nova": "Patologia Especial"
+    },
+    {
+      "antiga": "Medicina Legal e Perícia Médica",
+      "nova": "Ética Médica, Medicina Legal e Cuidados Paliativos"
+    },
+    {
+      "antiga": "Ética, Bioética e Cuidados Paliativos",
+      "nova": "Ética Médica, Medicina Legal e Cuidados Paliativos"
+    },
+    {
+      "antiga": "Diagnóstico por imagem",
+      "nova": "Estágio Supervisionado em Clínica Médica"
+    },
+    {
+      "antiga": "Estágio supervisionado em Clínica Médica",
+      "nova": "Estágio Supervisionado em Clínica Médica"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Saúde Rural, Indígena e Quilombola",
+      "nova": "Estágio Supervisionado em Saúde Rural, Indígena e Quilombola , incluindo urgência e emergência"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Saúde da Mulher e da Criança",
+      "nova": "Estágio Supervisionado em Saúde da Mulher e da Criança, incluindo urgência e emergência"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Saúde do Adulto",
+      "nova": "Estágio Supervisionado em Saúde do Adulto, incluindo urgência e emergência"
+    },
+    {
+      "antiga": "Atividades complementares",
+      "nova": "Atividades complementares"
+    },
+    {
+      "antiga": "Saúde Indígena e desigualdades etnico-raciais em saúde",
+      "nova": "Saúde Indígena e desigualdades etnico-raciais em saúde"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCS_Medicina_Nutricao/Medicina_PPC_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

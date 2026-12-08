@@ -1,0 +1,783 @@
+{
+  "curso": "Licenciatura Intercultural Indígena – Teko Arandu - Habilitação em Matemática",
+  "instituicao": "UFGD",
+  "unidade": "FAIND",
+  "grau": "Licenciatura",
+  "habilitacao": "Matemática",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_relogio",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir do primeiro semestre letivo de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Matriz composta pelo Bloco Comum e pelo Bloco Específico da habilitação."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 5018.4,
+    "horas_relogio": 4182
+  },
+  "resumo_carga_horaria": {
+    "bloco_comum": 1242,
+    "bloco_especifico": 2940,
+    "atividades_complementares": 200,
+    "estagio_supervisionado": 400,
+    "tcc": 72,
+    "extensao": 504,
+    "total": 4182
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 9,
+      "maximo": 16
+    },
+    "optativas": {
+      "ch_exigida": 0
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Atividades Acompanhadas I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Filosofia Intercultural e Etnociências",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos Linguísticos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da Educação Indígena e Educação Escolar Indígena",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História dos Povos Guarani e Kaiowá",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 126,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direitos Humanos e Direito Indigenista e indígena.",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão Territorial e Sustentabilidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Políticas Públicas e Gestão na Educação Escolar Indígena",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Português Intercultural",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Acompanhadas II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Didática Intercultural",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Língua Materna – Laboratório de Elaboração e Produção de Textos e de Recursos Didáticos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria, Técnicas e Práticas da Tradução",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Acompanhadas em Matemática I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 126,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Escritas numéricas em diferentes contextos culturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Espaço e forma em diferentes contextos culturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Grandezas e Medidas em diferentes contextos culturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Números e operações I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão em Matemática I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 126,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Etnomatemática: matemáticas e culturas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Números e operações II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Razão e proporção em diversos contextos políticos, sociais e culturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tratamento da informação em diversos contextos políticos, sociais e culturais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades Acompanhadas em Matemática II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 126,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estudos de figuras planas e espaciais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado em Matemática I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 200,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Matemática, tecnologia e ciência, comunidade e comunicação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos de Aritmética e Álgebra I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão em Matemática II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 126,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Espaço Forma: Semelhança de figuras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Introdução ao ensino de Funções",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Laboratório de Ensino de Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Tópicos de Aritmética e Álgebra II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades Acompanhadas em Matemática III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 126,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Conceitos fundamentais da Matemática Elementar: Funções",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Conceitos fundamentais da Matemática Elementar: Noções básicas de Álgebra Linear",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Conceitos fundamentais da Matemática Elementar: Problemas de Contagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado em Matemática II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 200,
+      "pre_requisitos": [
+        "Estágio Supervisionado em Matemática I"
+      ]
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 200,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão em Matemática III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 126,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Conceitos fundamentais da Matemática Elementar: Noções de Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Matemática, Bilinguismo e Educação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Noções básicas de cálculo diferencial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso em Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    }
+  ],
+  "optativas": [],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Gestão da Escola Indígena",
+      "nova": "Políticas Públicas e Gestão na Educação Escolar Indígena"
+    },
+    {
+      "antiga": "Fundamentos Jurídicos do Direito Indígena e das Políticas Públicas para a Educação Escolar Indígena",
+      "nova": "Direitos Humanos e Direito Indigenista e indígena."
+    },
+    {
+      "antiga": "Atividades Acompanhadas III",
+      "nova": "Atividades de Extensão I"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Ciências da Natureza IV",
+      "nova": "Atividades de Extensão em Ciências da Natureza I"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Ciências da Natureza V",
+      "nova": "Atividades de Extensão em Ciências da Natureza II"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Ciências da Natureza VI",
+      "nova": "Atividades de Extensão em Ciências da Natureza III"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Ciências da Humanas IV",
+      "nova": "Atividades de Extensão em Ciências Humanas I"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Ciências da Humanas V",
+      "nova": "Atividades de Extensão em Ciências Humanas II"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Ciências da Humanas VI",
+      "nova": "Atividades de Extensão em Ciências Humanas III"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Linguagens IV",
+      "nova": "Atividades de Extensão em Linguagens I"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Linguagens V",
+      "nova": "Atividades de Extensão em Linguagens II"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Linguagens VI",
+      "nova": "Atividades de Extensão em Linguagens III"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Matemática IV",
+      "nova": "Atividades de Extensão em Matemática I"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Matemática V",
+      "nova": "Atividades de Extensão em Matemática II"
+    },
+    {
+      "antiga": "Atividades Acompanhadas em Matemática VI",
+      "nova": "Atividades de Extensão em Matemática III"
+    },
+    {
+      "antiga": "As Diferentes Escritas dos Números, de Contar e Classificar de Diversos Povos",
+      "nova": "Escritas numéricas em diferentes contextos culturais"
+    },
+    {
+      "antiga": "O Estudo da Matemática e Suas Diferentes Maneiras de Medir",
+      "nova": "Grandezas e Medidas em diferentes contextos culturais"
+    },
+    {
+      "antiga": "Espaço e forma e suas dimensões em diferentes contextos culturais",
+      "nova": "Espaço e forma em diferentes contextos culturais"
+    },
+    {
+      "antiga": "Diversos contextos políticos, sociais e culturais e conteúdo matemático:",
+      "nova": "Razão e proporção em Diversos contextos políticos, sociais e culturais"
+    },
+    {
+      "antiga": "Diversos contextos políticos, sociais e culturais e conteúdo matemático: tratamento da informação",
+      "nova": "Tratamento da informação em Diversos contextos políticos, sociais e culturais"
+    },
+    {
+      "antiga": "Diversos Contextos Políticos, Sociais e Culturais e Conteúdo Matemático: Funções",
+      "nova": "Introdução ao ensino de Funções."
+    },
+    {
+      "antiga": "Laboratório de ensino de Matemática/ As diferentes escritas dos números, de contar e classificar de diversos povos.",
+      "nova": "Laboratório de ensino de Matemática"
+    },
+    {
+      "antiga": "Ensino de Matemática em escolas indígenas: possibilidades da Etnomatemática",
+      "nova": "Etnomatemática: matemáticas e culturas"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FAIND_Agroecologia_EducCampo_Indigena/PPC_LICENCIATURA INTERCULTRAL INDÍGENA_2024.pdf",
+    "extraido_em": "2026-08-27",
+    "metodo": "transcrição local das Tabelas 6 a 10; sem uso de LLM",
+    "divergencias_fonte": [
+      {
+        "tipo": "linha_e_total_semestral_inconsistentes",
+        "evidencia": "Na Tabela 10, Extensão em Matemática III traz CH Ext 126, CH Total 72 e total do 9º semestre 542. Foi preservada CH Ext 126, que fecha o Bloco Específico declarado de 2940 h."
+      }
+    ]
+  }
+}

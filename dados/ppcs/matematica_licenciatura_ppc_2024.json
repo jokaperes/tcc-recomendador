@@ -1,0 +1,1048 @@
+{
+  "curso": "Matemática - Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "FACET",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir de 2024",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "A partir do ano letivo de 2024"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3840,
+    "horas_relogio": 3200
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2520,
+    "eixo_comum_universidade": 0,
+    "eletivas": 72,
+    "optativas": 144,
+    "atividades_complementares": 162,
+    "estagio_supervisionado": 486,
+    "tcc": 72,
+    "extensao": 384,
+    "total": 3840
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 72
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Currículo e Cultura em Educação Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elementos de Aritmética",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensino e Aprendizagem de Números",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Didática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elementos de Álgebra",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensino e Aprendizagem de Álgebra",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Lógica e Conjuntos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Números Reais e Funções",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensino e Aprendizagem de Grandezas e Medidas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 72,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Política e Gestão Educacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria dos Números",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trigonometria para Educação Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Cálculo I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Ensino e Aprendizagem de Álgebra"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão I – (Atividades Complementares Extensionistas)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 192,
+      "ch_total": 192,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Álgebra Linear",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Cálculo II",
+        "Geometria Analítica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensino e Aprendizagem de Geometria",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ensino e Aprendizagem de Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Estágio Supervisionado I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geometria Plana e Construções Geométricas I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Financeira para Educação Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Equações Diferenciais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 90,
+      "pre_requisitos": [
+        "Estágio Supervisionado II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geometria Plana e Construções Geométricas II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Geometria Plana e Construções Geométricas I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História da Matemática e da Educação Matemática para o Ensino de Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Análise Combinatória para Educação Básica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Análise Real para Licenciatura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 126,
+      "pre_requisitos": [
+        "Estágio Supervisionado II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geometria Espacial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Geometria Plana e Construções Geométricas II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "che": 0,
+      "ch_extensao": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Projetos e Pesquisas em Ensino e Educação Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 162,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva",
+      "codigo": null,
+      "tipo": "ELT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estruturas Algébricas para Licenciatura",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Estágio Supervisionado IV"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 192,
+      "ch_total": 192,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso (TCC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Alimentação Saudável",
+      "ch_total": 72
+    },
+    {
+      "nome": "Análise Matemática II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Apreciação Artística na Contemporaneidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ciência e Cotidiano",
+      "ch_total": 72
+    },
+    {
+      "nome": "Conhecimento e Tecnologias",
+      "ch_total": 72
+    },
+    {
+      "nome": "Corpo, Saúde e Sexualidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Direitos Humanos, Cidadania e Diversidades",
+      "ch_total": 72
+    },
+    {
+      "nome": "Economias Regionais, Arranjos Produtivos e",
+      "ch_total": 72
+    },
+    {
+      "nome": "Educação, Sociedade e Cidadania",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ética e Paradigmas do Conhecimento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Informática na Educação Matemática",
+      "ch_total": 72
+    },
+    {
+      "nome": "Interculturalidade e Relações Étnico-raciais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Laboratório de Ensino de Matemática I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Laboratório de Ensino de Matemática II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Linguagens, Lógica e Discurso",
+      "ch_total": 72
+    },
+    {
+      "nome": "Modelagem no Ensino de Matemática",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sustentabilidade na Produção de Alimentos e de Energia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Territórios e Fronteiras",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tecnologia de Informação e Comunicação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos de Matemática Básica",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Álgebra Linear",
+      "nova": "Álgebra Linear"
+    },
+    {
+      "antiga": "Álgebra Linear e Geometria Analítica",
+      "nova": "Geometria Analítica"
+    },
+    {
+      "antiga": "Álgebra Elementar",
+      "nova": "Lógica e Conjuntos"
+    },
+    {
+      "antiga": "Análise Matemática I",
+      "nova": "Análise Real para Licenciatura"
+    },
+    {
+      "antiga": "Análise Matemática II",
+      "nova": "Análise Matemática II"
+    },
+    {
+      "antiga": "Aritmética",
+      "nova": "Teoria dos Números"
+    },
+    {
+      "antiga": "Atividades Complementares",
+      "nova": "Atividades Complementares"
+    },
+    {
+      "antiga": "Cálculo Diferencial e Integral I",
+      "nova": "Cálculo I"
+    },
+    {
+      "antiga": "Cálculo II",
+      "nova": "Cálculo II"
+    },
+    {
+      "antiga": "Cálculo de Várias Variáveis",
+      "nova": "Cálculo III"
+    },
+    {
+      "antiga": "Cálculo Vetorial e Equações Diferenciais",
+      "nova": "Equações Diferenciais"
+    },
+    {
+      "antiga": "Ciência e Cultura em Educação Matemática",
+      "nova": "Currículo e Cultura em Educação Matemática"
+    },
+    {
+      "antiga": "Construções Geométricas",
+      "nova": "Geometria Plana e Construções Geométricas II"
+    },
+    {
+      "antiga": "Educação em Direitos Humanos",
+      "nova": "Educação em Direitos Humanos"
+    },
+    {
+      "antiga": "Educação Especial",
+      "nova": "Educação Especial"
+    },
+    {
+      "antiga": "Estágio Supervisionado no Ensino Médio I",
+      "nova": "Estágio Supervisionado III"
+    },
+    {
+      "antiga": "Estágio Supervisionado no Ensino Médio II",
+      "nova": "Estágio Supervisionado I"
+    },
+    {
+      "antiga": "Estruturas Algébricas",
+      "nova": "Estruturas Algébricas para Licenciatura"
+    },
+    {
+      "antiga": "Física I",
+      "nova": "Física I"
+    },
+    {
+      "antiga": "Fundamentos da Matemática I",
+      "nova": "Elementos de Aritmética"
+    },
+    {
+      "antiga": "Fundamentos da Matemática II",
+      "nova": "Trigonometria para Educação Básica"
+    },
+    {
+      "antiga": "Fundamentos da Matemática III",
+      "nova": "Elementos de Álgebra"
+    },
+    {
+      "antiga": "Fundamentos de Didática",
+      "nova": "Fundamentos de Didática"
+    },
+    {
+      "antiga": "Geometria Espacial",
+      "nova": "Geometria Espacial"
+    },
+    {
+      "antiga": "Geometria Plana",
+      "nova": "Geometria Plana e Construções Geométricas I"
+    },
+    {
+      "antiga": "História da Matemática para o Ensino de Matemática",
+      "nova": "História da Matemática e da Educação Matemática para o Ensino de Matemática"
+    },
+    {
+      "antiga": "Informática na Educação Matemática",
+      "nova": "Informática na Educação Matemática"
+    },
+    {
+      "antiga": "Introdução ao Cálculo",
+      "nova": "Números Reais e Funções"
+    },
+    {
+      "antiga": "Libras – Língua Brasileira de Sinais",
+      "nova": "Libras – Língua Brasileira de Sinais"
+    },
+    {
+      "antiga": "Matemática Discreta",
+      "nova": "Análise Combinatória para Educação Básica"
+    },
+    {
+      "antiga": "Política e Gestão Educacional",
+      "nova": "Política e Gestão Educacional"
+    },
+    {
+      "antiga": "Prática de Ensino de Matemática I",
+      "nova": "Ensino e Aprendizagem de Números"
+    },
+    {
+      "antiga": "Prática de Ensino de Matemática II",
+      "nova": "Ensino e Aprendizagem de Álgebra"
+    },
+    {
+      "antiga": "Prática de Ensino de Matemática III",
+      "nova": "Ensino e Aprendizagem de Geometria"
+    },
+    {
+      "antiga": "Prática de Ensino de Matemática IV",
+      "nova": "Ensino e Aprendizagem de Grandezas e Medidas"
+    },
+    {
+      "antiga": "Prática de Ensino de Matemática V",
+      "nova": "Ensino e Aprendizagem de Probabilidade e Estatística"
+    },
+    {
+      "antiga": "Probabilidade e Estatística",
+      "nova": "Probabilidade e Estatística"
+    },
+    {
+      "antiga": "Projetos e Pesquisas em Ensino e Educação Matemática",
+      "nova": "Projetos e Pesquisa em Ensino e Educação Matemática"
+    },
+    {
+      "antiga": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "nova": "Psicologia do Desenvolvimento e da Aprendizagem"
+    },
+    {
+      "antiga": "Trabalho de Conclusão de Curso",
+      "nova": "Trabalho de Conclusão de Curso"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACET_EngComputacao_Fisica_Matematica_Quimica_SI/Matemática Licenciatura_PPC_(2024).pdf",
+    "extraido_em": "2026-08-20",
+    "divergencias_fonte": [
+      {
+        "tipo": "nome_divergente_na_matriz",
+        "evidencia": "A matriz do 8º semestre (p. 35) chama o componente apenas de TCC; as tabelas das p. 37 e 44 usam Trabalho de Conclusão de Curso (TCC) e a ementa (p. 103), Trabalho de Conclusão de Curso.",
+        "componente": "Trabalho de Conclusão de Curso (TCC)",
+        "campo": "nome",
+        "matriz": {
+          "pagina": 35,
+          "valor": "TCC, AAE, 72 h-aula"
+        },
+        "tabelas": {
+          "paginas": [
+            37,
+            44
+          ],
+          "valor": "Trabalho de Conclusão de Curso (TCC), 72"
+        },
+        "ementa": {
+          "pagina": 103,
+          "valor": "Trabalho de Conclusão de Curso, 72"
+        },
+        "tratamento": "Adotado o nome das tabelas; mantidos natureza AAE, semestre e 72 horas-aula da matriz."
+      }
+    ]
+  },
+  "grau": "Licenciatura",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

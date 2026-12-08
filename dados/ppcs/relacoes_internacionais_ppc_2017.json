@@ -1,0 +1,1053 @@
+{
+  "curso": "Relações Internacionais - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FADIR",
+  "ppc": {
+    "versao": "2017",
+    "vigencia": "A partir de 2017",
+    "vigencia_ingresso_min": "2017-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos estudantes ingressantes a partir de 2017, com regras específicas de transição/dispensa de História do Brasil e Economia do Brasil para ingressantes até 2016-1."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3124,
+    "horas_relogio": 2603
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2448,
+    "eixo_comum_universidade": 144,
+    "eletivas": 360,
+    "optativas": 0,
+    "atividades_complementares": 100,
+    "estagio_supervisionado": 0,
+    "tcc": 72,
+    "extensao": 0,
+    "total": 3124
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 6,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 0
+    },
+    "eletivas": {
+      "ch_exigida": 360
+    },
+    "eixo_universidade": {
+      "ch_exigida": 144
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Eixo Temático de Formação Comum à Universidade I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Eletiva I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Estudo das Relações Internacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Princípios de Economia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria do Estado e Ciência Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direito Constitucional I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eixo Temático de Formação Comum à Universidade II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Geografia e Relações Internacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História das Relações Internacionais I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Estudo da Sociologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria Política Moderna",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Política",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Administração e de Comércio Exterior",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História das Relações Internacionais II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "História das Relações Internacionais I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Estudo da Antropologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria das Relações Internacionais I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direito Internacional Público",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Princípios de Economia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História da América Latina",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Relações Internacionais e Interculturalidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria das Relações Internacionais II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Teoria das Relações Internacionais I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direito Internacional Privado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia de Pesquisa em Relações Internacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pensamento Social e Político Latino-Americano",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Política Externa Brasileira I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Relações Econômicas Internacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Integração Regional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Política Externa Brasileira II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Política Externa Brasileira I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Segurança Internacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Teoria das Relações Internacionais I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistema Financeiro Internacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Princípios de Economia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sociedade Civil na Política Global",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Análise de Política Externa",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Geografia Econômica e Desenvolvimento Regional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Organizações Internacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Teoria das Relações Internacionais II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "TCC",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elaboração e Análise de Projetos Profissionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Relações Internacionais Contemporâneas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "TCC",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [],
+  "eletivas": [
+    {
+      "nome": "América Latina Contemporânea",
+      "ch_total": 72
+    },
+    {
+      "nome": "Antropologia, Gênero e Feminismo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Colonialismo e Colonialidade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Comércio Internacional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Cooperação Internacional",
+      "ch_total": 72
+    },
+    {
+      "nome": "International Cooperation",
+      "ch_total": 72
+    },
+    {
+      "nome": "Desenvolvimento Econômico e Regional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Diplomacia Corporativa",
+      "ch_total": 72
+    },
+    {
+      "nome": "Direitos Humanos e Temas de Política Externa",
+      "ch_total": 72
+    },
+    {
+      "nome": "Direitos Humanos na Política Global Contemporânea",
+      "ch_total": 72
+    },
+    {
+      "nome": "Human Rights in Contemporary Global Politics",
+      "ch_total": 72
+    },
+    {
+      "nome": "Economia da Inovação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Estratégias de Comércio Exterior",
+      "ch_total": 72
+    },
+    {
+      "nome": "Feminismos e Relações Internacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "História da África Subsaariana",
+      "ch_total": 72
+    },
+    {
+      "nome": "Impacto de Normas Internacionais de Direitos Humanos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução à Prática Científica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Introdução ao Estudo das Religiões",
+      "ch_total": 72
+    },
+    {
+      "nome": "Justiça de Transição",
+      "ch_total": 72
+    },
+    {
+      "nome": "Leituras Etnográficas",
+      "ch_total": 72
+    },
+    {
+      "nome": "LIBRAS – Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Macroeconomia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Movimentos Sociais e Transnacionalismo",
+      "ch_total": 72
+    },
+    {
+      "nome": "Paradiplomacia e Entidades Subnacionais nas Relações Internacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Política Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Política Comparada",
+      "ch_total": 72
+    },
+    {
+      "nome": "Política Externa Comparada na América Latina",
+      "ch_total": 72
+    },
+    {
+      "nome": "Povos Indígenas em Perspectiva Transdisciplinar",
+      "ch_total": 72
+    },
+    {
+      "nome": "Processos de Integração na América do Sul",
+      "ch_total": 72
+    },
+    {
+      "nome": "Regimes Internacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "International Regimes",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sistema Político Brasileiro",
+      "ch_total": 72
+    },
+    {
+      "nome": "Sociologia e Relações Internacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Técnicas de Negociações Internacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Temas de Economia Brasileira Contemporânea",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teoria das Relações Internacionais III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teoria Política Contemporânea",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teorias da Democracia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teorias do Desenvolvimento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Administração I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Administração II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Direito Internacional I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Direito Internacional II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Direitos Humanos I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Direitos Humanos II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Economia Política Internacional I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Economia Política Internacional II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em História das Relações Internacionais I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em História das Relações Internacionais II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Integração Regional I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Integração Regional II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Organizações Internacionais I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Organizações Internacionais II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Política Externa I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Política Externa II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Política Global Contemporânea I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Política Global Contemporânea II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Relações Internacionais I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Relações Internacionais II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Relações Internacionais III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Segurança Internacional I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Segurança Internacional II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Teoria das Relações Internacionais I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Teoria das Relações Internacionais II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Metodologia das Relações Internacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "União Europeia: História, Estrutura e Política",
+      "ch_total": 72
+    },
+    {
+      "nome": "European Union: History, Structure and Politics",
+      "ch_total": 72
+    }
+  ],
+  "equivalencias": [
+    {
+      "antiga": "Empreendedorismo",
+      "nova": "Princípios de Economia"
+    },
+    {
+      "antiga": "Geografia Política",
+      "nova": "Geografia e Relações Internacionais"
+    },
+    {
+      "antiga": "Filosofia Geral",
+      "nova": "Introdução ao Estudo da Sociologia"
+    },
+    {
+      "antiga": "Sociologia Jurídica e Antropologia",
+      "nova": "Introdução ao Estudo da Antropologia"
+    },
+    {
+      "antiga": "Relações Internacionais e Multiculturalismo",
+      "nova": "Relações Internacionais e Interculturalidade"
+    },
+    {
+      "antiga": "Política Internacional da América do Sul",
+      "nova": "História da América Latina"
+    },
+    {
+      "antiga": "Estratégias de Marketing Internacional",
+      "nova": "Fundamentos de Administração e de Comércio Exterior"
+    },
+    {
+      "antiga": "Tópicos Especiais em Relações Internacionais",
+      "nova": "Pensamento Social e Político Latino- Americano"
+    },
+    {
+      "antiga": "Terceiro Setor",
+      "nova": "Sociedade Civil na Política Global"
+    },
+    {
+      "antiga": "Segurança e Relações Internacionais",
+      "nova": "Segurança Internacional"
+    },
+    {
+      "antiga": "Processos de Integração Regional e o Mercosul",
+      "nova": "Integração Regional"
+    },
+    {
+      "antiga": "Cenários Geográficos do Mundo",
+      "nova": "Geografia Econômica e Desenvolvimento Regional"
+    },
+    {
+      "antiga": "Direito Administrativo I",
+      "nova": "Análise De Política Externa"
+    },
+    {
+      "antiga": "Pensamento Estratégico",
+      "nova": "Elaboração e Análise de Projetos Profissionais"
+    },
+    {
+      "antiga": "Análise em Relações Internacionais Contemporâneas",
+      "nova": "Relações Internacionais Contemporâneas"
+    },
+    {
+      "antiga": "Antropologia, Interculturalidade e Relações Internacionais",
+      "nova": "Relações Internacionais e Interculturalidade"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FADIR_Direito_RelacoesInternacionais/Relações Internacionais_PPC_(2017).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

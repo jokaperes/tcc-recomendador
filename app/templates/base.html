@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Assistente de matrícula{% endblock %} · TCC</title>
+  <link rel="icon" href="/static/img/favicon-tcc.svg?v={{ versao_estatica }}">
+  <link rel="stylesheet" href="/static/css/app.css?v={{ versao_estatica }}">
+</head>
+<body data-versao-termo="{{ versao_termo }}" data-aceito="{{ 'true' if consentimento.aceito else 'false' }}" data-pagina="{% block pagina %}consulta{% endblock %}">
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <div class="folha">
+    <header class="topo">
+      <div class="topo-inner">
+        <img class="marca" src="/static/img/favicon-tcc.svg?v={{ versao_estatica }}" alt="" width="48" height="48">
+        <div>
+          <p class="kicker">TCC · UFGD</p>
+          <h1>Assistente de matrícula</h1>
+        </div>
+        <nav class="navegacao" aria-label="Navegação principal">
+          <a href="/" {% if request.url.path in ('/', '/recomendar') %}aria-current="page"{% endif %}>Consulta</a>
+          <a href="/informacoes" {% if request.url.path == '/informacoes' %}aria-current="page"{% endif %}>Privacidade</a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo" tabindex="-1">{% block conteudo %}{% endblock %}</main>
+    <footer class="rodape">
+      <div class="rodape-acoes">
+        <button type="button" class="botao-link" data-abrir-termo>Rever termo</button>
+      </div>
+      <p class="status-privacidade" id="status-privacidade" role="status"></p>
+    </footer>
+  </div>
+  {% include "termo.html" %}
+  <script src="/static/js/app.js?v={{ versao_estatica }}" defer></script>
+</body>
+</html>

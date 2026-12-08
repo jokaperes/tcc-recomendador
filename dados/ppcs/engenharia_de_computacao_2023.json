@@ -1,0 +1,1122 @@
+{
+  "_meta": {
+    "fonte": "PPC Bacharelado em Engenharia de Computação - FACET/UFGD (Dourados-MS, 2023; revisão 2025)",
+    "arquivo_origem": "dados/PPCS/FACET_EngComputacao_Fisica_Matematica_Quimica_SI/ppc_engenharia_de_computacao_2023_revisao_2025.pdf",
+    "extraido_em": "2026-06-17",
+    "observacoes": [
+      "Disciplinas sem codigo no PPC; 'codigo' fica null ate mapear com os codigos do historico academico.",
+      "CH em horas-aula (h/a). cht=carga teorica, chp=carga pratica, ch_ext=extensao, ch_total=total.",
+      "Pre-requisitos extraidos da Tabela 4 do PPC (somente disciplinas obrigatorias possuem pre-requisito listado)."
+    ]
+  },
+  "curso": "Bacharelado em Engenharia de Computação",
+  "instituicao": "UFGD",
+  "unidade": "FACET",
+  "ppc": {
+    "versao": "2023 (rev. 2025)",
+    "vigencia": "ingressantes a partir de 2023-1",
+    "vigencia_ingresso_min": "2023-1",
+    "regra_versao": "Alunos ingressantes antes de 2023-1 seguem o PPC antigo; este PPC vale apenas para ingresso >= 2023-1."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 4224,
+    "horas_relogio": 3520
+  },
+  "resumo_carga_horaria": {
+    "dis_comum_area": 288,
+    "dis_especificas": 2700,
+    "dis_optativas": 360,
+    "dis_total_obrigatoria": 3348,
+    "aae_estagio_obrigatorio": 288,
+    "aae_atividades_complementares": 48,
+    "aae_tcc": 108,
+    "aae_total": 444,
+    "extensao_obrigatoria": 432
+  },
+  "regras": {
+    "optativas": {
+      "ch_total_exigida": 360,
+      "quantidade_slots": 5,
+      "descricao": "Cumprir 360 h/a escolhendo disciplinas do rol de optativas (Optativa I a V, 72 h/a cada)."
+    },
+    "aprovacao_disciplina": "75% de frequencia + media minima nas avaliacoes (ou nota minima no exame final).",
+    "enade": "Elegibilidade depende da carga horaria cumprida em relacao ao total e da previsao de conclusao (regra INEP/MEC, a detalhar).",
+    "tcc": {
+      "tcc1_semestre_ideal": 8,
+      "tcc2_semestre_ideal": 9,
+      "tcc2_requer_aprovacao_tcc1": true
+    },
+    "integralizacao_semestres": {
+      "minimo": 10,
+      "maximo": 16
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Algoritmos e Estruturas de Dados I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Fundamentos de Teoria da Computação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Introdução a Computação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Laboratório de Programação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados I"
+      ]
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Laboratório de Programação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Laboratório de Programação I"
+      ]
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sistemas Digitais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados II"
+      ]
+    },
+    {
+      "nome": "Arquitetura e Organização de Computadores",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Sistemas Digitais"
+      ]
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral II"
+      ]
+    },
+    {
+      "nome": "Física I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Fundamentos de Álgebra Linear",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Física II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Linguagens Formais e Autômatos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Fundamentos de Teoria da Computação"
+      ]
+    },
+    {
+      "nome": "Métodos Numéricos para Computação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sistemas Operacionais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 56,
+      "chp": 16,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Teoria dos Grafos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Análise de Algoritmos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Banco de Dados I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Computação Gráfica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Fundamentos de Álgebra Linear"
+      ]
+    },
+    {
+      "nome": "Física III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Programação Orientada a Objetos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Laboratório de Programação II"
+      ]
+    },
+    {
+      "nome": "Tecnologia e Comunicação de Dados",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Análise de Circuitos Elétricos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Física III"
+      ]
+    },
+    {
+      "nome": "Computação e Sociedade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Desenvolvimento de Aplicações Web",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Engenharia de Software I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Inteligência Artificial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Redes de Computadores",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Análise de Sinais e Sistemas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Cálculo Diferencial e Integral III"
+      ]
+    },
+    {
+      "nome": "Circuitos Eletrônicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Análise de Circuitos Elétricos"
+      ]
+    },
+    {
+      "nome": "Empreendedorismo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACE",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Microcontroladores e Aplicações",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Sistemas Digitais"
+      ]
+    },
+    {
+      "nome": "Sistemas Distribuídos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Gerência de Projetos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Seminários sobre temas sociais contemporâneos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sistemas Embarcados",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Sistemas de Integração e Automação Industrial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_total": 36,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Optativa V",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "OPT",
+      "semestre_ideal": 9,
+      "cht": 0,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "slot_optativa": true
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 9,
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "lotacao": "FACET",
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I"
+      ]
+    },
+    {
+      "nome": "Atividade Complementar",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 48,
+      "ch_total": 48,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 432,
+      "ch_total": 432,
+      "lotacao": "FACET",
+      "pre_requisitos": []
+    },
+    {
+      "nome": "Estágio Supervisionado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 288,
+      "ch_total": 288,
+      "lotacao": "FACET",
+      "pre_requisitos": [],
+      "semestre_minimo": 10,
+      "pagina_semestre_minimo": 35,
+      "regra_semestre": "Sua realização ocorre no 10º semestre."
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Algoritmos Genéticos e Bioinspirados",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Aprendizado Profundo",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Banco de Dados II",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Ciência de Dados",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Desenho por Computador",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": null,
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Desenvolvimento de Aplicações Móveis",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Desenvolvimento de Projetos de Sistemas Computacionais I",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Desenvolvimento de Projetos de Sistemas Computacionais II",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Direito na Informática",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Engenharia de Software II",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Fundamentos de Sistemas de Informação",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Gerência de Redes de Computadores",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Governança de TI",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Informática na Educação",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Interação humano-computador",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "LIBRAS - Linguagem Brasileira de Sinais",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": null,
+      "lotacao": "EaD"
+    },
+    {
+      "nome": "Metodologia Científica para Computação",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Metodologia e Programação",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Pesquisa Operacional para Computação",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Programação de CLPs",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Programação de Redes de Computadores",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Projeto de Banco de Dados",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Qualidade de Software",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Redes de Comunicação Industrial",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Robótica Aplicada I",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Robótica Aplicada II",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Seminários em Computação",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Sistemas de Apoio a Decisão",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos Avançados em Redes de Computadores",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 4 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos Avançados em Sistemas Operacionais",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 4 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos em Aprendizagem de Máquina",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos em Arquitetura de Computadores",
+      "cht": 72,
+      "chp": 0,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos Avançados em Computação I",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos Avançados em Computação II",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos Avançados em Computação III",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos em Engenharia de Software",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos em Inteligência Artificial",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos em Programação",
+      "cht": 0,
+      "chp": 72,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 3 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Tópicos em Programação Paralela e Distribuída",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 2 anos",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Verificação, Validação e Testes de Software",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    },
+    {
+      "nome": "Visão Computacional",
+      "cht": 36,
+      "chp": 36,
+      "ch_total": 72,
+      "periodicidade_oferta": "A cada 1 ano",
+      "lotacao": "FACET"
+    }
+  ],
+  "equivalencias": [
+    {
+      "antiga": "Metodologia Científica em Ciência da Computação",
+      "vigente_ate": "2015",
+      "nova": "Metodologia Científica para Computação",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Banco de dados I + Laboratório de Banco de dados I",
+      "vigente_ate": "2022",
+      "nova": "Banco de Dados I",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Introdução ao Cálculo + Cálculo Diferencial e Integral I",
+      "vigente_ate": "2022",
+      "nova": "Cálculo Diferencial e Integral",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Eletrônica Digital + Laboratório de Eletrônica Digital",
+      "vigente_ate": "2022",
+      "nova": "Sistemas Digitais",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Introdução à Computação Gráfica + Laboratório de Computação Gráfica",
+      "vigente_ate": "2022",
+      "nova": "Computação Gráfica",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Tecnologia da Informação e Comunicação",
+      "vigente_ate": "2022",
+      "nova": "Introdução a Computação",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Álgebra Linear e Geometria Analítica",
+      "vigente_ate": "2022",
+      "nova": "Geometria Analítica",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Sistemas Operacionais I",
+      "vigente_ate": "2022",
+      "nova": "Sistemas Operacionais",
+      "a_partir_de": "2023",
+      "documentada": true,
+      "pagina_fonte": 28
+    },
+    {
+      "antiga": "Álgebra Linear",
+      "vigente_ate": "2023",
+      "nova": "Fundamentos de Álgebra Linear",
+      "a_partir_de": "2025",
+      "documentada": true,
+      "pagina_fonte": 28
+    }
+  ],
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

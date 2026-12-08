@@ -1,0 +1,9 @@
+{
+  "_meta": {
+    "descricao": "Cursos próximos entre si. Turma de um curso do grupo pode ser sugerida como optativa ou eletiva para aluno de outro curso do mesmo grupo. Turma de curso fora do grupo só é usada para disciplina obrigatória do PPC do aluno.",
+    "fonte": "Decisão de Joaquim, 12/11/2026."
+  },
+  "grupos": [
+    ["Engenharia de Computação", "Sistemas de Informação"]
+  ]
+}

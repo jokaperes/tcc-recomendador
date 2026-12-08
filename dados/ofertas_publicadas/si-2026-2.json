@@ -1,0 +1,564 @@
+{
+ "curso": "Sistemas de Informação",
+ "periodo": "2026-2",
+ "ofertas": [
+  {
+   "nome": "Cálculo Diferencial e Integral I",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004735",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Algoritmos e Estruturas de Dados II",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07008709",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Eletrônica Digital",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07008714",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Eletrônica Digital",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07008714",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Laboratório de Programação II",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07008717",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Laboratório de Programação II",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07008717",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Metodologia de Programação",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07010259",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Algoritmos e Estruturas de Dados I",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "7008708",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Laboratório de Programação I",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "7008716",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Probabilidade e Estatística",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004760",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Metodologia Científica para Computação",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07010250",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Operacionais",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004395",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Banco de Dados I",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004417",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Linguagem de Programação II",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004425",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Engenharia de Software II",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004360",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Distribuídos",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004409",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas de Apoio à Decisão",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004433",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Inteligência Artificial",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004646",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Projetos de Sistemas Computacionais I",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07010251",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Atividades de Extensão",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "7010614",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004484",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004484",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Atividades Complementares",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004778",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Empreendedorismo",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "04000549",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Gerência de Redes de Computadores",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "06110004476",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Projeto de Banco de Dados",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "07010258",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004492",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004492",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004492",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004492",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004492",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110004492",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Estágio Supervisionado",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": "6110006916",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Tópicos Avançados em Computação I",
+   "curso": "Sistemas de Informação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "19:00",
+     "fim": "22:30"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  }
+ ]
+}

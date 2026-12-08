@@ -1,0 +1,992 @@
+{
+  "curso": "Ciências Econômicas - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FACE",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir do primeiro semestre letivo do ano de 2023 (2023/1)",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplicada a partir do Calendário Acadêmico 2023/1"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3600,
+    "horas_relogio": 3000
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2376,
+    "eixo_comum_universidade": 72,
+    "eletivas": 0,
+    "optativas": 360,
+    "atividades_complementares": 108,
+    "estagio_supervisionado": 0,
+    "tcc": 324,
+    "extensao": 360,
+    "total": 3600
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 12
+    },
+    "optativas": {
+      "ch_exigida": 360
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 72
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Fundamentos da Administração",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História Econômica Geral",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Matemática para Economia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Princípios de Economia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Cálculo I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Disciplina Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História do Pensamento Econômico I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "História do Pensamento Econômico II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Contabilidade Social",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Aplicada I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estatística Econômica e Introdução à Econometria",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Formação Econômica do Brasil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria Microeconômica I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 4,
+      "cht": 180,
+      "chp": 0,
+      "ch_ext": 180,
+      "ch_total": 180,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Econometria I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Macroeconomia I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Matemática Financeira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria Microeconômica II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Custos e Finanças Corporativas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Econometria II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Contabilidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Macroeconomia II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria Microeconômica III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Monetária",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia e Comércio Internacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Mercado Financeiro e de Capitais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Técnicas de Pesquisa em Economia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Conjuntura e Instrumentos de Análise Econômica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Crescimento e Desenvolvimento Socioeconômico",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia do Setor Público",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elaboração e Análise de Projetos Econômicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Graduação I (TG I)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 162,
+      "ch_ext": 0,
+      "ch_total": 162,
+      "pre_requisitos": [
+        "Técnicas de Pesquisa em Economia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividade de Extensão II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 8,
+      "cht": 180,
+      "chp": 0,
+      "ch_ext": 180,
+      "ch_total": 180,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 108,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eixo Temático Comum à Universidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Filosofia e Ética",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Instituições de Direito Público e Privado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa V",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sociologia para as Ciências Sociais Aplicadas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Graduação II (TG II)",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 162,
+      "ch_ext": 0,
+      "ch_total": 162,
+      "pre_requisitos": [
+        "Trabalho de Graduação I (TG I)"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Desenvolvimento Humano Regional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Desenvolvimento Econômico Rural",
+      "ch_total": 72
+    },
+    {
+      "nome": "Macroeconomia e Finanças",
+      "ch_total": 72
+    },
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Finanças Pessoais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ciência de Dados Aplicada a Economia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Técnicas de Escrita Científica em Economia",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Economia I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Economia II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Agronegócio",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Economia Quantitativa",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Análise Econômica de Investimentos e Negócios",
+      "nova": "Finanças e Negócios"
+    },
+    {
+      "antiga": "Finanças Pessoais e Empresariais",
+      "nova": "Finanças e Negócios"
+    },
+    {
+      "antiga": "Conjuntura e Instrumentos de Análise Econômica",
+      "nova": "Conjuntura e Instrumentos de Análise Econômica"
+    },
+    {
+      "antiga": "Econometria I",
+      "nova": "Econometria I"
+    },
+    {
+      "antiga": "Econometria II",
+      "nova": "Econometria II"
+    },
+    {
+      "antiga": "Economia e Cenários Econômicos",
+      "nova": "Princípios de Economia"
+    },
+    {
+      "antiga": "Economia, Mercados e Negócios",
+      "nova": "Princípios de Economia"
+    },
+    {
+      "antiga": "Economia Quantitativa",
+      "nova": "Cálculo I"
+    },
+    {
+      "antiga": "Economia Quantitativa",
+      "nova": "Economia Aplicada"
+    },
+    {
+      "antiga": "Elaboração e Análise de Projetos",
+      "nova": "Elaboração e Análise de Projetos Econômicos"
+    },
+    {
+      "antiga": "Estatística I",
+      "nova": "Estatística"
+    },
+    {
+      "antiga": "Estrutura das Demonstrações Contábeis",
+      "nova": "Introdução à Contabilidade"
+    },
+    {
+      "antiga": "Introdução à Contabilidade",
+      "nova": "Introdução à Contabilidade"
+    },
+    {
+      "antiga": "Fundamentos da Administração",
+      "nova": "Fundamentos da Administração"
+    },
+    {
+      "antiga": "Teoria Geral da Administração",
+      "nova": "Fundamentos da Administração"
+    },
+    {
+      "antiga": "Matemática Financeira I",
+      "nova": "Matemática Financeira"
+    },
+    {
+      "antiga": "Mercado Financeiro e de Capitais",
+      "nova": "Mercado Financeiro e Operação em Bolsa de Valores"
+    },
+    {
+      "antiga": "Operação em Bolsa de Valores e Ambiente de Negócios",
+      "nova": "Ambiente de Negócios e Finanças Pessoais"
+    },
+    {
+      "antiga": "Técnicas de Pesquisa em Economia",
+      "nova": "Técnicas de Pesquisa em Economia"
+    },
+    {
+      "antiga": "Teoria Microeconômica II",
+      "nova": "Teoria Microeconômica II"
+    },
+    {
+      "antiga": "Teoria Microeconômica II",
+      "nova": "Teoria Microeconômica III"
+    },
+    {
+      "antiga": "Atividades Complementares",
+      "nova": "Atividades Complementares"
+    },
+    {
+      "antiga": "Sociologia para Economia",
+      "nova": "Sociologia para Ciências Sociais Aplicadas"
+    },
+    {
+      "antiga": "Cálculo I",
+      "nova": "Cálculo Diferencial e Integral I"
+    },
+    {
+      "antiga": "Economia Aplicada",
+      "nova": "Economia Aplicada I"
+    },
+    {
+      "antiga": "Economia do Setor Público (Eletiva)",
+      "nova": "Economia do Setor Público (Obrigatória)"
+    },
+    {
+      "antiga": "Finanças e Negócios",
+      "nova": "Economia Monetária"
+    },
+    {
+      "antiga": "Finanças e Negócios",
+      "nova": "Custos e Finanças Corporativas"
+    },
+    {
+      "antiga": "Mercado Financeiro e Operação em Bolsa de Valores",
+      "nova": "Mercado Financeiro e de Capitais"
+    },
+    {
+      "antiga": "Mercado Financeiro e Operação em Bolsa de Valores",
+      "nova": "Economia Monetária"
+    },
+    {
+      "antiga": "Teoria Macroeconômica I",
+      "nova": "Economia do Setor Público"
+    },
+    {
+      "antiga": "Teoria Macroeconômica I",
+      "nova": "Macroeconomia I"
+    },
+    {
+      "antiga": "Teoria Macroeconômica II",
+      "nova": "Macroeconomia II"
+    },
+    {
+      "antiga": "Cálculo Diferencial e Integral I",
+      "nova": "Cálculo I"
+    },
+    {
+      "antiga": "Crescimento e Desenvolvimento Sócio-Econômico",
+      "nova": "Crescimento e Desenvolvimento Socioeconômico"
+    },
+    {
+      "antiga": "Econometria I",
+      "nova": "Econometria I"
+    },
+    {
+      "antiga": "Econometria II",
+      "nova": "Econometria II"
+    },
+    {
+      "antiga": "Técnicas de Pesquisa em Economia",
+      "nova": "Técnicas de Pesquisa em Economia"
+    },
+    {
+      "antiga": "Elaboração e Análise de Projetos Econômicos",
+      "nova": "Elaboração e Análise de Projetos Econômicos"
+    },
+    {
+      "antiga": "Conjuntura e Instrumentos de Análise Econômica",
+      "nova": "Conjuntura e Instrumentos de Análise Econômica"
+    },
+    {
+      "antiga": "Atividades Complementares",
+      "nova": "Atividades Complementares"
+    },
+    {
+      "antiga": "Ambiente de Negócios e Finanças Pessoais (Eletiva)",
+      "nova": "Finanças Pessoais (Optativa)"
+    },
+    {
+      "antiga": "Economia e Desenvolvimento Regional (Eletiva)",
+      "nova": "Desenvolvimento Humano Regional (Optativa)"
+    },
+    {
+      "antiga": "Economia Industrial (Eletiva)",
+      "nova": "Economia Industrial (Optativa)"
+    },
+    {
+      "antiga": "Libras – Língua Brasileira de Sinais (Eletiva)",
+      "nova": "Libras – Língua Brasileira de Sinais (Optativa)"
+    },
+    {
+      "antiga": "Técnicas de Escrita Científica em Economia (Eletiva)",
+      "nova": "Técnicas de Escrita Científica em Economia (Optativa)"
+    },
+    {
+      "antiga": "Tópicos em Economia da Educação e do Trabalho (Eletiva)",
+      "nova": "Tópicos em Economia da Educação e do Trabalho (Optativa)"
+    },
+    {
+      "antiga": "Tópicos em Economia Quantitativa (Eletiva)",
+      "nova": "Tópicos em Economia Quantitativa (Optativa)"
+    },
+    {
+      "antiga": "Tópicos Especiais em Agronegócio (Eletiva)",
+      "nova": "Tópicos Especiais em Agronegócio (Optativa)"
+    },
+    {
+      "antiga": "Tópicos Especiais em Micro e Macro (Eletiva)",
+      "nova": "Tópicos Especiais em Micro e Macro (Optativa)"
+    },
+    {
+      "antiga": "Tópicos Especiais em Econometria I (Eletiva)",
+      "nova": "Tópicos Especiais em Econometria (Optativa)"
+    },
+    {
+      "antiga": "Matemática",
+      "nova": "Matemática para Economia"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACE_Administracao_Economia_Contabeis/Ciências_Econômicas_PPC_(2023).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

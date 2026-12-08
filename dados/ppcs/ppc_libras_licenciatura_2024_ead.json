@@ -1,0 +1,855 @@
+{
+  "curso": "Letras Libras Licenciatura",
+  "instituicao": "UFGD",
+  "unidade": "EaD",
+  "ppc": {
+    "versao": "2024",
+    "vigencia": "A partir de 2024.1",
+    "vigencia_ingresso_min": "2024-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Este PPC entrará em vigor no primeiro semestre letivo de 2024. Todos os estudantes que ingressaram em anos letivos anteriores deverão migrar para o PPC-2024, com exceção de dispensa de extensão."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3340,
+    "horas_relogio": 3208
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2376,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 0,
+    "atividades_complementares": 200,
+    "estagio_supervisionado": 400,
+    "tcc": 0,
+    "extensao": 364,
+    "total": 3340
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 0
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 0,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Educação a Distância",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da Educação de Surdos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução aos Estudos Linguísticos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Leitura e Produção de Texto",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 30,
+      "chp": 30,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras I: Iniciante",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 5,
+      "chp": 55,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos em Cultura e Diversidade Étnico-racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 60,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Aquisição da Língua de Sinais",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos Linguísticos I: Fonética e Fonologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras II: Iniciante",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 5,
+      "chp": 55,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [
+        "Libras I: Iniciante"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Língua Portuguesa como L2 para Surdos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 60,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Didática e Educação de Surdos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 48,
+      "chp": 24,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos Linguísticos II: Morfossintaxe",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 55,
+      "chp": 5,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos da Tradução I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 20,
+      "chp": 40,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras III: Pré-Intermediário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 5,
+      "chp": 55,
+      "ch_ext": 0,
+      "ch_total": 60,
+      "pre_requisitos": [
+        "Libras II: Iniciante"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Literatura Surda",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Escrita de sinais I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estudos Linguísticos III: Semântica e Pragmática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Libras na ambiência do espaço escolar",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras IV: Intermediário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Libras III: Pré-Intermediário"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia de Ensino da Libras como L1- I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Libras III: Pré-Intermediário",
+        "Didática e Educação de Surdos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Escrita de Sinais II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 12,
+      "chp": 60,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Escrita de Sinais I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Comunicação e Libras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras V: Intermediário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Libras IV: Intermediário"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia de Ensino da Libras como L1- II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metodologia de Ensino da Libras como L1- I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do Desenvolvimento e da aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Libras como L1",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 200,
+      "ch_ext": 0,
+      "ch_total": 200,
+      "pre_requisitos": [
+        "Libras III: Pré-Intermediário",
+        "Didática e Educação de Surdos",
+        "Metodologia de Ensino da Libras como L1- I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Arte e Libras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras VI: Avançado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia de Ensino da Libras como L2 -I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Libras III: Pré-Intermediário",
+        "Didática e Educação de Surdos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado em Libras como L2",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 200,
+      "ch_ext": 0,
+      "ch_total": 200,
+      "pre_requisitos": [
+        "Libras III: Pré-Intermediário",
+        "Didática e Educação de Surdos",
+        "Metodologia de Ensino da Libras como L2 -I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Direito linguístico da pessoa surda",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 66,
+      "ch_total": 66,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras VII: Avançado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia de Ensino da Libras como L2 -II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 24,
+      "chp": 48,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Metodologia de Ensino da Libras como L2 -I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades Complementares",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 200,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 200,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação de Surdos e Novas Tecnologias",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Extensão: Educação, sociedade e libras",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 100,
+      "ch_total": 100,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras VIII: Acadêmica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 8,
+      "chp": 64,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Libras: Política e Gestão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 60,
+      "chp": 12,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Aquisição da Língua de Sinais",
+      "nova": "Aquisição da Língua de Sinais"
+    },
+    {
+      "antiga": "Aquisição da Linguagem",
+      "nova": "Aquisição da Língua de Sinais"
+    },
+    {
+      "antiga": "Atividades Complementares",
+      "nova": "Atividades Complementares"
+    },
+    {
+      "antiga": "Didática e Educação de Surdos",
+      "nova": "Didática e Educação de Surdos"
+    },
+    {
+      "antiga": "Direitos Humanos, Cidadania e Diversidade",
+      "nova": "Educação em Direitos Humanos"
+    },
+    {
+      "antiga": "Educação a Distância",
+      "nova": "Educação a Distância"
+    },
+    {
+      "antiga": "Educação de Surdos e Novas Tecnologias",
+      "nova": "Educação de Surdos e Novas Tecnologias"
+    },
+    {
+      "antiga": "Educação Especial",
+      "nova": "Educação Especial"
+    },
+    {
+      "antiga": "Escrita de Sinais I",
+      "nova": "Escrita de Sinais I"
+    },
+    {
+      "antiga": "Escrita de Sinais II",
+      "nova": "Escrita de Sinais II"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Língua Brasileira de Sinais como L1",
+      "nova": "Estágio Supervisionado em Libras como L1"
+    },
+    {
+      "antiga": "Estágio Supervisionado em Língua Brasileira de Sinais como L2",
+      "nova": "Estágio Supervisionado em Libras como L2"
+    },
+    {
+      "antiga": "Estudos da Tradução",
+      "nova": "Estudos da Tradução I"
+    },
+    {
+      "antiga": "Estudos de Literatura Surda",
+      "nova": "Literatura Surda"
+    },
+    {
+      "antiga": "Estudos Linguísticos",
+      "nova": "Introdução aos Estudos Linguísticos"
+    },
+    {
+      "antiga": "Fonética e Fonologia",
+      "nova": "Estudos Linguísticos I: Fonética e Fonologia"
+    },
+    {
+      "antiga": "Fundamentos da Educação de Surdos",
+      "nova": "Fundamentos da Educação de Surdos"
+    },
+    {
+      "antiga": "Leitura e Produção de Textos",
+      "nova": "Leitura e Produção de Textos"
+    },
+    {
+      "antiga": "Libras: Política e Gestão",
+      "nova": "Libras: Política e Gestão"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais I",
+      "nova": "Libras I: Iniciante"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais II",
+      "nova": "Libras II: Iniciante"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais III",
+      "nova": "Libras III: Pré-Intermediário"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais IV",
+      "nova": "Libras IV: Intermediário"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais V",
+      "nova": "Libras V: Intermediário"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais VI",
+      "nova": "Libras VI: Avançado"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais VII",
+      "nova": "Libras VII: Avançado"
+    },
+    {
+      "antiga": "Língua Brasileira de Sinais VIII",
+      "nova": "Libras VIII: Acadêmica"
+    },
+    {
+      "antiga": "Língua Portuguesa como Segunda Língua para Surdos I",
+      "nova": "Língua Portuguesa como L2 para Surdos"
+    },
+    {
+      "antiga": "Língua Portuguesa como Segunda Língua para Surdos II",
+      "nova": "Língua Portuguesa como L2 para Surdos"
+    },
+    {
+      "antiga": "Língua Portuguesa como Segunda Língua para Surdos III",
+      "nova": "Língua Portuguesa como L2 para Surdos"
+    },
+    {
+      "antiga": "Metodologia de Ensino em Língua Brasileira de Sinais como L1",
+      "nova": "Metodologia de Ensino da Libras como L1- I"
+    },
+    {
+      "antiga": "Metodologia de Ensino em Língua Brasileiras de Sinais como L2",
+      "nova": "Metodologia de Ensino da Libras como L2 – I"
+    },
+    {
+      "antiga": "Morfologia",
+      "nova": "Estudos Linguísticos II: Morfossintaxe"
+    },
+    {
+      "antiga": "Psicologia do Desenvolvimento e da Aprendizagem",
+      "nova": "Psicologia do Desenvolvimento e da Aprendizagem"
+    },
+    {
+      "antiga": "Semântica e Pragmática",
+      "nova": "Estudos Linguísticos III: Semântica e Pragmática"
+    },
+    {
+      "antiga": "Sintaxe",
+      "nova": "Estudos Linguísticos: Morfossintaxe"
+    },
+    {
+      "antiga": "Sociedade, Meio Ambiente e Sustentabilidade",
+      "nova": "Sociedade, Meio Ambiente e Sustentabilidade"
+    },
+    {
+      "antiga": "Tópicos em Cultura, Diversidade Étnico-racial e Cidadania",
+      "nova": "Tópicos em Cultura e Diversidade Étnico-racial"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/EAD_Fisica_Biologia_EducFisica_LetrasLibras_RH/PPC LIBRAS - Licenciatura 2024 (EaD).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Licenciatura",
+  "modalidade": "EaD",
+  "unidade_carga_componentes": "horas_relogio"
+}

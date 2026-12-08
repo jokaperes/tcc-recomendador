@@ -1,0 +1,1218 @@
+{
+  "curso": "Psicologia - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FCH",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "A partir de 2023-1",
+    "vigencia_ingresso_min": "2023-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos estudantes ingressantes a partir de 2023-1. Ingressantes antes de 2023 continuam no PPC antigo (2021)."
+  },
+  "carga_horaria_total": {
+    "horas_aula": 5110,
+    "horas_relogio": 4258.3
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 3366,
+    "eixo_comum_universidade": 216,
+    "eletivas": 0,
+    "optativas": 144,
+    "atividades_complementares": 80,
+    "estagio_supervisionado": 792,
+    "tcc": 0,
+    "extensao": 512,
+    "total": 5110
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 10,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 144
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 216
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 0,
+      "tcc2_semestre_ideal": 0,
+      "tcc2_requer_aprovacao_tcc1": false
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Educação Especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Educação em Direitos Humanos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à pesquisa científica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de textos científicos I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do desenvolvimento I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia: ciência e profissão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 54,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemas psicológicos e história da psicologia I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Tópicos de Cultura e Diversidade Étnico Racial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos qualitativos em psicologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Neuroanatomia e neurofisiologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processos psicológicos básicos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do desenvolvimento II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Sistemas psicológicos e história da psicologia II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Métodos quantitativos em psicologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia da aprendizagem",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia da saúde I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia social I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicopatologia da infância e da adolescência",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia da personalidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia da saúde II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia e educação especial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia social II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicopatologia da vida adulta",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Análise institucional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado do Núcleo Comum I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EST",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da análise do comportamento",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da psicanálise",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos da psicologia fenomenológico-existencial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Grupo e intervenção psicossocial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia e políticas públicas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado do Núcleo Comum II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EST",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Estágio Supervisionado do Núcleo Comum I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processos de avaliação psicológica I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia escolar I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia experimental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia social comunitária",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria da técnica psicanalítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Terapia analítico-comportamental",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Terapia familiar sistêmica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Orientação profissional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processos avaliativos em psicologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Processos de avaliação psicológica II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia do trabalho",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia escolar II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicoterapia cognitiva",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado de Avaliação Psicológica em Diferentes Contextos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EST",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Processos avaliativos em psicologia"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Intervenções em psicologia fenomenológico-existencial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicofarmacologia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicoterapia infantil",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Saúde mental e do trabalho",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 54,
+      "chp": 18,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ética profissional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado Ênfase 1",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EST",
+      "semestre_ideal": 9,
+      "cht": 144,
+      "chp": 144,
+      "ch_ext": 0,
+      "ch_total": 288,
+      "pre_requisitos": [
+        "Estágio Supervisionado do Núcleo Comum I",
+        "Estágio Supervisionado do Núcleo Comum II",
+        "Estágio Supervisionado de Avaliação Psicológica em Diferentes Contextos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EXT",
+      "semestre_ideal": 10,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 512,
+      "ch_total": 512,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Supervisionado Ênfase 2",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EST",
+      "semestre_ideal": 10,
+      "cht": 144,
+      "chp": 144,
+      "ch_ext": 0,
+      "ch_total": 288,
+      "pre_requisitos": [
+        "Estágio Supervisionado Ênfase 1"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "Libras",
+      "ch_total": 36
+    },
+    {
+      "nome": "Análise comportamental aplicada",
+      "ch_total": 36
+    },
+    {
+      "nome": "Análise do comportamento e cultura",
+      "ch_total": 36
+    },
+    {
+      "nome": "Ciclo de vida familiar",
+      "ch_total": 36
+    },
+    {
+      "nome": "Família e sociedade",
+      "ch_total": 36
+    },
+    {
+      "nome": "Pré-natal psicológico e acompanhamento puerperal",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicanálise e cultura",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicanálise pós-freudiana",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia da adolescência",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia da infância",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia do esporte",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e arte",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e envelhecimento",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e morte",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e nutrição",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e políticas de assistência social",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e saúde indígena",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia e violência",
+      "ch_total": 36
+    },
+    {
+      "nome": "Psicologia jurídica",
+      "ch_total": 36
+    },
+    {
+      "nome": "Teorias de grupo",
+      "ch_total": 36
+    },
+    {
+      "nome": "Reforma psiquiátrica e luta antimanicomial",
+      "ch_total": 36
+    },
+    {
+      "nome": "Relações de gênero",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em análise do comportamento",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em avaliação psicológica I",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em avaliação psicológica II",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em educação especial e inclusão",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em pesquisa em psicologia",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em processos de inclusão e exclusão",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia clínica I",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia clínica II",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia da saúde",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia do trabalho I",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia do trabalho II",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia escolar e educacional",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia, história e epistemologia",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos em psicologia social",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos contemporâneos em Psicologia",
+      "ch_total": 36
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Análise comportamental aplicada",
+      "nova": "Análise do comportamento"
+    },
+    {
+      "antiga": "Análise experimental do comportamento",
+      "nova": "Modelos de experimentação animal"
+    },
+    {
+      "antiga": "Análise institucional",
+      "nova": "Análise institucional"
+    },
+    {
+      "antiga": "Atuação em psicologia da saúde",
+      "nova": "Psicologia da saúde II"
+    },
+    {
+      "antiga": "Atuação em psicologia escolar",
+      "nova": "Psicologia escolar II"
+    },
+    {
+      "antiga": "Epistemologia e psicologia",
+      "nova": "Epistemologia e ciências humanas"
+    },
+    {
+      "antiga": "Ética profissional",
+      "nova": "Ética profissional"
+    },
+    {
+      "antiga": "Fundamentos do behaviorismo",
+      "nova": "Sistemas psicológicos e história da psicologia II"
+    },
+    {
+      "antiga": "Fundamentos psicodinâmicos da personalidade",
+      "nova": "Fundamentos da psicanálise"
+    },
+    {
+      "antiga": "História da psicologia",
+      "nova": "Sistemas psicológicos e história da psicologia I"
+    },
+    {
+      "antiga": "Métodos qualitativos em psicologia",
+      "nova": "Métodos qualitativos em psicologia"
+    },
+    {
+      "antiga": "Métodos quantitativos em psicologia",
+      "nova": "Métodos quantitativos em psicologia"
+    },
+    {
+      "antiga": "Neuroanatomia e neurofisiologia",
+      "nova": "Neuroanatomia e neurofisiologia"
+    },
+    {
+      "antiga": "Orientação profissional",
+      "nova": "Orientação profissional"
+    },
+    {
+      "antiga": "Políticas públicas em educação",
+      "nova": "Obrigatória Licenciatura/ Eletiva bacharelado"
+    },
+    {
+      "antiga": "Processos de avaliação psicológica",
+      "nova": "Processos de avaliação psicológica I"
+    },
+    {
+      "antiga": "Processos grupais",
+      "nova": "Grupo e intervenção psicossocial"
+    },
+    {
+      "antiga": "Psicodiagnóstico",
+      "nova": "Psicodiagnóstico I"
+    },
+    {
+      "antiga": "Psicofarmacologia",
+      "nova": "Psicofarmacologia"
+    },
+    {
+      "antiga": "Psicologia aplicada a pessoas com deficiência",
+      "nova": "Psicologia aplicada à educação especial"
+    },
+    {
+      "antiga": "Psicologia cognitivo comportamental",
+      "nova": "Processos psicológicos básicos"
+    },
+    {
+      "antiga": "Psicologia da aprendizagem",
+      "nova": "Psicologia da aprendizagem"
+    },
+    {
+      "antiga": "Psicologia da personalidade",
+      "nova": "Psicologia da personalidade"
+    },
+    {
+      "antiga": "Psicologia da saúde",
+      "nova": "Psicologia da saúde I"
+    },
+    {
+      "antiga": "Psicologia do desenvolvimento I",
+      "nova": "Psicologia do desenvolvimento I"
+    },
+    {
+      "antiga": "Psicologia do desenvolvimento II",
+      "nova": "Psicologia do desenvolvimento II"
+    },
+    {
+      "antiga": "Psicologia do trabalho e Gestão",
+      "nova": "Psicologia do trabalho e gestão"
+    },
+    {
+      "antiga": "Psicologia e comunidade",
+      "nova": "Psicologia social comunitária"
+    },
+    {
+      "antiga": "Psicologia escolar",
+      "nova": "Psicologia escolar I"
+    },
+    {
+      "antiga": "Psicologia social",
+      "nova": "Psicologia social I"
+    },
+    {
+      "antiga": "Psicologia social histórico-crítica",
+      "nova": "Psicologia social II"
+    },
+    {
+      "antiga": "Psicologia: ciência e profissão",
+      "nova": "Psicologia: ciência e profissão"
+    },
+    {
+      "antiga": "Psicopatologia I",
+      "nova": "Psicopatologia da infância e da adolescência"
+    },
+    {
+      "antiga": "Psicopatologia II",
+      "nova": "Psicopatologia da vida adulta"
+    },
+    {
+      "antiga": "Psicoterapia de orientação Psicanalítica",
+      "nova": "Teoria da técnica psicanalítica"
+    },
+    {
+      "antiga": "Psicoterapia fenomenológica existencial",
+      "nova": "Psicoterapia fenomenológica existencial e humanista"
+    },
+    {
+      "antiga": "Psicoterapia Infantil",
+      "nova": "Psicoterapia infantil"
+    },
+    {
+      "antiga": "Saúde mental e do trabalho",
+      "nova": "Saúde mental e do trabalho"
+    },
+    {
+      "antiga": "Terapia comportamental",
+      "nova": "Terapia comportamental"
+    },
+    {
+      "antiga": "Introdução à metodologia científica",
+      "nova": "Introdução à pesquisa científica"
+    },
+    {
+      "antiga": "Psicoterapia de casal + Tópicos especiais em psicologia da saúde",
+      "nova": "Terapia familiar sistêmica"
+    },
+    {
+      "antiga": "Análise do comportamento",
+      "nova": "Fundamentos da análise do comportamento"
+    },
+    {
+      "antiga": "Modelo de experimentação animal",
+      "nova": "Psicologia experimental"
+    },
+    {
+      "antiga": "Psicodiagnóstico I",
+      "nova": "Processos avaliativos em psicologia"
+    },
+    {
+      "antiga": "Psicologia aplicada à educação especial",
+      "nova": "Psicologia e educação especial"
+    },
+    {
+      "antiga": "Psicologia do trabalho e gestão",
+      "nova": "Psicologia do trabalho"
+    },
+    {
+      "antiga": "Psicologia humanista, fenomenológica e da gestalt",
+      "nova": "Fundamentos da psicologia Fenomenológico-existencial"
+    },
+    {
+      "antiga": "Psicoterapia fenomenológica existencial e humanista",
+      "nova": "Intervenções em psicologia Fenomenológico-existencial."
+    },
+    {
+      "antiga": "Terapia comportamental",
+      "nova": "Terapia analítico-comportamental"
+    },
+    {
+      "antiga": "Estágio em Psicodiagnóstico",
+      "nova": "Estágio Supervisionado de Avaliação Psicológica em Diferentes Contextos"
+    },
+    {
+      "antiga": "Atividades Complementares I",
+      "nova": "Atividades Complementares"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FCH_CienciasSociais_Geografia_Historia_Psicologia/Psicologia_PPC_(2024).pdf",
+    "extraido_em": "2026-08-20"
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

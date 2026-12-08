@@ -1,0 +1,1132 @@
+{
+  "curso": "Sistemas de Informação - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FACET",
+  "ppc": {
+    "versao": "2023",
+    "vigencia": "Todos os estudantes a partir do período letivo de 2023-1",
+    "vigencia_ingresso_min": null,
+    "vigencia_ingresso_max": null,
+    "regra_versao": "O novo PPC se aplica a todos os estudantes, a partir do período letivo de 2023-1, com regras de transição para ingressantes anteriores.",
+    "aplica_a_todos_os_ingressos": true,
+    "transicao": {
+      "ingresso_max": "2022-2",
+      "dispensados": [
+        "Atividades de Extensão",
+        "Seminários sobre temas sociais contemporâneos"
+      ],
+      "carga_livre": 432,
+      "optativa_excedente_conta": true,
+      "fonte": "PPC 2023 p. 25; Res. CEPEC 560/2023, art. 4º, §§ 1º e 2º",
+      "observacao": "Dispensa de 360 h/a de extensão e 72 h/a de Seminários, mantida a carga total de 3.600 h/a. O PPC não define o tipo de componente das 432 h/a; o site aceita eletivas, eixo comum e optativas acima de 288 h/a (decisão de Joaquim, 08/11/2026)."
+    }
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3600,
+    "horas_relogio": 3000
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2520,
+    "eixo_comum_universidade": 0,
+    "eletivas": 0,
+    "optativas": 288,
+    "atividades_complementares": 72,
+    "estagio_supervisionado": 216,
+    "tcc": 144,
+    "extensao": 360,
+    "total": 3600
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 8,
+      "maximo": 12
+    },
+    "optativas": {
+      "ch_exigida": 288
+    },
+    "eletivas": {
+      "ch_exigida": 0
+    },
+    "eixo_universidade": {
+      "ch_exigida": 0
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Algoritmos e Estruturas de Dados I",
+      "codigo": "7008708",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Fundamentos de Teoria da Computação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução ao Cálculo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Administração",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Laboratório de Programação I",
+      "codigo": "7008716",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados II",
+      "codigo": "07008709",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Cálculo Diferencial e Integral I",
+      "codigo": "06110004735",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Eletrônica Digital",
+      "codigo": "07008714",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Laboratório de Programação II",
+      "codigo": "07008717",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Laboratório de Programação I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Optativa I",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Algoritmos e Estruturas de Dados III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Algoritmos e Estruturas de Dados II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Arquitetura e Organização de Computadores",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Eletrônica Digital"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Fundamentos de Sistemas de Informação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Linguagem de Programação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Álgebra Linear e Geometria Analítica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Banco de Dados I",
+      "codigo": "6110004417",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Linguagem de Programação II",
+      "codigo": "6110004425",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Linguagem de Programação I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Metodologia Científica para Computação",
+      "codigo": "07010250",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Probabilidade e Estatística",
+      "codigo": "06110004760",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Sistemas Operacionais",
+      "codigo": "6110004395",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Banco de Dados II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Banco de Dados I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Engenharia de Software I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução a Redes de Computadores",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Linguagem de Programação III",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Linguagem de Programação II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Seminários sobre temas sociais contemporâneos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Atividades de Extensão",
+      "codigo": "7010614",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 360,
+      "ch_total": 360,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Engenharia de Software II",
+      "codigo": "06110004360",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Engenharia de Software I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Inteligência Artificial",
+      "codigo": "06110004646",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Projetos de Sistemas Computacionais I",
+      "codigo": "07010251",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Sistemas Distribuídos",
+      "codigo": "06110004409",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Sistemas de Apoio à Decisão",
+      "codigo": "06110004433",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Atividades Complementares (AC)",
+      "codigo": "6110004778",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Computação Gráfica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Álgebra Linear e Geometria Analítica"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Contabilidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gerência de Projetos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa II",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Projetos de Sistemas Computacionais II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Projetos de Sistemas Computacionais I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso I (TCC I)",
+      "codigo": "6110004484",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 7,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Empreendedorismo",
+      "codigo": "04000549",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2, conferida com registros anteriores a 2026/2 dos históricos SIGECAD de EC."
+    },
+    {
+      "nome": "Estágio Supervisionado",
+      "codigo": "6110006916",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 216,
+      "ch_ext": 0,
+      "ch_total": 216,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "semestre_minimo": 8,
+      "pagina_semestre_minimo": 30,
+      "regra_semestre": "Sua realização ocorre no 8º semestre.",
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Gerência de Redes de Computadores",
+      "codigo": "06110004476",
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Optativa III",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Optativa IV",
+      "codigo": null,
+      "tipo": "OPT",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": true,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso II (TCC II)",
+      "codigo": "6110004492",
+      "tipo": "OBR",
+      "natureza": "AAE",
+      "semestre_ideal": 8,
+      "cht": 0,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Trabalho de Conclusão de Curso I (TCC I)"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false,
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    }
+  ],
+  "optativas": [
+    {
+      "nome": "LIBRAS - Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Computação e Sociedade",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teoria dos grafos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Verificação, Validação e Testes de Software",
+      "ch_total": 72
+    },
+    {
+      "nome": "Engenharia de Requisitos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Informática na Educação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Qualidade de Software",
+      "ch_total": 72
+    },
+    {
+      "nome": "Governança de TI",
+      "ch_total": 72
+    },
+    {
+      "nome": "Seminários",
+      "ch_total": 72
+    },
+    {
+      "nome": "Visão Computacional",
+      "ch_total": 72
+    },
+    {
+      "nome": "Ciência de Dados",
+      "ch_total": 72
+    },
+    {
+      "nome": "Pesquisa Operacional para Computação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Desenvolvimento de Aplicações Móveis",
+      "ch_total": 72
+    },
+    {
+      "nome": "Interação Humano-Computador",
+      "ch_total": 72
+    },
+    {
+      "nome": "Linguagens formais e autômatos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Projeto de Banco de Dados",
+      "ch_total": 72,
+      "codigo": "07010258",
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Metodologia e Programação",
+      "ch_total": 72,
+      "codigo": "07010259",
+      "fonte_codigo": "LOD oficial de Sistemas de Informação 2026/2 (código ao lado do nome), conferida por nome."
+    },
+    {
+      "nome": "Direito na Informática",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Avançados em Computação I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Avançados em Computação II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Avançados em Computação III",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Programação Paralela e Distribuída",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Engenharia de Software",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Programação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Programação de Redes de Computadores",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos avançados em Redes de Computadores",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Redes Neurais Artificiais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Robótica",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Metodologias e Técnicas da Computação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Sistemas de Informação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Sistemas Embarcados",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos avançados em Sistemas Operacionais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Sistemas de Computação",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos em Teoria da Computação",
+      "ch_total": 72
+    }
+  ],
+  "eletivas": [],
+  "equivalencias": [
+    {
+      "antiga": "Reuni UFGD 1",
+      "ch_antiga": 72,
+      "nova": "Seminários sobre temas sociais contemporâneos",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Álgebra Linear e Geometria Analítica (Reuni FACET)",
+      "ch_antiga": 72,
+      "nova": "Álgebra Linear e Geometria Analítica",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Introdução à Computação Gráfica + Laboratório de Computação Gráfica",
+      "ch_antiga": 72,
+      "nova": "Computação Gráfica",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Cálculo Diferencial e Integral (Reuni FACET)",
+      "ch_antiga": 72,
+      "nova": "Cálculo Diferencial e Integral I",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Cálculo Diferencial e Integral",
+      "ch_antiga": 72,
+      "nova": "Cálculo Diferencial e Integral I",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Algoritmos",
+      "ch_antiga": 72,
+      "nova": "Algoritmos e Estruturas de Dados I",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Banco de Dados I + Laboratório de Banco de Dados I",
+      "ch_antiga": 72,
+      "nova": "Banco de Dados I",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Banco de Dados II + Laboratório de Banco de Dados II",
+      "ch_antiga": 72,
+      "nova": "Banco de Dados II",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 23,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Estrutura de Dados I",
+      "ch_antiga": 72,
+      "nova": "Algoritmos e Estruturas de Dados II",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Estruturas de Dados II",
+      "ch_antiga": 72,
+      "nova": "Algoritmos e Estruturas de Dados III",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Matemática Discreta",
+      "ch_antiga": 72,
+      "nova": "Fundamentos de Teoria da Computação",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Introdução ao Cálculo (Reuni FACET)",
+      "ch_antiga": 72,
+      "nova": "Introdução ao Cálculo",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Probabilidade e Estatística (Reuni FACET)",
+      "ch_antiga": 72,
+      "nova": "Probabilidade e Estatística",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Redes de Computadores",
+      "ch_antiga": 72,
+      "nova": "Introdução a Redes de Computadores",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Sistema de Apoio à Decisão",
+      "ch_antiga": 72,
+      "nova": "Sistemas de Apoio à Decisão",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014 e 2015",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Sistemas Digitais",
+      "ch_antiga": 72,
+      "nova": "Eletrônica Digital",
+      "ch_nova": 72,
+      "matriz_antiga": "2010-2014",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Eletrônica Digital + Laboratório de Eletrônica Digital",
+      "ch_antiga": 72,
+      "nova": "Eletrônica Digital",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 24,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Sistemas Operacionais I",
+      "ch_antiga": 72,
+      "nova": "Sistemas Operacionais",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 25,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Metodologia Científica em Ciência da Computação",
+      "ch_antiga": 72,
+      "nova": "Metodologia Científica para Computação",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 25,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Desenvolvimento de Projeto de Sistemas Computacionais I",
+      "ch_antiga": 72,
+      "nova": "Projetos de Sistemas Computacionais I",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 25,
+      "direcao": "antiga_para_nova"
+    },
+    {
+      "antiga": "Desenvolvimento de Projeto de Sistemas Computacionais II",
+      "ch_antiga": 72,
+      "nova": "Projetos de Sistemas Computacionais II",
+      "ch_nova": 72,
+      "matriz_antiga": "2015",
+      "documentada": true,
+      "pagina_fonte": 25,
+      "direcao": "antiga_para_nova"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACET_EngComputacao_Fisica_Matematica_Quimica_SI/ppc_sistemas_de_informacao_2023.pdf",
+    "extraido_em": "2026-08-20",
+    "equivalencias_fonte": "Tabela 5 do PPC 2023 (p. 23-25), conferida com a tabela da Res. CEPEC 560/2023 (p. 6) em 08/11/2026. Linhas com o mesmo nome nas duas matrizes, sem equivalente em 2023 (**) e da coluna anterior a 2010 ficaram de fora."
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

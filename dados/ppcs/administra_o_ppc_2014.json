@@ -1,0 +1,1016 @@
+{
+  "curso": "Administração - Bacharelado",
+  "instituicao": "UFGD",
+  "unidade": "FACE",
+  "ppc": {
+    "versao": "2014",
+    "vigencia": "A partir do primeiro semestre de 2015",
+    "vigencia_ingresso_min": "2015-1",
+    "vigencia_ingresso_max": null,
+    "regra_versao": "Aplica-se aos ingressantes a partir de 2015-1 e transição a partir de 2014/2015"
+  },
+  "carga_horaria_total": {
+    "horas_aula": 3672,
+    "horas_relogio": 3060
+  },
+  "resumo_carga_horaria": {
+    "disciplinas_obrigatorias_fixas": 2772,
+    "eixo_comum_universidade": 144,
+    "eletivas": 360,
+    "optativas": 0,
+    "atividades_complementares": 180,
+    "estagio_supervisionado": 216,
+    "tcc": 288,
+    "extensao": 0,
+    "total": 3672
+  },
+  "regras": {
+    "integralizacao_semestres": {
+      "minimo": 7,
+      "maximo": 14
+    },
+    "optativas": {
+      "ch_exigida": 0
+    },
+    "eletivas": {
+      "ch_exigida": 360
+    },
+    "eixo_universidade": {
+      "ch_exigida": 144
+    },
+    "tcc": {
+      "tcc1_semestre_ideal": 7,
+      "tcc2_semestre_ideal": 8,
+      "tcc2_requer_aprovacao_tcc1": true
+    }
+  },
+  "disciplinas_obrigatorias": [
+    {
+      "nome": "Eixo temático de formação comum à Universidade 1",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Fundamentos da Administração",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Filosofia e Ética",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Matemática",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Princípios de Economia",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 1,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Ciências Sociais Aplicadas à Administração",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eixo temático de formação comum à Universidade 2",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": true
+    },
+    {
+      "nome": "Estatística",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Introdução à Contabilidade",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Teoria das Organizações",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 2,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos da Administração"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Análise de Desempenho em Custos e Finanças",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Comportamento Organizacional",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Empreendedorismo e Inovação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão da Cadeia de Suprimentos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Matemática Financeira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Psicologia Organizacional e do Trabalho",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 3,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração Financeira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Matemática Financeira"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração da Produção I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Gestão da Cadeia de Suprimentos"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão Estratégica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Fundamentos da Administração"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão de Pessoas I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Comportamento Organizacional"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Marketing I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 4,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração da Produção II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Administração da Produção I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direito Empresarial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão de Pessoas II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Gestão de Pessoas I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Marketing II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Marketing I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Orçamento Empresarial e Análise de Investimentos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 5,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [
+        "Administração Financeira"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração de Sistemas de Informação",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Direito do Trabalho e Previdenciário",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Elaboração e Análise de Projetos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 36,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva 1",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Metodologia de Pesquisa nas Ciências Sociais Aplicadas",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Pesquisa Mercadológica",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 6,
+      "cht": 36,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [
+        "Marketing I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração de Varejo",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Economia Brasileira",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva 2",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva 3",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Estágio Curricular Supervisionado",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "EST",
+      "semestre_ideal": 7,
+      "cht": 36,
+      "chp": 180,
+      "ch_ext": 0,
+      "ch_total": 216,
+      "pre_requisitos": [
+        "Administração da Produção II"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Gestão Por Processos",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 7,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Graduação I",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "TCC",
+      "semestre_ideal": 7,
+      "cht": 144,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [
+        "Metodologia de Pesquisa nas Ciências Sociais Aplicadas"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Administração Pública",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Agronegócio",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva 4",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Eletiva 5",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 72,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 72,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": true,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Jogos de Empresas e Simulação Empresarial",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 72,
+      "ch_ext": 0,
+      "ch_total": 108,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Trabalho de Graduação II",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "TCC",
+      "semestre_ideal": 8,
+      "cht": 144,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 144,
+      "pre_requisitos": [
+        "Trabalho de Graduação I"
+      ],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    },
+    {
+      "nome": "Técnicas de Análise de Dados",
+      "codigo": null,
+      "tipo": "OBR",
+      "natureza": "DIS",
+      "semestre_ideal": 8,
+      "cht": 36,
+      "chp": 0,
+      "ch_ext": 0,
+      "ch_total": 36,
+      "pre_requisitos": [],
+      "slot_optativa": false,
+      "slot_eletiva": false,
+      "slot_eixo_universidade": false
+    }
+  ],
+  "optativas": [],
+  "eletivas": [
+    {
+      "nome": "Administração de Materiais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Administração de Organizações do Terceiro Setor",
+      "ch_total": 72
+    },
+    {
+      "nome": "Economia e Cenários Econômicos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Estrutura das Demonstrações Contábeis",
+      "ch_total": 72
+    },
+    {
+      "nome": "Teoria Geral da Administração",
+      "ch_total": 72
+    },
+    {
+      "nome": "Comportamento do Consumidor",
+      "ch_total": 72
+    },
+    {
+      "nome": "Estratégia Avançada",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão Ambiental",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão da Qualidade e Produtividade",
+      "ch_total": 36
+    },
+    {
+      "nome": "Gestão de Projetos",
+      "ch_total": 72
+    },
+    {
+      "nome": "Gestão do Conhecimento",
+      "ch_total": 36
+    },
+    {
+      "nome": "Libras – Língua Brasileira de Sinais",
+      "ch_total": 72
+    },
+    {
+      "nome": "Marketing de Relacionamento",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Administração I",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Administração II",
+      "ch_total": 72
+    },
+    {
+      "nome": "Tópicos Especiais em Administração III",
+      "ch_total": 36
+    },
+    {
+      "nome": "Tópicos Especiais em Administração IV",
+      "ch_total": 36
+    }
+  ],
+  "equivalencias": [
+    {
+      "antiga": "Administração de Sistemas de Informação",
+      "nova": "Administração de Sistemas de Informação"
+    },
+    {
+      "antiga": "Agronegócio",
+      "nova": "Agronegócio"
+    },
+    {
+      "antiga": "Administração de Custos",
+      "nova": "Análise de Desempenho em Custos e Finanças"
+    },
+    {
+      "antiga": "Comportamento Organizacional",
+      "nova": "Comportamento Organizacional"
+    },
+    {
+      "antiga": "Elaboração e Análise de Projetos",
+      "nova": "Elaboração e Análise de Projetos"
+    },
+    {
+      "antiga": "Comportamento Empreendedor",
+      "nova": "Empreendedorismo e Inovação"
+    },
+    {
+      "antiga": "Estatística I",
+      "nova": "Estatística"
+    },
+    {
+      "antiga": "Logística e Cadeia de Suprimentos",
+      "nova": "Gestão da Cadeia de Suprimentos"
+    },
+    {
+      "antiga": "Gestão da Qualidade e Produtividade",
+      "nova": "Gestão da Qualidade e Produtividade"
+    },
+    {
+      "antiga": "Administração de Recursos Humanos I",
+      "nova": "Gestão de Pessoas I"
+    },
+    {
+      "antiga": "Administração de Recursos Humanos II",
+      "nova": "Gestão de Pessoas II"
+    },
+    {
+      "antiga": "Gestão do conhecimento",
+      "nova": "Gestão do Conhecimento"
+    },
+    {
+      "antiga": "Ética Profissional para Administradores",
+      "nova": "Introdução à Filosofia e Ética"
+    },
+    {
+      "antiga": "Jogos de Empresas e Simulação",
+      "nova": "Jogos de Empresas e Simulação"
+    },
+    {
+      "antiga": "Matemática Financeira I",
+      "nova": "Matemática Financeira"
+    },
+    {
+      "antiga": "Pesquisa Mercadológica",
+      "nova": "Pesquisa Mercadológica"
+    },
+    {
+      "antiga": "Economia, Mercados e Negócios",
+      "nova": "Princípios de Economia"
+    },
+    {
+      "antiga": "Trabalho de Graduação I",
+      "nova": "Trabalho de Graduação I"
+    },
+    {
+      "antiga": "Trabalho de Graduação II",
+      "nova": "Trabalho de Graduação II"
+    },
+    {
+      "antiga": "Teoria Geral da Administração",
+      "nova": "Teoria Geral da Administração"
+    },
+    {
+      "antiga": "Economia e Cenários Econômicos",
+      "nova": "Economia e Cenários Econômicos"
+    },
+    {
+      "antiga": "Estruturas das Demonstrações Contábeis",
+      "nova": "Estrutura das Demonstrações Contábeis"
+    },
+    {
+      "antiga": "Administração de Materiais",
+      "nova": "Administração de Materiais"
+    },
+    {
+      "antiga": "Estratégia Avançada",
+      "nova": "Estratégia Avançada"
+    }
+  ],
+  "_meta": {
+    "arquivo_origem": "/Users/peres/Downloads/Faculdade/tcc/dados/PPCS/FACE_Administracao_Economia_Contabeis/Administração_PPC_(2014).pdf",
+    "extraido_em": "2026-08-20",
+    "divergencias_fonte": [
+      {
+        "tipo": "carga_divergente_entre_secoes",
+        "evidencia": "Trabalho de Graduação I: 144 h na matriz (p. 30, 32, 33); 72 h na ementa (p. 64) e na seção 7 (p. 91).",
+        "componente": "Trabalho de Graduação I",
+        "campo": "ch_total",
+        "matriz": {
+          "pagina": 30,
+          "valor": 144
+        },
+        "tabela_carga": {
+          "pagina": 32,
+          "valor": 144
+        },
+        "equivalencia": {
+          "pagina": 33,
+          "valor": 144
+        },
+        "ementa": {
+          "pagina": 64,
+          "valor": 72
+        },
+        "secao_7": {
+          "pagina": 91,
+          "valor": 72
+        },
+        "tratamento": "Preservado o valor da matriz curricular; a divergência fica registrada sem ajuste."
+      },
+      {
+        "tipo": "carga_divergente_entre_secoes",
+        "evidencia": "Trabalho de Graduação II: 144 h na matriz (p. 30, 32, 33); 72 h na ementa (p. 68) e na seção 7 (p. 91).",
+        "componente": "Trabalho de Graduação II",
+        "campo": "ch_total",
+        "matriz": {
+          "pagina": 30,
+          "valor": 144
+        },
+        "tabela_carga": {
+          "pagina": 32,
+          "valor": 144
+        },
+        "equivalencia": {
+          "pagina": 33,
+          "valor": 144
+        },
+        "ementa": {
+          "pagina": 68,
+          "valor": 72
+        },
+        "secao_7": {
+          "pagina": 91,
+          "valor": "72 cada, 144 no total"
+        },
+        "tratamento": "Preservado o valor da matriz curricular; a divergência fica registrada sem ajuste."
+      },
+      {
+        "tipo": "carga_divergente_entre_secoes",
+        "evidencia": "Estágio Curricular Supervisionado: 36/180 na matriz (p. 30) e 216 h/a na tabela de carga (p. 32); 36/200 h na ementa (p. 64).",
+        "componente": "Estágio Curricular Supervisionado",
+        "campo": "ch_total",
+        "matriz": {
+          "pagina": 30,
+          "valor": "36/180"
+        },
+        "tabela_carga": {
+          "pagina": 32,
+          "valor": 216
+        },
+        "ementa": {
+          "pagina": 64,
+          "valor": "36/200 h"
+        },
+        "tratamento": "Preservado o valor da matriz curricular; a divergência fica registrada sem ajuste."
+      }
+    ]
+  },
+  "grau": "Bacharelado",
+  "modalidade": "Presencial",
+  "unidade_carga_componentes": "horas_aula"
+}

@@ -1,0 +1,348 @@
+{
+ "curso": "Química Bacharelado",
+ "periodo": "2026-2",
+ "ofertas": [
+  {
+   "nome": "QUÍMICA GERAL EXPERIMENTAL I",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110005235",
+   "turma": "",
+   "ch": 36,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "QUIMICA GERAL EXPERIMENTAL II",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110007386",
+   "turma": "",
+   "ch": 36,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Fisica III",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110004921",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "15:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Fisica III",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110004921",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "13:20",
+     "fim": "15:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "FÍSICO-QUÍMICA I",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110006991",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "QUÍMICA INORGÂNICA II",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110007092",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "REATIVIDADE DE COMPOSTOS ORGÂNICOS",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "07008843",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "REATIVIDADE DE COMPOSTOS ORGÂNICOS",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "07008843",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "QUÍMICA ANALÍTICA QUALITATIVA",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "7008839",
+   "turma": "",
+   "ch": 54,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "09:15",
+     "fim": "11:45"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "QUÍMICA ANALÍTICA QUALITATIVA EXPERIMENTAL",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "7008840",
+   "turma": "",
+   "ch": 54,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "09:15",
+     "fim": "11:45"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "BIOQUÍMICA GERAL",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06100004090",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "10:05",
+     "fim": "11:45"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "BIOQUÍMICA GERAL",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06100004090",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "10:05",
+     "fim": "11:45"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "PRINCIPIOS DE PROCESSOS QUÍMICOS",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110006800",
+   "turma": "",
+   "ch": 54,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "08:10",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "FÍSICO-QUÍMICA III",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110007017",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "QUÍMICA ANALÍTICA INSTRUMENTL EXPERIMENTAL",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "7008857",
+   "turma": "",
+   "ch": 54,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "10:05"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "PROCESSO DA INDÚSTRIA QUÍMICA INORGÂNICA",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110007173",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "PROCESSO DA INDÚSTRIA QUÍMICA ORGÂNICA",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "06110007181",
+   "turma": "",
+   "ch": 72,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  },
+  {
+   "nome": "Optativa Química Inorgânica Experimental II",
+   "curso": "Química Bacharelado",
+   "fonte": "",
+   "codigo": "07010338",
+   "turma": "",
+   "ch": 0,
+   "ppc": "",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "13:20",
+     "fim": "16:10"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null,
+   "equivale_a": []
+  }
+ ]
+}

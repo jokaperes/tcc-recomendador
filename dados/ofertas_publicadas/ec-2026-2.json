@@ -1,0 +1,702 @@
+{
+ "curso": "Engenharia de Computação",
+ "periodo": "2026-2",
+ "ofertas": [
+  {
+   "nome": "Cálculo Diferencial e Integral",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 0,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Algoritmos e Estruturas de Dados I",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Cálculo Diferencial e Integral II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "07:20",
+     "fim": "09:00"
+    },
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "09:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Laboratório de Programação II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P1",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Laboratório de Programação II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P2",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Laboratório de Programação II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P3",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Algoritmos e Estruturas de Dados II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T1",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 0,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Algoritmos e Estruturas de Dados II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T2",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "09:15",
+     "fim": "10:55"
+    },
+    {
+     "dia": 1,
+     "inicio": "09:15",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Digitais",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T1-P1",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Digitais",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T2-P2",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Digitais",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T3-P3",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Digitais",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T4-P4",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Probabilidade e Estatística",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Algoritmos e Estruturas de Dados III",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Fundamentos de Álgebra Linear",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "13:20",
+     "fim": "15:00"
+    },
+    {
+     "dia": 0,
+     "inicio": "13:20",
+     "fim": "15:00"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Física II",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "15:15",
+     "fim": "16:55"
+    },
+    {
+     "dia": 1,
+     "inicio": "15:15",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Operacionais",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Métodos Numéricos para Computação",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Teoria dos Grafos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Linguagens Formais e Autômatos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Linguagens Formais e Autômatos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Análise de Algoritmos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Análise de Circuitos Elétricos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T-P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "08:10",
+     "fim": "11:45"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Engenharia de software I",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Redes de computadores",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Inteligência Artificial",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Desenvolvimento de Aplicações Web",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Computação e Sociedade",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Circuitos Eletrônicos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Análise de Sinais e Sistemas",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 4,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas Embarcados",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Sistemas de Integração e Automação Industrial",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 0,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Gerencia de Projetos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Optativa-Interação humano-computador",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Seminários sobre temas sociais contemporâneos",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "T",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 2,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Optativa-Projeto de Banco de Dados",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "NOVO",
+   "horarios": [
+    {
+     "dia": 3,
+     "inicio": "13:20",
+     "fim": "16:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  },
+  {
+   "nome": "Optativa-Tópicos Avançados em Computação III",
+   "curso": "Engenharia de Computação",
+   "fonte": "",
+   "codigo": null,
+   "turma": "P",
+   "ch": 0,
+   "ppc": "2016",
+   "horarios": [
+    {
+     "dia": 1,
+     "inicio": "07:20",
+     "fim": "10:55"
+    }
+   ],
+   "horarios_incompletos": false,
+   "observacao": null
+  }
+ ]
+}

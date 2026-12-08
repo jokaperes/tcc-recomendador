@@ -1,0 +1,66 @@
+{
+ "ofertas": [
+  {
+   "id": "ec-2026-2",
+   "curso": "Engenharia de Computação",
+   "sigla": "EC",
+   "codigo_curso": "0712",
+   "periodo": "2026-2",
+   "arquivo": "ec-2026-2.json",
+   "sha256": "3ad89c513693c58aa9bcfeed7d3488e2efe1bec2f38e84ae03c083d6f21818b6",
+   "fonte": "Coordenação de Engenharia de Computação",
+   "arquivo_original": "LOD_EC_2026-2_(9).xlsx",
+   "sha256_original": "c6aa8816120c7df29aed161d113ac5baa4eb89dfc64158bbf7f7a75cdd7e6713",
+   "coletada_em": "2026-09-10",
+   "publicada_em": "2026-11-04",
+   "turmas": 37
+  },
+  {
+   "id": "mat-facet-2026-2",
+   "curso": "Área de Matemática (FACET)",
+   "sigla": "MAT-FACET",
+   "codigo_curso": null,
+   "periodo": "2026-2",
+   "arquivo": "mat-facet-2026-2.json",
+   "sha256": "99b220f0d55a6da325a16a021e000cf1c8f298146456f8b5506dd7427a558238",
+   "fonte": "Página Área de Matemática da LOD 2026/2 (foto), transcrita e conferida com OCR local",
+   "arquivo_original": "LOD_EC_2026-2_Pagina3.jpeg",
+   "sha256_original": "eee522f263c218ce2e38aafc79c5aeead33babce3c7efe608bb0c0b73dd71eca",
+   "coletada_em": "2026-07-20",
+   "publicada_em": "2026-11-10",
+   "turmas": 12,
+   "so_outros_cursos": true
+  },
+  {
+   "id": "qui-2026-2",
+   "curso": "Química Bacharelado",
+   "sigla": "QUI",
+   "codigo_curso": "0735",
+   "periodo": "2026-2",
+   "arquivo": "qui-2026-2.json",
+   "sha256": "3a1bf3cdc4cde271ebf88e32eb31e7f1fdd0f53fb6b89ae822e1b35b7c923466",
+   "fonte": "Ensalamento FACET 2026/2",
+   "arquivo_original": "0735 - Química Bacharelado.pdf",
+   "sha256_original": "6bff2d03e37e946e8c48410c9209a38faa553ce6ada028ea5f1a87a192449871",
+   "coletada_em": "2026-07-27",
+   "publicada_em": "2026-11-09",
+   "turmas": 18,
+   "so_outros_cursos": true
+  },
+  {
+   "id": "si-2026-2",
+   "curso": "Sistemas de Informação",
+   "sigla": "SI",
+   "codigo_curso": "0626",
+   "periodo": "2026-2",
+   "arquivo": "si-2026-2.json",
+   "sha256": "9f8cf29bbf813244c911c3c9169907695534ba0733f96e10c8a17897c3373a1f",
+   "fonte": "Ensalamento FACET 2026/2",
+   "arquivo_original": "0626 - Sistemas de Informação.pdf",
+   "sha256_original": "47b6a82cfcf6e2742496672586cde596496677ea2b6cb2aad96dbea2463245cc",
+   "coletada_em": "2026-07-27",
+   "publicada_em": "2026-11-04",
+   "turmas": 34
+  }
+ ]
+}
